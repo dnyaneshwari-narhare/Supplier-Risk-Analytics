@@ -1,0 +1,307 @@
+alias_key,raw_name,country_key,alias_is_non_english,in_supplier_file,in_country_risk_file,in_geopolitical_file
+1,Afghanistan,1,0,1,1,1
+2,Albania,2,0,1,1,1
+3,Albanien,2,1,1,1,1
+4,Algeria,3,0,1,1,1
+5,Algerien,3,1,0,0,1
+6,Angola,4,0,1,1,1
+7,Antigua und Barbuda,5,1,0,0,1
+8,Argentina,6,0,1,1,1
+9,Argentinien,6,1,1,1,1
+10,Armenia,7,0,1,1,1
+11,Armenien,7,1,1,1,1
+12,Aserbaidschan,10,1,1,1,1
+13,Australia,8,0,1,1,1
+14,Australien,8,1,0,0,1
+15,Austria,9,0,1,1,1
+16,Azerbaijan,10,0,1,1,1
+17,Bahamas,11,0,1,1,1
+18,Bahrain,12,0,1,1,1
+19,Bangladesch,13,1,1,1,1
+20,Bangladesh,13,0,1,1,1
+21,Barbados,14,0,1,1,1
+22,Belarus,15,0,0,0,1
+23,Belgien,16,1,1,1,1
+24,Belgium,16,0,1,1,1
+25,Belize,17,0,0,0,1
+26,Benin,18,0,1,1,1
+27,Bhutan,19,0,1,1,1
+28,Bolivia,20,0,1,1,1
+29,Bolivien,20,1,1,1,1
+30,Bosnia and Herzegovina,21,0,0,0,1
+31,Bosnien und Herzegowina,21,1,1,1,1
+32,Botsuana,22,1,1,1,1
+33,Botswana,22,0,1,1,1
+34,Brasilien,23,1,1,1,1
+35,Brazil,23,0,1,1,1
+36,Brunei Darussalam,24,1,1,1,1
+37,Bulgaria,25,0,1,1,1
+38,Bulgarien,25,1,1,1,1
+39,Burkina Faso,26,0,1,1,1
+40,Burundi,27,0,0,0,1
+41,Cambodia,28,0,1,1,1
+42,Cameroon,29,0,1,1,1
+43,Canada,30,0,0,0,1
+44,Cape Verde,31,0,1,1,1
+45,Central African Republic,32,0,1,1,1
+46,Chad,33,0,1,1,1
+47,Chile,34,0,1,1,1
+48,China,35,0,1,1,1
+49,Colombia,36,0,0,0,1
+50,Comoros,37,0,0,0,1
+51,Congo,38,0,0,0,1
+52,Costa Rica,39,0,0,0,1
+53,Cote d'Ivoire,40,0,1,1,1
+54,Croatia,41,0,0,0,1
+55,Cuba,42,0,1,1,1
+56,Cyprus,43,0,1,1,1
+57,Czech Republic,44,0,1,1,1
+58,Demokratische Rep. Kongo,45,1,1,1,1
+59,Denmark,46,0,1,1,1
+60,Deutschland,64,1,1,1,1
+61,Djibouti,47,0,1,1,1
+62,Dominica,48,0,1,1,1
+63,Dominican Republic,49,0,1,1,1
+64,Dominikanische Republik,49,1,0,0,1
+65,Dschibuti,47,1,0,0,1
+66,Dänemark,46,1,1,1,1
+67,Ecuador,50,0,1,1,1
+68,Egypt,51,0,1,1,1
+69,El Salvador,52,0,1,1,1
+70,Elfenbeinküste,40,1,1,1,1
+71,Equatorial Guinea,53,0,1,1,1
+72,Eritrea,54,0,1,1,1
+73,Estland,55,1,1,1,1
+74,Estonia,55,0,0,0,1
+75,Eswatini,56,0,1,1,1
+76,Ethiopia,57,0,0,0,1
+77,Fidschi,58,1,1,1,1
+78,Fiji,58,0,1,1,1
+79,Finland,59,0,1,1,1
+80,Finnland,59,1,0,0,1
+81,France,60,0,1,1,1
+82,Frankreich,60,1,1,1,1
+83,Föd. Staaten v. Mikronesien,108,1,1,1,1
+84,Föd. Staaten von Mikronesien,108,1,1,1,1
+85,Gabon,61,0,1,1,1
+86,Gabun,61,1,1,1,1
+87,Gambia,62,0,1,1,1
+88,Georgia,63,0,0,0,1
+89,Georgien,63,1,1,1,1
+90,Germany,64,0,1,1,1
+91,Ghana,65,0,1,1,1
+92,Greece,66,0,1,1,1
+93,Grenada,67,0,1,1,1
+94,Griechenland,66,1,0,0,1
+95,Guatemala,68,0,1,1,1
+96,Guinea,69,0,1,1,1
+97,Guinea-Bissau,70,0,1,1,1
+98,Guyana,71,0,1,1,1
+99,Haiti,72,0,0,0,1
+100,Honduras,73,0,1,1,1
+101,Hungary,74,0,0,0,1
+102,Iceland,75,0,1,1,1
+103,India,76,0,1,1,1
+104,Indien,76,1,0,0,1
+105,Indonesia,77,0,1,1,1
+106,Indonesien,77,1,1,1,1
+107,Irak,79,1,1,1,1
+108,Iran,78,0,1,1,1
+109,Iran (Islamic Republic of),78,1,1,1,1
+110,Iraq,79,0,1,1,1
+111,Ireland,80,0,0,0,1
+112,Irland,80,1,1,1,1
+113,Island,75,1,1,1,1
+114,Israel,81,0,1,1,1
+115,Italien,82,1,1,1,1
+116,Italy,82,0,1,1,1
+117,Jamaica,83,0,1,1,1
+118,Jamaika,83,1,1,1,1
+119,Japan,84,0,1,1,1
+120,Jemen,179,1,0,0,1
+121,Jordan,85,0,1,1,1
+122,Jordanien,85,1,1,1,1
+123,Kambodscha,28,1,1,1,1
+124,Kamerun,29,1,1,1,1
+125,Kanada,30,1,0,0,1
+126,Kap Verde,31,1,1,1,1
+127,Kasachstan,86,1,1,1,1
+128,Katar,133,1,1,1,1
+129,Kazakhstan,86,0,1,1,1
+130,Kenia,87,1,0,0,1
+131,Kenya,87,0,1,1,1
+132,Kirgisistan,90,1,1,1,1
+133,Kiribati,88,0,1,1,1
+134,Kolumbien,36,1,1,1,1
+135,Komoren,37,1,0,0,1
+136,Kongo,38,1,1,1,1
+137,Korea Republic of,151,1,1,1,1
+138,Korea Republic of 4.59,151,1,1,1,1
+139,Kroatien,41,1,1,1,1
+140,Kuba,42,1,1,1,1
+141,Kuwait,89,0,1,1,1
+142,Kyrgyzstan,90,0,1,1,1
+143,Lao People's Democ. Republic,91,1,1,1,1
+144,Lao People's Democratic Republic,91,1,0,0,1
+145,Laos,91,0,1,1,1
+146,Latvia,92,0,1,1,1
+147,Lebanon,93,0,1,1,1
+148,Lesotho,94,0,0,0,1
+149,Lettland,92,1,1,1,1
+150,Libanon,93,1,1,1,1
+151,Liberia,95,0,1,1,1
+152,Libyan Arab Jamahiriya,96,1,0,0,1
+153,Libyen,96,1,1,1,1
+154,Litauen,97,1,1,1,1
+155,Lithuania,97,0,1,1,1
+156,Luxembourg,98,0,1,1,1
+157,Luxemburg,98,1,0,0,1
+158,Madagascar,99,0,0,0,1
+159,Madagaskar,99,1,1,1,1
+160,Malawi,100,0,1,1,1
+161,Malaysia,101,0,0,0,1
+162,Malediven,102,1,1,1,1
+163,Mali,103,0,0,0,1
+164,Malta,104,0,1,1,1
+165,Marokko,112,1,0,0,1
+166,Mauretanien,105,1,1,1,1
+167,Mauritania,105,0,1,1,1
+168,Mauritius,106,0,1,1,1
+169,Mazedonien,122,1,1,1,1
+170,Mexico,107,0,1,1,1
+171,Mexiko,107,1,1,1,1
+172,Moldau,109,1,1,1,1
+173,Moldawien,109,1,1,1,1
+174,Mongolei,110,1,1,1,1
+175,Mongolia,110,0,1,1,1
+176,Mongolien,110,1,1,1,1
+177,Montenegro,111,0,0,0,1
+178,Morocco,112,0,1,1,1
+179,Mosambik,113,1,0,0,1
+180,Mozambique,113,0,0,0,1
+181,Myanmar,114,0,1,1,1
+182,Namibia,115,0,1,1,1
+183,Nepal,116,0,1,1,1
+184,Netherlands,117,0,1,1,1
+185,Neuseeland,118,1,1,1,1
+186,New Zealand,118,0,1,1,1
+187,Nicaragua,119,0,0,0,1
+188,Niederlande,117,1,1,1,1
+189,Niger,120,0,1,1,1
+190,Nigeria,121,0,1,1,1
+191,Nordmazedonien,122,1,0,0,1
+192,Norway,123,0,1,1,1
+193,Norwegen,123,1,1,1,1
+194,Oman,124,0,1,1,1
+195,Pakistan,125,0,1,1,1
+196,Panama,126,0,0,0,1
+197,Papua New Guinea,127,0,1,1,1
+198,Papua-Neuguinea,127,1,1,1,1
+199,Paraguay,128,0,1,1,1
+200,Peru,129,0,1,1,1
+201,Philippinen,130,1,0,0,1
+202,Philippines,130,0,0,0,1
+203,Poland,131,0,1,1,1
+204,Polen,131,1,1,1,1
+205,Portugal,132,0,1,1,1
+206,Qatar,133,0,1,1,1
+207,Republic of Macedonia,122,1,0,0,1
+208,Republic of Moldova,109,1,1,1,1
+209,Romania,134,0,1,1,1
+210,Romänien,134,1,1,1,1
+211,Ruanda,136,1,1,1,1
+212,Rumänien,134,1,1,1,1
+213,Russia,135,0,1,1,1
+214,Russische Föderation,135,1,1,1,1
+215,Rwanda,136,0,1,1,1
+216,Salomonen,149,1,1,1,1
+217,Sambia,180,1,1,1,1
+218,Samoa,139,0,1,1,1
+219,Saudi Arabia,141,0,1,1,1
+220,Saudi-Arabien,141,1,1,1,1
+221,Schweden,156,1,1,1,1
+222,Schweiz,157,1,1,1,1
+223,Senegal,142,0,1,1,1
+224,Serbia,143,0,1,1,1
+225,Serbien,143,1,0,0,1
+226,Seychellen,144,1,1,1,1
+227,Seychelles,144,0,1,1,1
+228,Sierra Leone,145,0,1,1,1
+229,Simbabwe,181,1,1,1,1
+230,Singapore,146,0,1,1,1
+231,Singapur,146,1,1,1,1
+232,Slovakia,147,0,1,1,1
+233,Slovenia,148,0,1,1,1
+234,Slowakei,147,1,1,1,1
+235,Slowenien,148,1,0,0,1
+236,Solomon Islands,149,0,1,1,1
+237,South Africa,150,0,1,1,1
+238,Spain,152,0,1,1,1
+239,Spanien,152,1,0,0,1
+240,Sri Lanka,153,0,1,1,1
+241,St. Lucia,137,1,1,1,1
+242,St. Vincent u. d. Grenadinen,138,1,0,0,1
+243,St. Vincent u. die Grenadinen,138,1,0,0,1
+244,St. Vincent und d. Grenadinen,138,1,1,1,1
+245,Sudan,154,0,1,1,1
+246,Surinam,155,1,1,1,1
+247,Suriname,155,0,1,1,1
+248,Swasiland,56,1,0,0,1
+249,Swaziland,56,1,1,1,1
+250,Sweden,156,0,1,1,1
+251,Switzerland,157,0,1,1,1
+252,Syrian Arab Republic,158,1,1,1,1
+253,Syrien,158,1,1,1,1
+254,São Tomé and Príncipe,140,1,1,1,1
+255,São Tomé und Príncipe,140,1,1,1,1
+256,Südafrika,150,1,1,1,1
+257,Südkorea,151,1,1,1,1
+258,T. f. Yugo. Rep. of Macedonia,122,1,1,1,1
+259,Tadschikistan,159,1,0,0,1
+260,Tajikistan,159,0,1,1,1
+261,Tansania,160,1,0,0,1
+262,Thailand,161,0,0,0,1
+263,Timor-Leste,162,0,0,0,1
+264,Togo,163,0,1,1,1
+265,Tonga,164,0,1,1,1
+266,Trinidad and Tobago,165,0,0,0,1
+267,Trinidad und Tobago,165,1,1,1,1
+268,Tschad,33,1,1,1,1
+269,Tschechische Republik,44,1,1,1,1
+270,Tunesien,166,1,1,1,1
+271,Tunisia,166,0,1,1,1
+272,Turkey,167,0,1,1,1
+273,Turkmenistan,168,0,0,0,1
+274,Türkei,167,1,0,0,1
+275,Uganda,169,0,1,1,1
+276,Ukraine,170,0,1,1,1
+277,Ungarn,74,1,1,1,1
+278,United Arab Emirates,171,0,0,0,1
+279,United Kingdom,172,0,1,1,1
+280,United Republic of Tanzania,160,1,0,0,1
+281,United States,173,0,1,1,1
+282,Uruguay,174,0,1,1,1
+283,Usbekistan,175,1,1,1,1
+284,Uzbekistan,175,0,1,1,1
+285,Vanuatu,176,0,1,1,1
+286,Venezuela,177,0,1,1,1
+287,Ver. Arabische Emirate,171,1,1,1,1
+288,Ver. Staaten von Amerika,173,1,1,1,1
+289,Vereinigte Arabisch Emirate,171,1,1,1,1
+290,Vereinigte Arabische Emirate,171,1,1,1,1
+291,Vereinigte Staaten v. A.,173,1,0,0,1
+292,Vereinigte Staaten von Amerika,173,1,1,1,1
+293,Vereinigtes Königreich,172,1,0,0,1
+294,Viet Nam,178,1,1,1,1
+295,Vietnam,178,0,0,0,1
+296,Weißrussland,15,1,1,1,1
+297,Yemen,179,0,1,1,1
+298,Zambia,180,0,1,1,1
+299,Zentralafrik. Republik,32,1,1,1,1
+300,Zentralafrikanische Republik,32,1,0,0,1
+301,Zimbabwe,181,0,0,0,1
+302,Zypern,43,1,0,0,1
+303,Ägypten,51,1,1,1,1
+304,Äquatorialguinea,53,1,1,1,1
+305,Äthiopien,57,1,1,1,1
+306,Österreich,9,1,1,1,1

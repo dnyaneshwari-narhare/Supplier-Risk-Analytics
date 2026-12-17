@@ -1,0 +1,723 @@
+company_key,ticker,company_name,exchange,currency,industry,web_url,logo_url,cik,is_supplier,supplier_id
+1,dis,Walt Disney Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Media,https://thewaltdisneycompany.com/,https://static.finnhub.io/logo/ef50b4a2b263c847211b567a01edb702cae8b9ef46ca1f6856ca4432a70e9f52.png,1744489,1,1.0
+2,gm,General Motors Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Automobiles,https://www.gm.com/,https://static.finnhub.io/logo/9253db78-80c9-11ea-920d-00000000092a.png,1467858,1,2.0
+3,gww,WW Grainger Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Trading Companies and Distributors,https://www.grainger.com/,https://static.finnhub.io/logo/f153dcda-80eb-11ea-bc2e-00000000092a.png,277135,1,3.0
+4,mhk,Mohawk Industries Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://mohawkind.com/,https://static.finnhub.io/logo/26868a62-80ec-11ea-9712-00000000092a.png,851968,1,4.0
+5,lyv,Live Nation Entertainment Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Media,https://www.livenationentertainment.com/,https://static.finnhub.io/logo/1cd144d2-80ec-11ea-b50a-00000000092a.png,1335258,1,5.0
+6,lvs,Las Vegas Sands Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.sands.com/,https://static.finnhub.io/logo/7256a9be-8279-11ea-874d-00000000092a.png,1300514,1,6.0
+7,clx,Clorox Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.thecloroxcompany.com/,https://static.finnhub.io/logo/a67c34fe-80eb-11ea-a87f-00000000092a.png,21076,1,7.0
+8,aacg,ATA Creativity Global,NASDAQ NMS - GLOBAL MARKET,CNY,Diversified Consumer Services,http://www.ata.net.cn,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AACG.svg,1420529,1,8.0
+9,aal,American Airlines Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Airlines,https://americanairlines.gcs-web.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AAL.png,6201,1,9.0
+10,aame,Atlantic American Corp,NASDAQ NMS - GLOBAL MARKET,USD,Insurance,http://www.atlam.com/,https://static.finnhub.io/logo/6b536b3e-826a-11ea-bc66-00000000092a.png,8177,1,10.0
+11,aaoi,Applied Optoelectronics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Communications,http://ao-inc.com/,https://static.finnhub.io/logo/7afdb95a-80ce-11ea-849c-00000000092a.png,1158114,1,11.0
+12,aaon,Aaon Inc,NASDAQ NMS - GLOBAL MARKET,USD,Building,https://www.aaon.com/,https://static.finnhub.io/logo/8819421c-80df-11ea-80b9-00000000092a.png,824142,1,12.0
+13,aapl,Apple Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.apple.com/,https://static.finnhub.io/logo/87cb30d8-80df-11ea-8951-00000000092a.png,320193,1,13.0
+14,aatc,Autoscope Technologies Corp,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,,,943034,1,14.0
+15,aaww,Atlas Air Worldwide Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Logistics and Transportation,https://www.atlasairworldwide.com/,https://static.finnhub.io/logo/8b74bf8a-80df-11ea-8463-00000000092a.png,1135185,1,15.0
+16,aaci,Armada Acquisition Corp I,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1844817,1,16.0
+17,aadi,Aadi Bioscience Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://aadibio.com/,https://static.finnhub.io/logo/358b0921e9d761a529cffa812e99b140f4bb9c2e1e63bfeee3a4ea7165257e7b.png,1422142,1,17.0
+18,abeo,Abeona Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://abeonatherapeutics.com/,https://static.finnhub.io/logo/33b2a5a8-80d1-11ea-8de8-00000000092a.png,318306,1,18.0
+19,abnb,Airbnb Inc,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.airbnb.co.in/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/ABNB.png,1559720,1,19.0
+20,abio,ARCA Biopharma Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://arcabio.com/,https://static.finnhub.io/logo/52ec4c2e0c249a506cbce41ef284e287901cccb0a08db285aa9a9d4091ba8434.png,907654,1,20.0
+21,abmd,ABIOMED Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.abiomed.com/,https://static.finnhub.io/logo/8b2cc7cc-80df-11ea-b8c7-00000000092a.png,815094,1,21.0
+22,abos,Acumen Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://acumenpharm.com/,https://static.finnhub.io/logo/f1081a3d8031ad222b050bbbcfef7a073cea50638ad028f1fd31c5ca934f3820.png,1576885,1,22.0
+23,absi,Absci Corp,NASDAQ NMS - GLOBAL MARKET,USD,Life Sciences Tools and Services,https://www.absci.com/,https://static.finnhub.io/logo/d030f309b5a348085ba6297eadf507c1d7410dbf605e6147f34eec997f6f073f.png,1672688,1,23.0
+24,abtx,Allegiance Bancshares Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://ir.allegiancebank.com/,https://static.finnhub.io/logo/b34c7c52-80d2-11ea-8e19-00000000092a.png,1642081,1,24.0
+25,abus,Arbutus Biopharma Corp,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.arbutusbio.com/,https://static.finnhub.io/logo/0068df02-80ca-11ea-abb6-00000000092a.png,1447028,1,25.0
+26,abvc,ABVC Biopharma Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://abvcpharma.com/,https://static.finnhub.io/logo/2b1c9fbcfafa70dcfa10247ad6ebe12858ca5878a4c90e32840a2080a507eb3d.png,1173313,1,26.0
+27,acad,ACADIA Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://acadia.com/,https://static.finnhub.io/logo/2d87da57d47f7a5c0225c54f67d806d3a906cec1ea63d739dad084772cf5079c.png,1070494,1,27.0
+28,acac,Acri Capital Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1914023,1,28.0
+29,accd,Accolade Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.accolade.com,https://static.finnhub.io/logo/a967c80c75f9c72bb31fd3ae796a0a4e1e0dec7378ade4f78c06f10d89acf8bf.png,1481646,1,29.0
+30,acet,Adicet Bio Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.adicetbio.com/,https://static.finnhub.io/logo/ea701be36180b02128c519975a35fcca2ef8ef5cd412e65e7ff39eb054703270.png,1720580,1,30.0
+31,abcl,Abcellera Biologics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Life Sciences Tools and Services,https://www.abcellera.com/,https://static.finnhub.io/logo/cd950365b552eae0cadf348f427e5a4dd05974468d5803b8b63e44da362a5ee9.png,1703057,1,31.0
+32,abcb,Ameris Bancorp,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.amerisbank.com/,https://static.finnhub.io/logo/8cea9450-80df-11ea-80b8-00000000092a.png,351569,1,32.0
+33,acev,ACE Convergence Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,http://acev.io/home/,https://static.finnhub.io/logo/d86f14d77a3f95acbb00c602a4e2d735df7f2d3cfd22be9263a22876630ae65d.png,1813658,1,33.0
+34,achl,Achilles Therapeutics PLC,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.achillestx.com/,https://static.finnhub.io/logo/6147e0afabb6d97c0483d7921c255166e49adccf043d5bf956068f9c4c546cae.png,1830749,1,34.0
+35,achc,Acadia Healthcare Company Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.acadiahealthcare.com/,https://static.finnhub.io/logo/4b6b2e5a4cfce5b1377719219ab5a354a629c9b9fb43067b5993423152fef1fb.png,1520697,1,35.0
+36,aciw,ACI Worldwide Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.aciworldwide.com/,https://static.finnhub.io/logo/875c5a76-80df-11ea-ab99-00000000092a.png,935036,1,36.0
+37,acls,Axcelis Technologies Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.axcelis.com/,https://static.finnhub.io/logo/88b5f730-80df-11ea-94d0-00000000092a.png,1113232,1,37.0
+38,aciu,AC Immune SA,NASDAQ NMS - GLOBAL MARKET,CHF,Biotechnology,https://www.acimmune.com/,https://static.finnhub.io/logo/f93a1c3e-80db-11ea-a2b4-00000000092a.png,1651625,1,38.0
+39,achv,Achieve Life Sciences Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://achievelifesciences.com/,https://static.finnhub.io/logo/bf32de26-80e0-11ea-962e-00000000092a.png,949858,1,39.0
+40,acmr,ACM Research Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.acmrcsh.com/,https://static.finnhub.io/logo/bd3e9ce4b1a48aa839d6a0ff155fc165309d14773a651b8fb39fe880212870b2.png,1680062,1,40.0
+41,acor,Acorda Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://www.acorda.com/,https://static.finnhub.io/logo/8d3dceec-80df-11ea-98bc-00000000092a.png,1008848,1,41.0
+42,acnb,ACNB Corp,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.acnb.com/,https://static.finnhub.io/logo/fa34ff3a5a42ae240b90281cb94d9f9dc73fe2b24a600c551b6d7f0e200dd0e8.png,715579,1,42.0
+43,acrs,Aclaris Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,https://www.aclaristx.com/,https://static.finnhub.io/logo/a0e2bf10-80d2-11ea-bde8-00000000092a.png,1557746,1,43.0
+44,acrx,AcelRx Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,http://www.acelrx.com,https://static.finnhub.io/logo/04b72c22-80ca-11ea-a317-00000000092a.png,1427925,1,44.0
+45,act,Enact Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://enactmi.com/,https://static4.finnhub.io/file/publicdatany2/stock_logo/ACT_5038081287.png,1823529,1,45.0
+46,actg,Acacia Research Corp,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,http://acaciaresearch.com/,https://static.finnhub.io/logo/9a284398-80df-11ea-8a34-00000000092a.png,934549,1,46.0
+47,acva,ACV Auctions Inc,NASDAQ NMS - GLOBAL MARKET,USD,Commercial Services and Supplies,https://www.acvauctions.com/,https://static.finnhub.io/logo/d1e18ee9f9b952b21566aa5cf9af8ffba761e9085e9de40fbe30fa6b65b8d785.png,1637873,1,47.0
+48,adag,Adagene Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.adagene.com/,https://static.finnhub.io/logo/5dc6728a7d01cd93139ce716cce8147be340b68b00025bc3471e9350c8487792.png,1818838,1,48.0
+49,acxp,Acurx Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.acurxpharma.com/,https://static.finnhub.io/logo/dae37e820f89b2050d5105bea48bf5d491196bc6ef42b3249f3bf29ca14589ca.png,1736243,1,49.0
+50,adbe,Adobe Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.adobe.com/,https://static.finnhub.io/logo/9b4b19c2-80df-11ea-becf-00000000092a.png,796343,1,50.0
+51,adap,Adaptimmune Therapeutics PLC,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.adaptimmune.com/,https://static.finnhub.io/logo/c2ef9c38-80d1-11ea-b201-00000000092a.png,1621227,1,51.0
+52,adma,ADMA Biologics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.admabiologics.com/,https://static.finnhub.io/logo/cba1b436-80d0-11ea-bae6-00000000092a.png,1368514,1,52.0
+53,ades,Advanced Emissions Solutions Inc,NASDAQ NMS - GLOBAL MARKET,USD,Chemicals,https://www.ada-cs.com/Home/default.aspx,https://static.finnhub.io/logo/d0ea69a2118af9d978c84b2f19242e5a5f3275cf41c49498003f2ffb80911f23.png,1515156,1,53.0
+54,adi,Analog Devices Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.analog.com/,https://static.finnhub.io/logo/638498fa-80eb-11ea-8d04-00000000092a.png,6281,1,54.0
+55,adil,Adial Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,https://www.adialpharma.com/,https://static.finnhub.io/logo/e0366ab8-80da-11ea-9da8-00000000092a.png,1513525,1,55.0
+56,admp,Adamis Pharmaceuticals Corp,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,http://www.adamispharmaceuticals.com/,https://static.finnhub.io/logo/2653d72e-80cf-11ea-b9db-00000000092a.png,887247,1,56.0
+57,acer,Acer Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,https://acertx.com/,https://static.finnhub.io/logo/da0a6c40-80e0-11ea-81ae-00000000092a.png,1069308,1,57.0
+58,adoc,Edoc Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1824884,1,58.0
+59,adus,Addus Homecare Corp,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://addus.com/,https://static.finnhub.io/logo/20ba9a37b3127f14370410e76dcf5f2e7db9e068cc08f2da0e740aa7aaa6bf52.png,1468328,1,59.0
+60,acgl,Arch Capital Group Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Insurance,https://www.archgroup.com/,https://static.finnhub.io/logo/8c4d69f6-80df-11ea-8233-00000000092a.png,947484,1,60.0
+61,adpt,Adaptive Biotechnologies Corp,NASDAQ NMS - GLOBAL MARKET,USD,Life Sciences Tools and Services,https://www.adaptivebiotech.com,https://static.finnhub.io/logo/49f91794-80da-11ea-be7a-00000000092a.png,1478320,1,61.0
+62,adsk,Autodesk Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.autodesk.com/,https://static.finnhub.io/logo/99d251e4-80df-11ea-ad7f-00000000092a.png,769397,1,62.0
+63,adp,Automatic Data Processing Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.adp.com/,https://static.finnhub.io/logo/987cc1f6-80df-11ea-96e8-00000000092a.png,8670,1,63.0
+64,adtx,Aditxt Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://aditxt.com/,https://static.finnhub.io/logo/278ebd47277db15b770d06958e2e2b981b0f75047d9485ef7fd67eabe0c557f0.png,1726711,1,64.0
+65,adv,Advantage Solutions Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://advantagesolutions.net/,https://static.finnhub.io/logo/4191147864cd494d9602ea7d462b368568307c389e3447f9d958e091675fc1b7.png,1776661,1,65.0
+66,advm,Adverum Biotechnologies Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://adverum.com/,https://static.finnhub.io/logo/2a8c64fe-80d0-11ea-9f54-00000000092a.png,1501756,1,66.0
+67,aehr,Aehr Test Systems,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.aehr.com/,https://static.finnhub.io/logo/9a8fe21e-80df-11ea-8837-00000000092a.png,1040470,1,67.0
+68,aehl,Antelope Enterprise Holdings Ltd,NASDAQ NMS - GLOBAL MARKET,CNY,Building,https://www.aehltd.com/,https://static.finnhub.io/logo/9a75e4385b34c0cb39ac72f06791b387f2ee941735bc144041b63d26403c5301.png,1470683,1,68.0
+69,aei,Alset Ehome International Inc,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,http://www.hfenterp.com,https://static.finnhub.io/logo/98c8d7c249f43e2d9209af2a93fb646dc774a1a85a30840fc88e94859962870c.png,1750106,1,69.0
+70,aeis,Advanced Energy Industries Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.advancedenergy.com/,https://static.finnhub.io/logo/9ae27426-80df-11ea-a9fa-00000000092a.png,927003,1,70.0
+71,aep,American Electric Power Company Inc,NASDAQ NMS - GLOBAL MARKET,USD,Utilities,https://www.aep.com/,https://static.finnhub.io/logo/65ca8abe-80eb-11ea-9cac-00000000092a.png,4904,1,71.0
+72,aemd,Aethlon Medical Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.aethlonmedical.com/,https://static.finnhub.io/logo/63fe5910-80d2-11ea-bdd5-00000000092a.png,882291,1,72.0
+73,aese,Allied Esports Entertainment Inc,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://ir.alliedesportsent.com/,https://static.finnhub.io/logo/60068062-80db-11ea-826d-00000000092a.png,1708341,1,73.0
+74,aeye,AudioEye Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.audioeye.com/,https://static.finnhub.io/logo/d47b30ac-80da-11ea-acae-00000000092a.png,1362190,1,74.0
+75,aeri,Aerie Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,https://aeriepharma.com/,https://static.finnhub.io/logo/c3eb1f5c-80ce-11ea-bebe-00000000092a.png,1337553,1,75.0
+76,aey,ADDvantage Technologies Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,http://www.addvantagetechnologies.com/,https://static.finnhub.io/logo/d2abb4b87e579c2bb32357938df36ceafc9b5d1e999aee923ea9938b2acee94c.png,874292,1,76.0
+77,afaq,AF Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1841661,1,77.0
+78,afmd,Affimed NV,NASDAQ NMS - GLOBAL MARKET,EUR,Biotechnology,https://www.affimed.com/,https://static.finnhub.io/logo/29cc761a-80d0-11ea-ab42-00000000092a.png,1608390,1,78.0
+79,afcg,AFC Gamma Inc,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,https://afcgamma.com/,https://static.finnhub.io/logo/f0ef42fade24d578bbdf91be70ad822290a91ced952da4c22093df2e1c015b1b.png,1822523,1,79.0
+80,afbi,Affinity Bancshares Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://communityfirstbancshares.q4ir.com/,,1823406,1,80.0
+81,afrm,Affirm Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.affirm.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AFRM.png,1820953,1,81.0
+82,afib,Acutus Medical Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,http://www.acutusmedical.com/,https://static.finnhub.io/logo/352bd59a63f14910c54166ecc5aa8f67ac11b7d8828185bc023d5915d7cf0457.png,1522860,1,82.0
+83,agen,Agenus Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://agenusbio.com/,https://static.finnhub.io/logo/9ccb30fe-80df-11ea-993b-00000000092a.png,1098972,1,83.0
+84,afya,Afya Ltd,NASDAQ NMS - GLOBAL MARKET,BRL,Diversified Consumer Services,https://www.afya.com.br/,https://static.finnhub.io/logo/c57ab10fd72c2aa8b1db15524838647943d52bf5f5ad9be3c1f19d9c5c03a762.png,1771007,1,84.0
+85,agfs,AgroFresh Solutions Inc,NASDAQ NMS - GLOBAL MARKET,USD,Chemicals,https://www.agrofresh.com/,https://static.finnhub.io/logo/b57e8700-80cf-11ea-b35b-00000000092a.png,1592016,1,85.0
+86,agfy,Agrify Corp,NASDAQ NMS - GLOBAL MARKET,USD,Machinery,https://www.agrify.com/,https://static.finnhub.io/logo/aa5216aab348419b7fcfc5d9d79e4b271d486e16e75a4938dee5bd2343263eb9.png,1800637,1,86.0
+87,agil,AgileThought Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://agilethought.com/,https://static.finnhub.io/logo/becb547f102d410d67137477f782925246bd6ca61915f634a3fa91063ff51d0c.png,1790625,1,87.0
+88,agmh,AGM Group Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,http://www.agmprime.com/,https://static.finnhub.io/logo/7f908b9c-80db-11ea-96c9-00000000092a.png,1705402,1,88.0
+89,agio,Agios Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.agios.com/,https://static.finnhub.io/logo/4298fc14-80ce-11ea-ace7-00000000092a.png,1439222,1,89.0
+90,agle,Aeglea Bio Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.aeglea.com/,https://static.finnhub.io/logo/523351d2-80d2-11ea-b332-00000000092a.png,1636282,1,90.0
+91,agnc,AGNC Investment Corp,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,https://agnc.com/,https://static.finnhub.io/logo/2f35e91b0085245b224c9799c269249eec328a9687dcd6c3345b79a268802cb0.png,1423689,1,91.0
+92,agri,AgriFORCE Growing Systems Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Food Products,https://agriforcegs.com/,https://static.finnhub.io/logo/13b2627f534d45aba679196877fcbf2fe8af01324ddfa2aecc3dbba8c1132239.png,1826397,1,92.0
+93,agrx,Agile Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,https://www.agiletherapeutics.com/,https://static.finnhub.io/logo/ce934c88-80cf-11ea-8207-00000000092a.png,1261249,1,93.0
+94,agys,Agilysys Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.agilysys.com/,https://static.finnhub.io/logo/9f139b98-80df-11ea-bde1-00000000092a.png,78749,1,94.0
+95,agtc,Applied Genetic Technologies Corp,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.agtc.com/,https://static.finnhub.io/logo/56431592-80cf-11ea-a718-00000000092a.png,1273636,1,95.0
+96,ahco,Adapthealth Corp,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://adapthealth.com/investor-relations/,https://static.finnhub.io/logo/0d255d71bb558e608b96ab76dc546dbaef93419ed054817b132789da3b0c0350.png,1725255,1,96.0
+97,ahpi,Allied Healthcare Products Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,http://www.alliedhpi.com/,https://static.finnhub.io/logo/a505c155a53bb84a0c27e5a919e287f856f4a255e509bc48f499f9f73b588069.png,874710,1,97.0
+98,aib,AIB Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1882963,1,98.0
+99,adtn,ADTRAN Inc,NASDAQ NMS - GLOBAL MARKET,USD,Communications,https://www.adtran.com/,https://static.finnhub.io/logo/544d99910973b1d04b345cd611449e802ade0468588c1066ad0a5be905a80a84.png,926282,1,99.0
+100,adn,Advent Technologies Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,http://amciacquisition.com/,https://static.finnhub.io/logo/adca3c2e-80da-11ea-9ab0-00000000092a.png,1744494,1,100.0
+101,aiki,Aikido Pharma Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://aikidopharma.com/,https://static.finnhub.io/logo/b16fc664-80e0-11ea-9b8a-00000000092a.png,12239,1,101.0
+102,akic,Sports Ventures Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1826574,1,102.0
+103,aip,Arteris Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.arteris.com/,https://static.finnhub.io/logo/6429ccca605b3faa9498cbbc2727b1c4fb8e3c24e577855ff8bf45eeff7d21b2.png,1667011,1,103.0
+104,akro,Akero Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.akerotx.com/,https://static.finnhub.io/logo/5ac79f50-80da-11ea-8fee-00000000092a.png,1744659,1,104.0
+105,airt,Air T Inc,NASDAQ NMS - GLOBAL MARKET,USD,Logistics and Transportation,http://www.airt.net/,https://static.finnhub.io/logo/9e54807a-80df-11ea-9dbf-00000000092a.png,353184,1,105.0
+106,aimc,Altra Industrial Motion Corp,NASDAQ NMS - GLOBAL MARKET,USD,Machinery,https://www.altramotion.com/,https://static.finnhub.io/logo/9da7f902-80df-11ea-b5a0-00000000092a.png,1374535,1,106.0
+107,akba,Akebia Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://akebia.com/,https://static.finnhub.io/logo/7d6670f8-80cf-11ea-aab1-00000000092a.png,1517022,1,107.0
+108,airg,Airgain Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,http://www.airgain.com/,https://static.finnhub.io/logo/ff72eaca-80db-11ea-a64a-00000000092a.png,1272842,1,108.0
+109,airs,Airsculpt Technologies Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://elitebodysculpture.com/,https://static.finnhub.io/logo/e5484b255e157a1ac5f11571a56a7a14e23cb71d6cf02440a54c447cae42e82a.png,1870940,1,109.0
+110,akam,Akamai Technologies Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.akamai.com/,https://static.finnhub.io/logo/0982f80bff901e6c53bbeda92444bf52ccfe7fb4b559716e0e2bc14037d6ca3f.png,1086222,1,110.0
+111,aku,Akumin Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.akumin.com,https://static.finnhub.io/logo/60c47c38-80db-11ea-aa7b-00000000092a.png,1776197,1,111.0
+112,akus,Akouos Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://akouos.com/,https://static.finnhub.io/logo/a33692c919e7f03a35025ca5873e5f14ee8f53cd5bc190cd22d677f58ceaf538.png,1722271,1,112.0
+113,akts,Akoustis Technologies Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://ir.akoustis.com/,https://static.finnhub.io/logo/c87e2de6-80db-11ea-b469-00000000092a.png,1584754,1,113.0
+114,aktx,Akari Therapeutics PLC,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,http://akaritx.com/,https://static.finnhub.io/logo/6566bacc-80cf-11ea-a49e-00000000092a.png,1541157,1,114.0
+115,albo,Albireo Pharma Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://albireopharma.com/,https://static.finnhub.io/logo/b888b486-80df-11ea-bc00-00000000092a.png,1322505,1,115.0
+116,akya,Akoya Biosciences Inc,NASDAQ NMS - GLOBAL MARKET,USD,Life Sciences Tools and Services,https://www.akoyabio.com/,https://static.finnhub.io/logo/ebaa6db90afb3fd57e3402e38731e2ac663ddb7015f44ae0c020a525a4e80832.png,1711933,1,116.0
+117,alco,Alico Inc,NASDAQ NMS - GLOBAL MARKET,USD,Food Products,https://www.alicoinc.com/,https://static.finnhub.io/logo/95b11e40-80df-11ea-8e03-00000000092a.png,3545,1,117.0
+118,aldx,Aldeyra Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.aldeyra.com/,https://static.finnhub.io/logo/4b4f9dba-80cf-11ea-87c6-00000000092a.png,1341235,1,118.0
+119,alec,Alector Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://alector.com,https://static.finnhub.io/logo/871e51b8-80da-11ea-b167-00000000092a.png,1653087,1,119.0
+120,algm,Allegro Microsystems Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.allegromicro.com/en,https://static.finnhub.io/logo/20eb4170e5f97f9a34699f366ad26aa5e0bcc1b90d5ba7ceca4d2ea325c798dc.png,866291,1,120.0
+121,alf,Alfi Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.getalfi.com/,https://static.finnhub.io/logo/954cad65a4d7e526ef98b990ffa89eaef29832cb3309ee729758201a938bb326.png,1833908,1,121.0
+122,algn,Align Technology Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.aligntech.com/,https://static4.finnhub.io/file/publicdatany2/stock_logo/ALGN_4295900190.png,1097149,1,122.0
+123,algs,Aligos Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.aligos.com/,https://static.finnhub.io/logo/6b5a2554225d2f95a883cfe8cf08836e3f393f6b9ba4ee3a8276ca38e48f43ae.png,1799448,1,123.0
+124,alhc,Alignment Healthcare LLC,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,https://www.alignmenthealthcare.com,https://static.finnhub.io/logo/de5dbbf80fc814b921a6c8c5dbf9419a4bf46742aaa0f34752661418ffaa4158.png,1832466,1,124.0
+125,alks,Alkermes Plc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://www.alkermes.com/,https://static.finnhub.io/logo/9187a488-80df-11ea-8157-00000000092a.png,1520262,1,125.0
+126,alim,Alimera Sciences Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,http://www.alimerasciences.com/,https://static.finnhub.io/logo/911aa6ee-8100-11ea-ae7f-00000000092a.png,1267602,1,126.0
+127,algt,Allegiant Travel Co,NASDAQ NMS - GLOBAL MARKET,USD,Airlines,https://www.allegiantair.com/,https://static.finnhub.io/logo/8f1d001c-80df-11ea-9290-00000000092a.png,1362468,1,127.0
+128,aih,Aesthetic Medical International Holdings Group Ltd,NASDAQ NMS - GLOBAL MARKET,CNY,Health Care,http://www.pengai.com.cn,https://static.finnhub.io/logo/697bd3e4-81d2-11ea-8587-00000000092a.png,1757143,1,128.0
+129,alkt,Alkami Technology Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.alkami.com/,https://static.finnhub.io/logo/4d26995d74a0ad752eb680076961f46e4e33333cf4615fa33aeb2e0789a1971e.png,1529274,1,129.0
+130,alny,Alnylam Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.alnylam.com/,https://static.finnhub.io/logo/f84d39ef1ff5def1044225ef2ea4a1ed1f2deca8bc5d338574d2991c88959b10.png,1178670,1,130.0
+131,allt,Allot Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.allot.com,https://static.finnhub.io/logo/9564945e-80df-11ea-9144-00000000092a.png,1365767,1,131.0
+132,allo,Allogene Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://allogene.com/,https://static.finnhub.io/logo/c257caf6-80da-11ea-8622-00000000092a.png,1737287,1,132.0
+133,amat,Applied Materials Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.appliedmaterials.com/,https://static.finnhub.io/logo/907771b0-80df-11ea-848b-00000000092a.png,6951,1,133.0
+134,amd,Advanced Micro Devices Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.amd.com/en,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AMD_4295903297.jpeg,2488,1,134.0
+135,atvi,Activision Blizzard Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://www.activisionblizzard.com/,https://static.finnhub.io/logo/74116cec-80fc-11ea-bc98-00000000092a.png,718877,1,135.0
+136,avgo,Broadcom Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.broadcom.com,https://static.finnhub.io/logo/8ef67930-80d3-11ea-abb0-00000000092a.png,1730168,1,136.0
+137,anss,ANSYS Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.ansys.com/,https://static.finnhub.io/logo/6edb83c2-826a-11ea-9332-00000000092a.png,1013462,1,137.0
+138,amzn,Amazon.com Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.amazon.com/,https://static.finnhub.io/logo/967bf7b0-80df-11ea-abb4-00000000092a.png,1018724,1,138.0
+139,aihs,Senmiao Technology Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.ihongsen.com,https://static.finnhub.io/logo/86ea906d08d7e5c73068d922de5ea0f69468758c41e6c219d1238ddb022b5193.png,1711012,1,139.0
+140,apa,APA Corp (US),NASDAQ NMS - GLOBAL MARKET,USD,Energy,https://apacorp.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/5080022433.png,1841666,1,140.0
+141,biib,Biogen Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.biogen.com/,https://static.finnhub.io/logo/4eb95aee-80e0-11ea-a580-00000000092a.png,875045,1,141.0
+142,bkng,Booking Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.bookingholdings.com/,https://static.finnhub.io/logo/a8fcd262-80e0-11ea-9907-00000000092a.png,1075531,1,142.0
+143,cdns,Cadence Design Systems Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.cadence.com/,https://static.finnhub.io/logo/bbbf4280-80df-11ea-834e-00000000092a.png,813672,1,143.0
+144,cdw,CDW Corp,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.cdw.com/,https://static.finnhub.io/logo/4c3802e76baf7914df0324fcd9bfd1c05c835a803751266262cf9f14022ecf4c.png,1402057,1,144.0
+145,chrw,CH Robinson Worldwide Inc,NASDAQ NMS - GLOBAL MARKET,USD,Logistics and Transportation,https://www.chrobinson.com/,https://static.finnhub.io/logo/390745f6-80e0-11ea-8529-00000000092a.png,1043277,1,145.0
+146,cinf,Cincinnati Financial Corp,NASDAQ NMS - GLOBAL MARKET,USD,Insurance,https://www.cinfin.com/,https://static.finnhub.io/logo/78f04730-80e0-11ea-9b3b-00000000092a.png,20286,1,146.0
+147,chtr,Charter Communications Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://corporate.charter.com/,https://static.finnhub.io/logo/ac65393a-80c9-11ea-a42d-00000000092a.png,1091667,1,147.0
+148,cmcsa,Comcast Corp,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://corporate.comcast.com/,https://static.finnhub.io/logo/9f50b602-826a-11ea-855c-00000000092a.png,1166691,1,148.0
+149,cprt,Copart Inc,NASDAQ NMS - GLOBAL MARKET,USD,Commercial Services and Supplies,https://www.copart.com/,https://static.finnhub.io/logo/c1ae2adc-80df-11ea-997f-00000000092a.png,900075,1,149.0
+150,cost,Costco Wholesale Corp,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.costco.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/COST_4295912987.png,909832,1,150.0
+151,csx,CSX Corp,NASDAQ NMS - GLOBAL MARKET,USD,Road and Rail,https://www.csx.com/,https://static.finnhub.io/logo/b034979a-80eb-11ea-b0c3-00000000092a.png,277948,1,151.0
+152,ctsh,Cognizant Technology Solutions Corp,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.cognizant.com/,https://static.finnhub.io/logo/cad080be-80df-11ea-8b33-00000000092a.png,1058290,1,152.0
+153,cme,CME Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.cmegroup.com/,https://static.finnhub.io/logo/121b709a86980d7eb8db8589918a76d3db9e4e428b05857011dbd8957fd059bf.png,1156375,1,153.0
+154,csco,Cisco Systems Inc,NASDAQ NMS - GLOBAL MARKET,USD,Communications,https://www.cisco.com/,https://static.finnhub.io/logo/ca223cac-80df-11ea-a99c-00000000092a.png,858877,1,154.0
+155,ctas,Cintas Corp,NASDAQ NMS - GLOBAL MARKET,USD,Commercial Services and Supplies,https://www.cintas.com/,https://static.finnhub.io/logo/cb889e02-80df-11ea-80b6-00000000092a.png,723254,1,155.0
+156,ctxs,Citrix Systems Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.citrix.com/,https://static.finnhub.io/logo/ceb2199a-80df-11ea-af9f-00000000092a.png,877890,1,156.0
+157,czr,Caesars Entertainment Inc,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.caesars.com/,https://static.finnhub.io/logo/45d618da-80cc-11ea-884e-00000000092a.png,1590895,1,157.0
+158,dish,DISH Network Corp,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://ir.dish.com/,https://static.finnhub.io/logo/c9b0175c-80df-11ea-a0ec-00000000092a.png,1001082,1,158.0
+159,dltr,Dollar Tree Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.dollartree.com/,https://static.finnhub.io/logo/d277a94a-80df-11ea-8f0a-00000000092a.png,935703,1,159.0
+160,dxcm,Dexcom Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.dexcom.com/,https://static.finnhub.io/logo/fb3c517a-80df-11ea-a0a0-00000000092a.png,1093557,1,160.0
+161,ea,Electronic Arts Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://www.ea.com/,https://static.finnhub.io/logo/556815ac-80e0-11ea-bb14-00000000092a.png,712515,1,161.0
+162,lnt,Alliant Energy Corp,NASDAQ NMS - GLOBAL MARKET,USD,Utilities,https://www.alliantenergy.com/,https://static.finnhub.io/logo/1981fcae-80ec-11ea-a4b8-00000000092a.png,352541,1,162.0
+163,fang,Diamondback Energy Inc,NASDAQ NMS - GLOBAL MARKET,USD,Energy,https://ir.diamondbackenergy.com/,https://static.finnhub.io/logo/fe1ab98ccc6f7867a191970f03152cff56846b7811399704b9d4be280d895b5b.png,1539838,1,163.0
+164,ebay,eBay Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.ebayinc.com/,https://static.finnhub.io/logo/919a6270-826a-11ea-abe9-00000000092a.png,1065088,1,164.0
+165,lkq,LKQ Corp,NASDAQ NMS - GLOBAL MARKET,USD,Distributors,https://www.lkqcorp.com/,https://static.finnhub.io/logo/0846719a1ab7311db60cef58b6985f4e9269ceb9eaf89e63efc354b2188280a1.png,1065696,1,165.0
+166,googl,Alphabet Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://abc.xyz/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/GOOGL.png,1652044,1,166.0
+167,mar,Marriott International Inc,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.marriott.com/,https://static.finnhub.io/logo/1f7dc93a-80ec-11ea-a5dc-00000000092a.png,1048286,1,167.0
+168,mchp,Microchip Technology Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.microchip.com/,https://static.finnhub.io/logo/35e836b8-80e0-11ea-855a-00000000092a.png,827054,1,168.0
+169,lrcx,Lam Research Corp,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.lamresearch.com/,https://static.finnhub.io/logo/b05d9f52-80e0-11ea-8823-00000000092a.png,707549,1,169.0
+170,mdlz,Mondelez International Inc,NASDAQ NMS - GLOBAL MARKET,USD,Food Products,https://www.mondelezinternational.com/,https://static.finnhub.io/logo/10b5dc9a-80ec-11ea-897a-00000000092a.png,1103982,1,170.0
+171,meta,Meta Platforms Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://www.facebook.com,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/FB.png,1326801,1,171.0
+172,mktx,Marketaxess Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.marketaxess.com/,https://static.finnhub.io/logo/4a309d80-80e1-11ea-8514-00000000092a.png,1278021,1,172.0
+173,mnst,Monster Beverage Corp,NASDAQ NMS - GLOBAL MARKET,USD,Beverages,http://monsterbevcorp.com/,https://static.finnhub.io/logo/18126d0c-80e0-11ea-a414-00000000092a.png,865752,1,173.0
+174,mrna,Moderna Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.modernatx.com/,https://static.finnhub.io/logo/a024deee-80da-11ea-9046-00000000092a.png,1682852,1,174.0
+175,mtch,Match Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://www.mtch.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/4295908221.png,891103,1,175.0
+176,mpwr,Monolithic Power Systems Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.monolithicpower.com/,https://static.finnhub.io/logo/3ec1921c-80e1-11ea-b9d8-00000000092a.png,1280452,1,176.0
+177,msft,Microsoft Corp,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.microsoft.com/en-us,https://static.finnhub.io/logo/25e313016e9fac0f4b78bbd7e3afded45a8136b17f450c262aea14beed438191.png,789019,1,177.0
+178,mu,Micron Technology Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.micron.com/,https://static.finnhub.io/logo/33e8930c-80ec-11ea-a30a-00000000092a.png,723125,1,178.0
+179,ndaq,Nasdaq Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.nasdaq.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/NDAQ_8589934167.png,1120193,1,179.0
+180,nlok,NortonLifeLock Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.nortonlifelock.com/,https://static.finnhub.io/logo/a14f7054-80e0-11ea-8378-00000000092a.png,849399,1,180.0
+181,ntrs,Northern Trust Corp,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.northerntrust.com/united-states/,https://static.finnhub.io/logo/729a6714ac01ab49a6f558cdeaf2d29037d313f87e6acd4af638a8152a23b9fc.png,73124,1,181.0
+182,nwl,Newell Brands Inc,NASDAQ NMS - GLOBAL MARKET,USD,Consumer products,https://www.newellbrands.com/,https://static.finnhub.io/logo/43c3da30-80ec-11ea-a6ea-00000000092a.png,814453,1,182.0
+183,nvda,NVIDIA Corp,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.nvidia.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/NVDA.png,1045810,1,183.0
+184,allk,Allakos Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://www.allakos.com/,https://static.finnhub.io/logo/7358df46-81d5-11ea-b3b3-00000000092a.png,1564824,1,184.0
+185,nwsa,News Corp,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://newscorp.com/,https://static.finnhub.io/logo/38632848-80ce-11ea-a34f-00000000092a.png,1564708,1,185.0
+186,odfl,Old Dominion Freight Line Inc,NASDAQ NMS - GLOBAL MARKET,USD,Road and Rail,https://www.odfl.com/,https://static.finnhub.io/logo/8b7ba59a51614579f97c95184c2a54ab36d44842d9bf5350e077217523059382.png,878927,1,186.0
+187,pcar,Paccar Inc,NASDAQ NMS - GLOBAL MARKET,USD,Machinery,https://www.paccar.com/,https://static4.finnhub.io/file/publicdatany2/stock_logo/PCAR_4295907525.jpg,75362,1,187.0
+188,nxpi,NXP Semiconductors NV,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.nxp.com/,https://static.finnhub.io/logo/86154d10-80c9-11ea-9926-00000000092a.png,1413447,1,188.0
+189,orly,O'Reilly Automotive Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://corporate.oreillyauto.com/corporate/,https://static.finnhub.io/logo/e7e4dff0-826a-11ea-8801-00000000092a.png,898173,1,189.0
+190,payx,Paychex Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.paychex.com/,https://static.finnhub.io/logo/acaa8fac-80e0-11ea-9d58-00000000092a.png,723531,1,190.0
+191,pfg,Principal Financial Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Insurance,https://www.principal.com/,https://static.finnhub.io/logo/52a59ab6-80ec-11ea-b750-00000000092a.png,1126328,1,191.0
+192,rost,Ross Stores Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.rossstores.com/,https://static.finnhub.io/logo/d0674d8a-826a-11ea-8077-00000000092a.png,745732,1,192.0
+193,sbac,SBA Communications Corp,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,https://ir.sbasite.com/overview/default.aspx,https://static.finnhub.io/logo/19c8edbbf482503d3a876417a19001cfb20a28894f61df4606c75b8d5657da21.png,1034054,1,193.0
+194,qcom,Qualcomm Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.qualcomm.com/,https://static.finnhub.io/logo/28159d10-80e1-11ea-b725-00000000092a.png,804328,1,194.0
+195,pool,Pool Corp,NASDAQ NMS - GLOBAL MARKET,USD,Distributors,https://www.poolcorp.com/,https://static.finnhub.io/logo/ac59de52-80e0-11ea-9ff4-00000000092a.png,945841,1,195.0
+196,pep,PepsiCo Inc,NASDAQ NMS - GLOBAL MARKET,USD,Beverages,https://www.pepsico.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/PEP_4295904718.png,77476,1,196.0
+197,sbux,Starbucks Corp,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.starbucks.com/,https://static.finnhub.io/logo/8d4c97ac-80e0-11ea-b957-00000000092a.png,829224,1,197.0
+198,reg,Regency Centers Corp,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,https://www.regencycenters.com/,https://static.finnhub.io/logo/5ecc68e8-80ec-11ea-af0b-00000000092a.png,910606,1,198.0
+199,qrvo,Qorvo Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.qorvo.com/,https://static.finnhub.io/logo/6008ddde-80d1-11ea-8e0e-00000000092a.png,1604778,1,199.0
+200,ptc,PTC Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.ptc.com/,https://static.finnhub.io/logo/29d81df0-80e1-11ea-8920-00000000092a.png,857005,1,200.0
+201,penn,PENN Entertainment Inc,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.pngaming.com/,https://static.finnhub.io/logo/aeca4e7e-80e0-11ea-b61c-00000000092a.png,921738,1,201.0
+202,pypl,PayPal Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.paypal.com/,https://static.finnhub.io/logo/58e310c0-80d2-11ea-8993-00000000092a.png,1633917,1,202.0
+203,regn,Regeneron Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.regeneron.com/,https://static.finnhub.io/logo/94aceb0a-80e0-11ea-a230-00000000092a.png,872589,1,203.0
+204,amgn,Amgen Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.amgen.com/,https://static.finnhub.io/logo/06a226980337772e10ad0953d2904b1be6d15866d212e9912efaea5850757690.png,318154,1,204.0
+205,snps,Synopsys Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.synopsys.com/,https://static.finnhub.io/logo/b5dff9e4-80e0-11ea-b347-00000000092a.png,883241,1,205.0
+206,stx,Seagate Technology Holdings PLC,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://investors.seagate.com/overview/default.aspx,https://static.finnhub.io/logo/1b9ae09b2197a137d5e26ef7606d068678109eab18fefac2f4994c3ab827a080.png,1137789,1,206.0
+207,tech,Bio-Techne Corp,NASDAQ NMS - GLOBAL MARKET,USD,Life Sciences Tools and Services,https://www.bio-techne.com/,https://static.finnhub.io/logo/21c90d484b75f48b0c3943f2cd9208034fc36add542c71254724b6e6e173036c.png,842023,1,207.0
+208,ter,Teradyne Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.teradyne.com/,https://static.finnhub.io/logo/8211e574-80ec-11ea-b01d-00000000092a.png,97210,1,208.0
+209,swks,Skyworks Solutions Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.skyworksinc.com/,https://static.finnhub.io/logo/6d9737aa218175cf0ecab9fbfde6531a45cb826eab7877356403e5b905bcca2f.png,4127,1,209.0
+210,trmb,Trimble Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.trimble.com/,https://static.finnhub.io/logo/f89b3dba-80e0-11ea-a642-00000000092a.png,864749,1,210.0
+211,trow,T Rowe Price Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.troweprice.com,https://static.finnhub.io/logo/f20081c2-80e0-11ea-aa51-00000000092a.png,1113169,1,211.0
+212,ttwo,Take-Two Interactive Software Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://www.take2games.com/,https://static.finnhub.io/logo/c1e64458-80e0-11ea-8873-00000000092a.png,946581,1,212.0
+213,tsla,Tesla Inc,NASDAQ NMS - GLOBAL MARKET,USD,Automobiles,https://www.tesla.com/,https://static.finnhub.io/logo/2dd96524-80c9-11ea-aaac-00000000092a.png,1318605,1,213.0
+214,tsco,Tractor Supply Co,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.tractorsupply.com/,https://static.finnhub.io/logo/c382b098-80e0-11ea-a382-00000000092a.png,916365,1,214.0
+215,txn,Texas Instruments Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.ti.com/,https://static.finnhub.io/logo/8e047d7e-80ec-11ea-a11f-00000000092a.png,97476,1,215.0
+216,tmus,T-Mobile US Inc,NASDAQ NMS - GLOBAL MARKET,USD,Telecommunication,https://www.t-mobile.com/,https://static.finnhub.io/logo/4ffaa8b8-80ec-11ea-94ca-00000000092a.png,1283699,1,216.0
+217,ual,United Airlines Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Airlines,https://ir.united.com/,https://static.finnhub.io/logo/b3f34b67dcba1725d92ac006206475d24142031e7f30415f77010a101e9fae1b.png,100517,1,217.0
+218,vrsk,Verisk Analytics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Professional Services,https://www.verisk.com,https://static.finnhub.io/logo/fe905336-80fe-11ea-adc8-00000000092a.png,1442145,1,218.0
+219,ulta,Ulta Beauty Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.ulta.com/,https://static.finnhub.io/logo/d10866ba-80e0-11ea-9adf-00000000092a.png,1403568,1,219.0
+220,vrtx,Vertex Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.vrtx.com/,https://static.finnhub.io/logo/feec7ad8-80e0-11ea-ac96-00000000092a.png,875320,1,220.0
+221,vtrs,Viatris Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,https://www.viatris.com/en,https://static.finnhub.io/logo/bb69368ad1567617f611958c6dbb56e67edc624e4531b680597d2d17e8dcace8.png,1792044,1,221.0
+222,vrsn,Verisign Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.verisign.com/,https://static.finnhub.io/logo/9adf6b51871316924a9578bea95b2d64a4227d34ba3b664d3826fdba28ff23ae.png,1014473,1,222.0
+223,wba,Walgreens Boots Alliance Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.walgreensbootsalliance.com/,https://static.finnhub.io/logo/9cc9acf0-80ec-11ea-a362-00000000092a.png,1618921,1,223.0
+224,ntap,NetApp Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.netapp.com/,https://static.finnhub.io/logo/8aa1beee-80e0-11ea-85fc-00000000092a.png,1002047,1,224.0
+225,xel,Xcel Energy Inc,NASDAQ NMS - GLOBAL MARKET,USD,Utilities,https://www.xcelenergy.com/,https://static.finnhub.io/logo/ad4fb250-80ec-11ea-950a-00000000092a.png,72903,1,225.0
+226,xray,DENTSPLY SIRONA Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.dentsplysirona.com/,https://static.finnhub.io/logo/27b1f30a-80e1-11ea-bdab-00000000092a.png,818479,1,226.0
+227,zbra,Zebra Technologies Corp,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.zebra.com/,https://static.finnhub.io/logo/19363bc2-80e1-11ea-be98-00000000092a.png,877212,1,227.0
+228,aap,Advance Auto Parts Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://shop.advanceautoparts.com/,https://static.finnhub.io/logo/5fdef210-80eb-11ea-8a31-00000000092a.png,1158449,1,228.0
+229,zion,Zions Bancorporation NA,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.zionsbank.com/,https://static.finnhub.io/logo/1ab22e6c-80e1-11ea-8246-00000000092a.png,109380,1,229.0
+230,wynn,Wynn Resorts Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.wynnresorts.com/,https://static.finnhub.io/logo/acba626ebfc3757928c79f34ba0291de64d34a185fce74db448210806384f2dd.png,1174922,1,230.0
+231,a,Agilent Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.agilent.com/,https://static.finnhub.io/logo/5f1f8412-80eb-11ea-bd05-00000000092a.png,1090872,1,231.0
+232,abbv,Abbvie Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Biotechnology,https://www.abbvie.com/,https://static.finnhub.io/logo/8806d72c-80cd-11ea-b0f0-00000000092a.png,1551152,1,232.0
+233,abc,Amerisourcebergen Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.amerisourcebergen.com/,https://static.finnhub.io/logo/984684bcb4bd8dbd25efd66e89a3e9b1529e45333e9cbcefbbb50b1d8fdd44d2.png,1140859,1,233.0
+234,adm,Archer-Daniels-Midland Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.adm.com/,https://static.finnhub.io/logo/633db98c-80eb-11ea-ab18-00000000092a.png,7084,1,234.0
+235,abt,Abbott Laboratories,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.abbott.com/,https://static.finnhub.io/logo/d90fadbf0b79644dfb7ab6f63b510b0e690db067d5a36ebcbaebaf342c0728d0.png,1800,1,235.0
+236,aee,Ameren Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.ameren.com/,https://static.finnhub.io/logo/643922d8-80eb-11ea-b89f-00000000092a.png,1002910,1,236.0
+237,aes,AES Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.aes.com/,https://static.finnhub.io/logo/dd2e38bf724fd9d5860157f55d57588ba0ea09e12d3ac1b9361148d013d566d4.png,874761,1,237.0
+238,afl,Aflac Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.aflac.com/,https://static.finnhub.io/logo/669fcffe-80eb-11ea-8a69-00000000092a.png,4977,1,238.0
+239,acn,Accenture PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.accenture.com/ie-en/,https://static.finnhub.io/logo/d97049de-8278-11ea-8ac9-00000000092a.png,1467373,1,239.0
+240,ajg,Arthur J. Gallagher & Co.,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.ajg.com/,https://static.finnhub.io/logo/6ad765be-80eb-11ea-97ea-00000000092a.png,354190,1,240.0
+241,aiz,Assurant Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.assurant.com/,https://static.finnhub.io/logo/6d03fe00-80eb-11ea-a0c7-00000000092a.png,1267238,1,241.0
+242,alk,Alaska Air Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Airlines,https://investor.alaskaair.com/,https://static.finnhub.io/logo/6f0f3ff0-80eb-11ea-adee-00000000092a.png,766421,1,242.0
+243,alb,Albemarle Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.albemarle.com/,https://static.finnhub.io/logo/4ef8740ea71ccbddb20e0dcfc8e82c9029f79efda1e34947efece24c8974199c.png,915913,1,243.0
+244,aig,American International Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.aig.com/individual,https://static.finnhub.io/logo/69801f92-80eb-11ea-a320-00000000092a.png,5272,1,244.0
+245,all,Allstate Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.allstateinvestors.com/investor-overview?c=93125&p=irol-irhome,https://static.finnhub.io/logo/e0a6bc18-8278-11ea-aad1-00000000092a.png,899051,1,245.0
+246,alle,Allegion PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://www.allegion.com/corp/en/index.html,https://static.finnhub.io/logo/57a8176a6abfdd7d5a24ec8d7802b8ccd943b7e6b0f435d6af062dab03864422.png,1579241,1,246.0
+247,amp,Ameriprise Financial Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.ameriprise.com/,https://static.finnhub.io/logo/71b42062-80eb-11ea-a0bc-00000000092a.png,820027,1,247.0
+248,ame,AMETEK Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.ametek.com/,https://static.finnhub.io/logo/70aae254-80eb-11ea-8bb6-00000000092a.png,1037868,1,248.0
+249,amt,American Tower Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.americantower.com/,https://static.finnhub.io/logo/72058208-80eb-11ea-bbb0-00000000092a.png,1053507,1,249.0
+250,aos,A O Smith Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://www.aosmith.com/,https://static.finnhub.io/logo/73381be8-80eb-11ea-b385-00000000092a.png,91142,1,250.0
+251,apd,Air Products and Chemicals Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.airproducts.com/,https://static.finnhub.io/logo/74581b6e-80eb-11ea-a665-00000000092a.png,2969,1,251.0
+252,aon,Aon PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.aon.com/,https://static.finnhub.io/logo/aa9668652232c8e21ee7ff27ca3f3a49a12c07c6d86670032b41608efb282982.png,315293,1,252.0
+253,anet,Arista Networks Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Communications,https://www.arista.com/en/,https://static.finnhub.io/logo/5c1639fa-81b4-11ea-a6d0-00000000092a.png,1596532,1,253.0
+254,aph,Amphenol Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.amphenol.com/,https://static.finnhub.io/logo/74ad03fe-80eb-11ea-a501-00000000092a.png,820313,1,254.0
+255,ato,Atmos Energy Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.atmosenergy.com/,https://static.finnhub.io/logo/77cd59a2-80eb-11ea-b2f2-00000000092a.png,731802,1,255.0
+256,awk,American Water Works Company Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.amwater.com/,https://static.finnhub.io/logo/7abeb7a8-80eb-11ea-9cc9-00000000092a.png,1410636,1,256.0
+257,are,Alexandria Real Estate Equities Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.are.com/,https://static.finnhub.io/logo/ffde2ccf9a1b68d8c0417d434712742c97a013bed497f0bcafbd67c6c48c3838.png,1035443,1,257.0
+258,aptv,Aptiv PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Auto Components,https://www.aptiv.com,https://static.finnhub.io/logo/56ba8998-80cb-11ea-ade4-00000000092a.png,1521332,1,258.0
+259,avb,Avalonbay Communities Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.avaloncommunities.com/,https://static.finnhub.io/logo/7940482e-80eb-11ea-9e46-00000000092a.png,915912,1,259.0
+260,avy,Avery Dennison Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Packaging,https://www.averydennison.com/,https://static.finnhub.io/logo/79d9e86c-80eb-11ea-acfe-00000000092a.png,8818,1,260.0
+261,ba,Boeing Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.boeing.com/,https://static.finnhub.io/logo/7f18239e-80eb-11ea-b544-00000000092a.png,12927,1,261.0
+262,bac,Bank of America Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.bankofamerica.com,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BAC.png,70858,1,262.0
+263,bax,Baxter International Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.baxter.com/,https://static.finnhub.io/logo/7fd00f9c-80eb-11ea-95bb-00000000092a.png,10456,1,263.0
+264,bbwi,Bath & Body Works Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.bbwinc.com/,https://static.finnhub.io/logo/1b846d4a-80ec-11ea-b03e-00000000092a.png,701985,1,264.0
+265,bdx,Becton Dickinson and Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.bd.com/,https://static.finnhub.io/logo/82e1f20c-80eb-11ea-b25d-00000000092a.png,10795,1,265.0
+266,bio,Bio Rad Laboratories Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.bio-rad.com/,https://static.finnhub.io/logo/44edee0a-80df-11ea-9ec3-00000000092a.png,12208,1,266.0
+267,bby,Best Buy Co Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.bestbuy.com/,https://static.finnhub.io/logo/81b71688-80eb-11ea-8a5b-00000000092a.png,764478,1,267.0
+268,bk,Bank of New York Mellon Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.bnymellon.com/,https://static.finnhub.io/logo/f1e8660c-8278-11ea-a415-00000000092a.png,1390777,1,268.0
+269,axp,American Express Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.americanexpress.com/,https://static.finnhub.io/logo/7c511c66-80eb-11ea-83d7-00000000092a.png,4962,1,269.0
+270,br,Broadridge Financial Solutions Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.broadridge.com/,https://static.finnhub.io/logo/8c4db812-80eb-11ea-a03a-00000000092a.png,1383312,1,270.0
+271,bmy,Bristol-Myers Squibb Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.bms.com/,https://static.finnhub.io/logo/8b628318-80eb-11ea-93a2-00000000092a.png,14272,1,271.0
+272,bro,Brown & Brown Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.bbinsurance.com/,https://static.finnhub.io/logo/8d4bb0d8-80eb-11ea-b804-00000000092a.png,79282,1,272.0
+273,azo,Autozone Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.autozone.com/,https://static.finnhub.io/logo/7e0ca700-80eb-11ea-bd89-00000000092a.png,866787,1,273.0
+274,bsx,Boston Scientific Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.bostonscientific.com/,https://static.finnhub.io/logo/8ee22dde-80eb-11ea-9789-00000000092a.png,885725,1,274.0
+275,bx,Blackstone Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.blackstone.com/,https://static.finnhub.io/logo/933284c8-80eb-11ea-b057-00000000092a.png,1393818,1,275.0
+276,bxp,Boston Properties Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.bxp.com/,https://static.finnhub.io/logo/908869c8-80eb-11ea-b9d6-00000000092a.png,1037540,1,276.0
+277,sivb,SVB Financial Group,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.svb.com/,https://static.finnhub.io/logo/1fbbb8c43e148c0b3b8648e5ec5a5d9008616203f19162e3973e79435b02ea11.png,719739,1,277.0
+278,c,Citigroup Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,http://www.citigroup.com/,https://static.finnhub.io/logo/93e64c9c-80eb-11ea-805d-00000000092a.png,831001,1,278.0
+279,cat,Caterpillar Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.caterpillar.com/en.html,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/4295903678.jpeg,18230,1,279.0
+280,carr,Carrier Global Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://www.carrier.com/,https://static.finnhub.io/logo/603e44f9a46419a67a8a0e59358d8fa90f116ba0bd9735830f2b11886a71fd52.png,1783180,1,280.0
+281,cbre,CBRE Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.cbre.us,https://static.finnhub.io/logo/96608490-80eb-11ea-a287-00000000092a.png,1138118,1,281.0
+282,cci,Crown Castle Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.crowncastle.com/,https://static.finnhub.io/logo/9955c1da-80eb-11ea-9b73-00000000092a.png,1051470,1,282.0
+283,cday,Ceridian HCM Holding Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://investors.ceridian.com/overview/default.aspx,https://static.finnhub.io/logo/3da179a75ee0a0b5064738cfdc79ace212dc770b203df04d3ffbfe92274e0663.png,1725057,1,283.0
+284,cma,Comerica Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.comerica.com/,https://static.finnhub.io/logo/9e86587471234fdad18123d132d5b66e368edaf5a527a6618c12a7f5cc1279bd.png,28412,1,284.0
+285,dhi,D R Horton Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.drhorton.com/,https://static.finnhub.io/logo/397ce09a79a25513f426bce1f02302bbe45178c074100dbe1c09d74d3fcaaa80.png,882184,1,285.0
+286,dov,Dover Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.dovercorporation.com/,https://static.finnhub.io/logo/c1b83b1a-80eb-11ea-957d-00000000092a.png,29905,1,286.0
+287,dri,Darden Restaurants Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.darden.com,https://static.finnhub.io/logo/c375d95c-80eb-11ea-817c-00000000092a.png,940944,1,287.0
+288,ce,Celanese Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.celanese.com/,https://static.finnhub.io/logo/9a354dde-80eb-11ea-9454-00000000092a.png,1306830,1,288.0
+289,dg,Dollar General Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.dollargeneral.com/,https://static.finnhub.io/logo/f9e89aa6-82a3-11ea-bcf8-00000000092a.png,29534,1,289.0
+290,cmg,Chipotle Mexican Grill Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.chipotle.com/,https://static.finnhub.io/logo/a551a6c2-80eb-11ea-a89e-00000000092a.png,1058090,1,290.0
+291,dgx,Quest Diagnostics Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.questdiagnostics.com/,https://static.finnhub.io/logo/bcfcc2be-80eb-11ea-b2d4-00000000092a.png,1022079,1,291.0
+292,ccl,Carnival Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.carnivalcorp.com/,https://static.finnhub.io/logo/9994e2b0-80eb-11ea-a0cb-00000000092a.png,815097,1,292.0
+293,chd,Church & Dwight Co Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://churchdwight.com/,https://static.finnhub.io/logo/80497981115775795530c2304913f6f51722baec9f0cd47eb4115e3d16f2ff4b.png,313927,1,293.0
+294,dow,Dow Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://investors.dow.com/,https://static.finnhub.io/logo/d809bb30e681dc3abf1fa05dc6154f5ce1ca51b61eadafdf15369c1c4d37f99b.png,1751788,1,294.0
+295,dfs,Discover Financial Services,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.discover.com/,https://static.finnhub.io/logo/bcb852c0-80eb-11ea-b6e7-00000000092a.png,1393612,1,295.0
+296,duk,Duke Energy Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.duke-energy.com/,https://static.finnhub.io/logo/c6386312-80eb-11ea-a9c6-00000000092a.png,1326160,1,296.0
+297,dre,Duke Realty Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.dukerealty.com/,https://static.finnhub.io/logo/c2b783b4-80eb-11ea-9a9a-00000000092a.png,783280,1,297.0
+298,cf,CF Industries Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.cfindustries.com/,https://static.finnhub.io/logo/9b57a636-80eb-11ea-8738-00000000092a.png,1324404,1,298.0
+299,dvn,Devon Energy Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.devonenergy.com/,https://static.finnhub.io/logo/c6b217be-80eb-11ea-af1d-00000000092a.png,1090012,1,299.0
+300,ecl,Ecolab Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.ecolab.com/,https://static.finnhub.io/logo/310f9a68901ccb666997c890b733d4af9872166796de8310822ee896fb970a3f.png,31462,1,300.0
+301,hd,Home Depot Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.homedepot.com/,https://static.finnhub.io/logo/f3d21b34-80eb-11ea-9fb5-00000000092a.png,354950,1,301.0
+302,dte,DTE Energy Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.newlook.dteenergy.com/,https://static.finnhub.io/logo/c4c6a66c-80eb-11ea-a459-00000000092a.png,936340,1,302.0
+303,eix,Edison International,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.edison.com/,https://static.finnhub.io/logo/cbccd574-80eb-11ea-ac7b-00000000092a.png,827052,1,303.0
+304,glw,Corning Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.corning.com/,https://static.finnhub.io/logo/ec2c31c6-80eb-11ea-946c-00000000092a.png,24741,1,304.0
+305,dva,DaVita Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.davita.com/,https://static.finnhub.io/logo/c5ccdcdc-80eb-11ea-9165-00000000092a.png,927066,1,305.0
+306,wdc,Western Digital Corp,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.westerndigital.com/,https://static.finnhub.io/logo/614eaedc2d32b02535d899770c447ff80b1fef23bd17a0f30cec4ea863891044.png,106040,1,306.0
+307,gs,Goldman Sachs Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.goldmansachs.com/,https://static.finnhub.io/logo/7ba3bd9e8fc91f97252e3b58f24fe98824e71ab51ac7805cec819dc88f10e7de.png,886982,1,307.0
+308,dxc,DXC Technology Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://dxc.com/us/en,https://static.finnhub.io/logo/12afb9ee-8279-11ea-a94d-00000000092a.png,1688568,1,308.0
+309,etn,Eaton Corporation PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.eaton.com/,https://static.finnhub.io/logo/d2178ec6-80eb-11ea-a096-00000000092a.png,1551182,1,309.0
+310,ed,Consolidated Edison Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.conedison.com/,https://static.finnhub.io/logo/24f921dc-8279-11ea-9a09-00000000092a.png,1047862,1,310.0
+311,hsy,Hershey Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.thehersheycompany.com/,https://static.finnhub.io/logo/f2b115ad22f1c30d69a33526154bd236297b2162d2cc21642cd3b508818b4d3b.png,47111,1,311.0
+312,jnj,Johnson & Johnson,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.jnj.com/,https://static.finnhub.io/logo/0a900736-80ec-11ea-8224-00000000092a.png,200406,1,312.0
+313,jpm,JPMorgan Chase & Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.jpmorganchase.com/,https://static.finnhub.io/logo/0bf9570a-80ec-11ea-9e21-00000000092a.png,19617,1,313.0
+314,ko,Coca-Cola Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Beverages,https://www.coca-colacompany.com/,https://static.finnhub.io/logo/12f0377a-80ec-11ea-896a-00000000092a.png,21344,1,314.0
+315,kmx,Carmax Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.carmax.com/,https://static.finnhub.io/logo/2879f1e14e28ba6a8ddfa0976c76da74189bd418a0c3505ebd333d3c7efb1b85.png,1170010,1,315.0
+316,ldos,Leidos Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Professional Services,https://www.leidos.com/,https://static.finnhub.io/logo/6a70aab0-80ec-11ea-b140-00000000092a.png,1336920,1,316.0
+317,leg,Leggett & Platt Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://leggett.com/,https://static.finnhub.io/logo/5e2230cc2a5c21f9fa14b3e7606d0fac3df9217b811e3743301fa11c8fc0c684.png,58492,1,317.0
+318,mcd,McDonald's Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.mcdonalds.com/us/en-us.html,https://static.finnhub.io/logo/1fc48922e8f6853d63649be8c022bc451941771d13aefd69960f6bd1c6e726ed.png,63908,1,318.0
+319,lin,Linde PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.linde.com/,https://static.finnhub.io/logo/b8fe2cdc-81d4-11ea-bd4e-00000000092a.png,1707925,1,319.0
+320,lumn,Lumen Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Telecommunication,https://www.centurylink.com/,https://static.finnhub.io/logo/b2f04cc0-80eb-11ea-a434-00000000092a.png,18926,1,320.0
+321,lyb,LyondellBasell Industries NV,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.lyondellbasell.com/,https://static.finnhub.io/logo/d3871fc8-80c9-11ea-8168-00000000092a.png,1489393,1,321.0
+322,mco,Moody's Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.moodys.com/,https://static.finnhub.io/logo/21b77074-80ec-11ea-a2fe-00000000092a.png,1059556,1,322.0
+323,mck,Mckesson Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.mckesson.com/,https://static.finnhub.io/logo/20acef66-80ec-11ea-9004-00000000092a.png,927653,1,323.0
+324,mas,Masco Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://masco.com/,https://static.finnhub.io/logo/f733abfaa82424a088ae7010ead7d371b7f6579b20393e2cf842ecda43a4e1e6.png,62996,1,324.0
+325,low,Lowe's Companies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,http://media.lowes.com/,https://static.finnhub.io/logo/1a543662-80ec-11ea-962e-00000000092a.png,60667,1,325.0
+326,mdt,Medtronic PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.medtronic.com/,https://static.finnhub.io/logo/23418fdc-80ec-11ea-b2ad-00000000092a.png,1613103,1,326.0
+327,mkc,McCormick & Company Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.mccormick.com/,https://static.finnhub.io/logo/283299b6-80ec-11ea-a748-00000000092a.png,63754,1,327.0
+328,met,MetLife Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.metlife.com/,https://static.finnhub.io/logo/23fa7ee8-80ec-11ea-b9be-00000000092a.png,1099219,1,328.0
+329,mgm,MGM Resorts International,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.mgmresorts.com/,https://static.finnhub.io/logo/2545909a-80ec-11ea-ac68-00000000092a.png,789570,1,329.0
+330,mmc,Marsh & McLennan Companies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.marshmclennan.com/,https://static.finnhub.io/logo/0dcbb2b38c092b479f704d3951261861da99b7990ad086d13815d96c4a79c5ea.png,62709,1,330.0
+331,mo,Altria Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Tobacco,https://www.altria.com/,https://static.finnhub.io/logo/002a95625a927e5c06c8491f073040b874a1ab4f55d0e779c5e5492ff0e3239d.png,764180,1,331.0
+332,bwa,Borgwarner Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Auto Components,https://www.borgwarner.com/,https://static.finnhub.io/logo/fcb21b76-8278-11ea-affb-00000000092a.png,908255,1,332.0
+333,mrk,Merck & Co Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.merck.com/,https://static.finnhub.io/logo/2eedcaa6-80ec-11ea-853f-00000000092a.png,310158,1,333.0
+334,mro,Marathon Oil Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.marathonoil.com/,https://static.finnhub.io/logo/2f57969a-80ec-11ea-a60d-00000000092a.png,101778,1,334.0
+335,mpc,Marathon Petroleum Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.marathonpetroleum.com/,https://static.finnhub.io/logo/3fcc7474-80cb-11ea-83e4-00000000092a.png,1510295,1,335.0
+336,ms,Morgan Stanley,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.morganstanley.com/,https://static.finnhub.io/logo/2fa6e0cc-80ec-11ea-9393-00000000092a.png,895421,1,336.0
+337,mtb,M&T Bank Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.mtb.com/,https://static.finnhub.io/logo/30d4609c-80ec-11ea-8ba5-00000000092a.png,36270,1,337.0
+338,mtd,Mettler-Toledo International Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.mt.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/MTD.svg,1037646,1,338.0
+339,msi,Motorola Solutions Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Communications,https://www.motorolasolutions.com,https://static.finnhub.io/logo/2d51c630-80ec-11ea-be27-00000000092a.png,68505,1,339.0
+340,nee,Nextera Energy Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.nexteraenergy.com/,https://static.finnhub.io/logo/e1c67092-80eb-11ea-b610-00000000092a.png,753308,1,340.0
+341,msci,MSCI Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.msci.com/,https://static.finnhub.io/logo/353f2fa2-80ec-11ea-84d6-00000000092a.png,1408198,1,341.0
+342,nclh,Norwegian Cruise Line Holdings Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.nclhltd.com/,https://static.finnhub.io/logo/11f658d4f694f9c02c757031862ef93a50badc3344e7193e69183a3b1eb46ff0.png,1513761,1,342.0
+343,ni,NiSource Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.nisource.com/,https://static.finnhub.io/logo/3b042364-80ec-11ea-a3c4-00000000092a.png,1111711,1,343.0
+344,noc,Northrop Grumman Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.northropgrumman.com/,https://static.finnhub.io/logo/3e3d9eda-80ec-11ea-810a-00000000092a.png,1133421,1,344.0
+345,now,ServiceNow Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.servicenow.com/,https://static.finnhub.io/logo/8023521c-80cc-11ea-9907-00000000092a.png,1373715,1,345.0
+346,nue,Nucor Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Metals and Mining,https://nucor.com/,https://static.finnhub.io/logo/61f6fa71dcc06483a3992eb1285beddd4a1d668f622c8a324412e5fc6828d664.png,73309,1,346.0
+347,nlsn,Nielsen Holdings PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Professional Services,https://www.nielsen.com/,https://static.finnhub.io/logo/56db3b78-80ca-11ea-860e-00000000092a.png,1492633,1,347.0
+348,nsc,Norfolk Southern Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Road and Rail,http://www.nscorp.com/,https://static.finnhub.io/logo/40989d8c-80ec-11ea-9189-00000000092a.png,702165,1,348.0
+349,nvr,NVR Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.nvrinc.com/,https://static.finnhub.io/logo/432bfe4c-80ec-11ea-8f50-00000000092a.png,906163,1,349.0
+350,pgr,Progressive Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.progressive.com/,https://static.finnhub.io/logo/5339a36c-80ec-11ea-bfff-00000000092a.png,80661,1,350.0
+351,pfe,Pfizer Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.pfizer.com/,https://static.finnhub.io/logo/5163194a-80ec-11ea-8a20-00000000092a.png,78003,1,351.0
+352,phm,Pultegroup Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.pultegroupinc.com/,https://static.finnhub.io/logo/538406a4-80ec-11ea-afbb-00000000092a.png,822416,1,352.0
+353,ph,Parker-Hannifin Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.parker.com/portal/site/PARKER/menuitem.b90576e27a4d71ae1bfcc510237ad1ca/?vgnextoid=c38888b5bd16e010VgnVCM1000000308a8c0RCRD&vgnextfmt=EN,https://static.finnhub.io/logo/52fb881e-80ec-11ea-9c1b-00000000092a.png,76334,1,353.0
+354,pki,PerkinElmer Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.perkinelmer.com/,https://static.finnhub.io/logo/560b48b4-80ec-11ea-a26c-00000000092a.png,31791,1,354.0
+355,pld,Prologis Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.prologis.com/,https://static.finnhub.io/logo/6ff93222-80eb-11ea-8e84-00000000092a.png,1045609,1,355.0
+356,ppg,PPG Industries Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.ppg.com/,https://static.finnhub.io/logo/5a8e2c2e-80ec-11ea-9a08-00000000092a.png,79879,1,356.0
+357,psa,Public Storage,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.publicstorage.com/,https://static.finnhub.io/logo/5bb9e9a4-80ec-11ea-b327-00000000092a.png,1393311,1,357.0
+358,pnc,PNC Financial Services Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.pnc.com/,https://static.finnhub.io/logo/595585fe-80ec-11ea-9ee3-00000000092a.png,713676,1,358.0
+359,pm,Philip Morris International Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Tobacco,https://www.pmi.com/,https://static.finnhub.io/logo/58416e9a-80ec-11ea-a68c-00000000092a.png,1413329,1,359.0
+360,pkg,Packaging Corp of America,"NEW YORK STOCK EXCHANGE, INC.",USD,Packaging,https://www.packagingcorp.com/,https://static.finnhub.io/logo/55c64d68-80ec-11ea-881b-00000000092a.png,75677,1,360.0
+361,psx,Phillips 66,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.phillips66.com/,https://static.finnhub.io/logo/861c8692-80cc-11ea-8e76-00000000092a.png,1534701,1,361.0
+362,pru,Prudential Financial Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.prudential.com/,https://static.finnhub.io/logo/5be82d74-80ec-11ea-8776-00000000092a.png,1137774,1,362.0
+363,pnr,Pentair PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.pentair.com/,https://static.finnhub.io/logo/7c350a5284b5364e4cbc3ebcdd8e5340212483e8b43f627494bb2fe66925d7be.png,77360,1,363.0
+364,pnw,Pinnacle West Capital Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.pinnaclewest.com/,https://static.finnhub.io/logo/58db7dc2-80ec-11ea-a1d4-00000000092a.png,764622,1,364.0
+365,ppl,PPL Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.pplweb.com/,https://static.finnhub.io/logo/5ad1b27e-80ec-11ea-91fc-00000000092a.png,922224,1,365.0
+366,pwr,Quanta Services Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Construction,https://www.quantaservices.com/,https://static.finnhub.io/logo/5cd40824-80ec-11ea-8cdc-00000000092a.png,1050915,1,366.0
+367,rjf,Raymond James Financial Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.raymondjames.com/,https://static.finnhub.io/logo/61f3d4a2-80ec-11ea-bc21-00000000092a.png,720005,1,367.0
+368,rf,Regions Financial Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.regions.com/,https://static.finnhub.io/logo/6078f774-80ec-11ea-a4f9-00000000092a.png,1281761,1,368.0
+369,rcl,Royal Caribbean Cruises Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.royalcaribbeangroup.com/,https://static.finnhub.io/logo/fa7e26aaa52b5bf30455b809ea0e58a231ef2155d3060c9c25907fe65ac56333.png,884887,1,369.0
+370,rl,Ralph Lauren Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Textiles Apparel and Luxury Goods,https://investor.ralphlauren.com/,https://static.finnhub.io/logo/627d9592-80ec-11ea-8d78-00000000092a.png,1037038,1,370.0
+371,pvh,PVH Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Textiles Apparel and Luxury Goods,https://www.pvh.com/,https://static.finnhub.io/logo/5c877bb6-80ec-11ea-aa40-00000000092a.png,78239,1,371.0
+372,rhi,Robert Half International Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Professional Services,https://www.roberthalf.com/,https://static.finnhub.io/logo/611b69c8-80ec-11ea-97f0-00000000092a.png,315213,1,372.0
+373,pxd,Pioneer Natural Resources Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.pxd.com/,https://static.finnhub.io/logo/5d0d741c-80ec-11ea-a494-00000000092a.png,1038357,1,373.0
+374,rol,Rollins Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Commercial Services and Supplies,https://www.rollins.com/,https://static.finnhub.io/logo/65f77576-80ec-11ea-b637-00000000092a.png,84839,1,374.0
+375,rmd,Resmed Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.resmed.com/,https://static.finnhub.io/logo/6392da88-80ec-11ea-998e-00000000092a.png,943819,1,375.0
+376,schw,Charles Schwab Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.schwab.com/,https://static.finnhub.io/logo/867fa080-80e0-11ea-9be1-00000000092a.png,316709,1,376.0
+377,rok,Rockwell Automation Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.rockwellautomation.com/,https://static.finnhub.io/logo/65a84b78-80ec-11ea-a534-00000000092a.png,1024478,1,377.0
+378,tdg,TransDigm Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.transdigm.com/,https://static.finnhub.io/logo/80ac1b50-80ec-11ea-a061-00000000092a.png,1260221,1,378.0
+379,see,Sealed Air Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Packaging,https://sealedair.com/,https://static.finnhub.io/logo/6c39a694-80ec-11ea-9601-00000000092a.png,1012100,1,379.0
+380,rop,Roper Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.ropertech.com/,https://static.finnhub.io/logo/6649ef38-80ec-11ea-a694-00000000092a.png,882835,1,380.0
+381,swk,Stanley Black & Decker Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.stanleyblackanddecker.com/,https://static.finnhub.io/logo/5acc625a815c258fc2f37a7ee1e02489374a3c1b896b8919dff795cfd7f2002d.png,93556,1,381.0
+382,stz,Constellation Brands Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Beverages,https://www.cbrands.com/,https://static.finnhub.io/logo/79274efe-80ec-11ea-a002-00000000092a.png,16918,1,382.0
+383,syk,Stryker Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.stryker.com/,https://static.finnhub.io/logo/7b69d1b8-80ec-11ea-8adc-00000000092a.png,310764,1,383.0
+384,syy,Sysco Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.sysco.com/,https://static.finnhub.io/logo/7d98fe90-80ec-11ea-8efe-00000000092a.png,96021,1,384.0
+385,shw,Sherwin-Williams Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.sherwin-williams.com/,https://static.finnhub.io/logo/6f293378-80ec-11ea-a6d1-00000000092a.png,89800,1,385.0
+386,spgi,S&P Global Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.spglobal.com/,https://static.finnhub.io/logo/2746fe14-80ec-11ea-98af-00000000092a.png,64040,1,386.0
+387,ste,STERIS plc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.steris.com/,https://static.finnhub.io/logo/7994efac322b7ad341facfee5c9fcf15f66bed805484134ee74b573f56fb60c1.png,1757898,1,387.0
+388,syf,Synchrony Financial,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.synchrony.com/,https://static.finnhub.io/logo/d47e2046-80cf-11ea-9956-00000000092a.png,1601712,1,388.0
+389,spg,Simon Property Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,http://www.simon.com/,https://static.finnhub.io/logo/7457aade-80ec-11ea-9de4-00000000092a.png,1063761,1,389.0
+390,sre,Sempra Energy,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.sempra.com/,https://static.finnhub.io/logo/761f51b8-80ec-11ea-8baf-00000000092a.png,1032208,1,390.0
+391,so,Southern Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.southerncompany.com/,https://static.finnhub.io/logo/7372a876-80ec-11ea-85f4-00000000092a.png,92122,1,391.0
+392,stt,State Street Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.statestreet.com/home.html,https://static.finnhub.io/logo/79719626-80ec-11ea-aeff-00000000092a.png,93751,1,392.0
+393,sna,Snap-On Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.snapon.com/,https://static.finnhub.io/logo/7270adb0-80ec-11ea-9ce1-00000000092a.png,91440,1,393.0
+394,rtx,Raytheon Technologies Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.rtx.com/,https://static.finnhub.io/logo/cbc931066795111b6f985e16035ce417298b00557a4ce7585eb53595ebda66e1.png,101829,1,394.0
+395,hig,Hartford Financial Services Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.thehartford.com/,https://static.finnhub.io/logo/f5c0966c-80eb-11ea-aa55-00000000092a.png,874766,1,395.0
+396,tel,TE Connectivity Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.te.com/,https://static.finnhub.io/logo/81c63b2c-80ec-11ea-baa4-00000000092a.png,1385157,1,396.0
+397,tfx,Teleflex Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.teleflex.com/,https://static4.finnhub.io/file/publicdatany2/stock_logo/TFX_4295905048.jpg,96943,1,397.0
+398,tfc,Truist Financial Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.truist.com/,https://static.finnhub.io/logo/50ba697e87554ae92fd2decca59d04a9c03acaac4a994a4902eafed0531f0a4d.png,92230,1,398.0
+399,tdy,Teledyne Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.teledyne.com/,https://static.finnhub.io/logo/800bfc1a-80ec-11ea-bbca-00000000092a.png,1094285,1,399.0
+400,tgt,Target Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://corporate.target.com/,https://static.finnhub.io/logo/83bbf858-80ec-11ea-9454-00000000092a.png,27419,1,400.0
+401,tjx,TJX Companies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.tjx.com/index.html,https://static.finnhub.io/logo/867767c8-80ec-11ea-84cc-00000000092a.png,109198,1,401.0
+402,tpr,Tapestry Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Textiles Apparel and Luxury Goods,https://www.tapestry.com/,https://static.finnhub.io/logo/58ad34560d8e182ad9f36cef6e62734c155a4efcfb882243789cbe3a0b2edf4a.png,1116132,1,402.0
+403,trv,Travelers Companies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.travelers.com/,https://static.finnhub.io/logo/8a5ea176-80ec-11ea-bcad-00000000092a.png,86312,1,403.0
+404,tmo,Thermo Fisher Scientific Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.thermofisher.com/,https://static.finnhub.io/logo/87f0bdac-80ec-11ea-b741-00000000092a.png,97745,1,404.0
+405,tt,Trane Technologies PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://www.tranetechnologies.com/,https://static.finnhub.io/logo/a16640a1e06f4119b9995c996f11dc6ea7d1953abc843cced84c4755aa3a7497.png,1466258,1,405.0
+406,tsn,Tyson Foods Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.tysonfoods.com/,https://static.finnhub.io/logo/8b141262-80ec-11ea-805e-00000000092a.png,100493,1,406.0
+407,tyl,Tyler Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.tylertech.com/,https://static.finnhub.io/logo/8f0155d4-80ec-11ea-a06e-00000000092a.png,860731,1,407.0
+408,txt,Textron Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.textron.com/,https://static.finnhub.io/logo/8d40143a-80ec-11ea-a456-00000000092a.png,217346,1,408.0
+409,unh,UnitedHealth Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.unitedhealthgroup.com/,https://static.finnhub.io/logo/91f38836-80ec-11ea-a5be-00000000092a.png,731766,1,409.0
+410,ups,United Parcel Service Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Logistics and Transportation,https://www.ups.com/,https://static.finnhub.io/logo/938d3558-80ec-11ea-b87d-00000000092a.png,1090727,1,410.0
+411,udr,UDR Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.udr.com/,https://static.finnhub.io/logo/900c0f4a-80ec-11ea-8d9b-00000000092a.png,74208,1,411.0
+412,uhs,Universal Health Services Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://uhs.com/,https://static.finnhub.io/logo/91358978-80ec-11ea-9330-00000000092a.png,352915,1,412.0
+413,mos,Mosaic Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.mosaicco.com/,https://static.finnhub.io/logo/2d0284ee-80ec-11ea-9f28-00000000092a.png,1285785,1,413.0
+414,usb,US Bancorp,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.usbank.com/,https://static.finnhub.io/logo/9490028a-80ec-11ea-bee6-00000000092a.png,36104,1,414.0
+415,uri,United Rentals Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Trading Companies and Distributors,https://www.unitedrentals.com/,https://static.finnhub.io/logo/93d2840c-80ec-11ea-af66-00000000092a.png,1067701,1,415.0
+416,vno,Vornado Realty Trust,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.vno.com/,https://static.finnhub.io/logo/9a0bc3a8-80ec-11ea-b356-00000000092a.png,899689,1,416.0
+417,vlo,Valero Energy Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.valero.com/,https://static.finnhub.io/logo/9895287e-80ec-11ea-9005-00000000092a.png,1035002,1,417.0
+418,vfc,VF Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Textiles Apparel and Luxury Goods,https://www.vfc.com/,https://static.finnhub.io/logo/9740951a-80ec-11ea-ae98-00000000092a.png,103379,1,418.0
+419,v,Visa Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://usa.visa.com/,https://static.finnhub.io/logo/96a1dba6-80ec-11ea-8ab6-00000000092a.png,1403161,1,419.0
+420,vtr,Ventas Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.ventasreit.com/,https://static.finnhub.io/logo/e63599b4-8279-11ea-a58d-00000000092a.png,740260,1,420.0
+421,vmc,Vulcan Materials Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Construction,https://www.vulcanmaterials.com/,https://static.finnhub.io/logo/98e82364-80ec-11ea-91db-00000000092a.png,1396009,1,421.0
+422,wec,WEC Energy Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.wecenergygroup.com/,https://static.finnhub.io/logo/9ed91c64-80ec-11ea-a88a-00000000092a.png,783325,1,422.0
+423,well,Welltower OP LLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://welltower.com/,https://static.finnhub.io/logo/f36a2b02-80eb-11ea-bd6a-00000000092a.png,766704,1,423.0
+424,wat,Waters Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.waters.com/nextgen/us/en.html,https://static.finnhub.io/logo/0a5c3417481b22f5acd53469adf5c18e0c8d5a99e49bd245766818352728169f.png,1000697,1,424.0
+425,wm,Waste Management Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Commercial Services and Supplies,https://www.wm.com/,https://static.finnhub.io/logo/a3d670b8-80ec-11ea-bd29-00000000092a.png,823768,1,425.0
+426,wab,Westinghouse Air Brake Technologies Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.wabteccorp.com/,https://static.finnhub.io/logo/9c29d5da-80ec-11ea-a77b-00000000092a.png,943452,1,426.0
+427,wmb,Williams Companies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.williams.com/,https://static.finnhub.io/logo/9c7840c7a4d838e2d8eb3e1244b180fbd5d2c11bdfe84ff0591b407ac5c4272c.png,107263,1,427.0
+428,wfc,Wells Fargo & Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.wellsfargo.com/,https://static.finnhub.io/logo/a108f354-80ec-11ea-a9e8-00000000092a.png,72971,1,428.0
+429,whr,Whirlpool Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.whirlpoolcorp.com/,https://static.finnhub.io/logo/144dfbd3d1545da3e390c36dbaecce8bef72e443a4cfd828c95c9fddc25dbee2.png,106640,1,429.0
+430,wst,West Pharmaceutical Services Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.westpharma.com/,https://static.finnhub.io/logo/a8401906-80ec-11ea-b1a2-00000000092a.png,105770,1,430.0
+431,wrb,W R Berkley Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.berkley.com,https://static.finnhub.io/logo/740dcb527b61009b015033853e9bfbf73290277f9b9ea340f649eed255598acf.png,11544,1,431.0
+432,wmt,Walmart Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://corporate.walmart.com,https://static.finnhub.io/logo/52057505dd05a752d364065fcddf7772a700b31c47c39e9dcb41e393f6693d52.png,104169,1,432.0
+433,wu,Western Union Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://corporate.westernunion.com/,https://static.finnhub.io/logo/a9014bda-80ec-11ea-8ebd-00000000092a.png,1365135,1,433.0
+434,yum,Yum! Brands Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.yum.com/wps/portal/yumbrands/Yumbrands,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/YUM_4295905127.png,1041061,1,434.0
+435,xyl,Xylem Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.xylem.com/,https://static.finnhub.io/logo/b7806a5bdc1a1644d60a225492aab173dfd95635750d7b9b45b8c0b294de1c6b.png,1524472,1,435.0
+436,wy,Weyerhaeuser Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.weyerhaeuser.com/,https://static.finnhub.io/logo/ac1dd6b8-80ec-11ea-997a-00000000092a.png,106535,1,436.0
+437,wrk,Westrock Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Packaging,https://www.westrock.com/,https://static.finnhub.io/logo/3f3f2482-80d2-11ea-a5a1-00000000092a.png,1732845,1,437.0
+438,xom,Exxon Mobil Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://corporate.exxonmobil.com/,https://static.finnhub.io/logo/ae11c718-80ec-11ea-906c-00000000092a.png,34088,1,438.0
+439,zbh,Zimmer Biomet Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.zimmerbiomet.com/en,https://static.finnhub.io/logo/af918252-80ec-11ea-8921-00000000092a.png,1136869,1,439.0
+440,zts,Zoetis Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.zoetis.com/,https://static.finnhub.io/logo/aae505a6-80cd-11ea-ae5f-00000000092a.png,1555280,1,440.0
+441,de,Deere & Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.deere.com/,https://static.finnhub.io/logo/bc1c82ca-80eb-11ea-9dab-00000000092a.png,315189,1,441.0
+442,dd,Dupont De Nemours Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.dupont.com/,https://static.finnhub.io/logo/05ee38d2b79516f1f0e05cd3272ed2cc3d26a720403d97cd98489b65a8534c0b.png,1666700,1,442.0
+443,d,Dominion Energy Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.dominionenergy.com/,https://static.finnhub.io/logo/b8c87ccc-80eb-11ea-8353-00000000092a.png,715957,1,443.0
+444,cvs,CVS Health Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://cvshealth.com/,https://static.finnhub.io/logo/967b7ec60c44b54789e6c3e49f85ba1dd1ced58138b383c35a17f1da367c3c20.png,64803,1,444.0
+445,dal,Delta Air Lines Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Airlines,https://www.delta.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/DAL_4295903853.png,27904,1,445.0
+446,crm,Salesforce Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.salesforce.com/,https://static.finnhub.io/logo/5a800a68f67c85e1158caac04d7571fd645fadb4db02255a64f72805ff5c7e2a.png,1108524,1,446.0
+447,cvx,Chevron Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.chevron.com/,https://static.finnhub.io/logo/b5214c2e-80eb-11ea-b823-00000000092a.png,93410,1,447.0
+448,ctva,Corteva Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.corteva.com,https://static.finnhub.io/logo/5e5e239c-80da-11ea-9057-00000000092a.png,1755672,1,448.0
+449,ctra,Coterra Energy Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://coterra.com/,https://static.finnhub.io/logo/aa49afec-80eb-11ea-b224-00000000092a.png,858470,1,449.0
+450,ctlt,Catalent Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.catalent.com/,https://static.finnhub.io/logo/c00dc57e-80cf-11ea-ae8f-00000000092a.png,1596783,1,450.0
+451,cpb,Campbell Soup Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.campbellsoupcompany.com/,https://static.finnhub.io/logo/9d62e2c93777bb01219c94ccf5be76cac7e2963a98b4f91ad9f8af9a6d12c75c.png,16732,1,451.0
+452,crl,Charles River Laboratories International Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.criver.com/,https://static.finnhub.io/logo/57255b65e8211290fea2a682499fcdb7655d9ae4fc6161e5286c0993044e6d57.png,1100682,1,452.0
+453,cop,Conocophillips,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,http://www.conocophillips.com/,https://static.finnhub.io/logo/aacfcb5e-80eb-11ea-8e60-00000000092a.png,1163165,1,453.0
+454,coo,Cooper Companies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.coopercos.com/,https://static.finnhub.io/logo/aa10fd64-80eb-11ea-8aad-00000000092a.png,711404,1,454.0
+455,cof,Capital One Financial Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.capitalone.com/,https://static.finnhub.io/logo/aa81d530-80eb-11ea-aeeb-00000000092a.png,927628,1,455.0
+456,cnc,Centene Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.centene.com/,https://static.finnhub.io/logo/a829c2c2-80eb-11ea-a52a-00000000092a.png,1071739,1,456.0
+457,cnp,CenterPoint Energy Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.centerpointenergy.com/,https://static.finnhub.io/logo/a983bcb0-80eb-11ea-96df-00000000092a.png,1130310,1,457.0
+458,cms,CMS Energy Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.cmsenergy.com/,https://static.finnhub.io/logo/a772ceae-80eb-11ea-ae8d-00000000092a.png,811156,1,458.0
+459,cmi,Cummins Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.cummins.com/,https://static.finnhub.io/logo/a612de46-80eb-11ea-b7ef-00000000092a.png,26172,1,459.0
+460,cl,Colgate-Palmolive Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.colgate.com/,https://static.finnhub.io/logo/a1933f1c-80eb-11ea-b4c0-00000000092a.png,21665,1,460.0
+461,mmm,3M Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Industrial Conglomerates,https://www.3m.com/,https://static.finnhub.io/logo/2a1802fa-80ec-11ea-a0f5-00000000092a.png,66740,1,461.0
+462,cfg,Citizens Financial Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.citizensbank.com/,https://static.finnhub.io/logo/7aa22fa8-80d0-11ea-b627-00000000092a.png,759944,1,462.0
+463,cag,Conagra Brands Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.conagrabrands.com/,https://static.finnhub.io/logo/83636bb3e8284a86d2322a428a31f7eaed97d3effb350e6ebd5f39dfcd32f0e9.png,23217,1,463.0
+464,ci,Cigna Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.cigna.com/,https://static.finnhub.io/logo/9eb85cf0-80eb-11ea-a6ed-00000000092a.png,1739940,1,464.0
+465,cah,Cardinal Health Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.cardinalhealth.com/en.html,https://static.finnhub.io/logo/88511edda41b785295d9b638075a69a79c69e9ff3a1a46b0347f656c32cfb820.png,721371,1,465.0
+466,ma,Mastercard Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://investor.mastercard.com/investor-relations/default.aspx,https://static.finnhub.io/logo/96406588fb76d52e50bf7c2bc0f730206a19c4f08371ead195e22ca07da3f66f.png,1141391,1,466.0
+467,lw,Lamb Weston Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.lambweston.com/,https://static.finnhub.io/logo/7dd3316b07aaae0476f1aef88bc624d4c5c5182ca5aa592de10fd909d55f9d1c.png,1679273,1,467.0
+468,maa,Mid-America Apartment Communities Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.maac.com/,https://static.finnhub.io/logo/1e4096dc-80ec-11ea-b0aa-00000000092a.png,912595,1,468.0
+469,mlm,Martin Marietta Materials Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Construction,https://www.martinmarietta.com/,https://static.finnhub.io/logo/287fe388-80ec-11ea-9de9-00000000092a.png,916076,1,469.0
+470,luv,Southwest Airlines Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Airlines,https://www.southwest.com/,https://static.finnhub.io/logo/b3772d81283effbcbc60d9f05a9d7e383119b5240c6c4d4cb4b5089d53e03cce.png,92380,1,470.0
+471,lnc,Lincoln National Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.lfg.com/,https://static.finnhub.io/logo/dea884d14549b34942f2a496ada88909d57dc5b723b77034599ff80aba0c22a4.png,59558,1,471.0
+472,len,Lennar Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.lennar.com/,https://static.finnhub.io/logo/16c7bb94-80ec-11ea-b498-00000000092a.png,920760,1,472.0
+473,pg,Procter & Gamble Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://us.pg.com/,https://static.finnhub.io/logo/3670fb2ffd852345681a233e48444f3dcf2001b5471cdc3eba3b486b02a42653.png,80424,1,473.0
+474,ogn,Organon & Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.organon.com/,https://static.finnhub.io/logo/647f8cc15494b0d5abe80b9c8d9b0cb033acf0961848639843b7538812029e0b.png,1821825,1,474.0
+475,oxy,Occidental Petroleum Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.oxy.com/,https://static.finnhub.io/logo/4bd186a6-80ec-11ea-a3b4-00000000092a.png,797468,1,475.0
+476,dell,Dell Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.delltechnologies.com/,https://static.finnhub.io/logo/970d18b8-80d4-11ea-8dc6-00000000092a.png,1571996,1,476.0
+477,payc,Paycom Software Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.paycom.com/,https://static.finnhub.io/logo/b628d340-80cf-11ea-98d8-00000000092a.png,1590955,1,477.0
+478,peg,Public Service Enterprise Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://corporate.pseg.com/,https://static.finnhub.io/logo/bd3fa8b3e81d439c73c3b9a41a0245b2f6290a78ba714a357aaad6b2d8bb6329.png,788784,1,478.0
+479,oke,ONEOK Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.oneok.com/,https://static.finnhub.io/logo/bcc2fea52eb4ed3c09480c39a0f866f1ff14ceebca9b32d8e364cbc3a63d217b.png,1039684,1,479.0
+480,nrg,NRG Energy Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.nrg.com/,https://static.finnhub.io/logo/3ffb315a-80ec-11ea-bff8-00000000092a.png,1013871,1,480.0
+481,l,Loews Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.loews.com/,https://static.finnhub.io/logo/497e1c10-80fc-11ea-a007-00000000092a.png,60086,1,481.0
+482,omc,Omnicom Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Media,https://www.omnicomgroup.com/,https://static.finnhub.io/logo/4a76e650-80ec-11ea-8407-00000000092a.png,29989,1,482.0
+483,orcl,Oracle Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.oracle.com/,https://static.finnhub.io/logo/1f119542-80e1-11ea-8adf-00000000092a.png,1341439,1,483.0
+484,o,Realty Income Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.realtyincome.com/Home/default.aspx,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/4295903058.jpeg,726728,1,484.0
+485,dpz,Domino's Pizza Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.dominos.com/,https://static.finnhub.io/logo/c30c7d98-80eb-11ea-ac1e-00000000092a.png,1286681,1,485.0
+486,t,AT&T Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Telecommunication,https://www.att.com/,https://static.finnhub.io/logo/7d20269e-80ec-11ea-9277-00000000092a.png,732717,1,486.0
+487,unp,Union Pacific Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Road and Rail,https://www.up.com/index.htm,https://static.finnhub.io/logo/92d19634-80ec-11ea-b0ea-00000000092a.png,100885,1,487.0
+488,nem,Newmont Corporation,"NEW YORK STOCK EXCHANGE, INC.",USD,Metals and Mining,https://newmont.com/,https://static.finnhub.io/logo/39e32600-80ec-11ea-976b-00000000092a.png,1164727,1,488.0
+489,fdx,FedEx Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Logistics and Transportation,https://www.fedex.com/,https://static.finnhub.io/logo/db346594-80eb-11ea-a0d5-00000000092a.png,1048911,1,489.0
+490,nke,Nike Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Textiles Apparel and Luxury Goods,https://about.nike.com/,https://static.finnhub.io/logo/570aa3f1982c6fd2b7f22fab7a3cdb509c2b07a4ac0ccdcd293e4bbe9ab9089c.png,320187,1,490.0
+491,f,Ford Motor Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Automobiles,https://www.ford.com/,https://static.finnhub.io/logo/d7154282-80eb-11ea-bbcd-00000000092a.png,37996,1,491.0
+492,lmt,Lockheed Martin Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.lockheedmartin.com/,https://static.finnhub.io/logo/18803aba-80ec-11ea-b8be-00000000092a.png,936468,1,492.0
+493,rsg,Republic Services Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Commercial Services and Supplies,https://www.republicservices.com/,https://static.finnhub.io/logo/67eb5792-80ec-11ea-933b-00000000092a.png,1060391,1,493.0
+494,enph,Enphase Energy Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://enphase.com/,https://static.finnhub.io/logo/3972ef64-80cb-11ea-b600-00000000092a.png,1463101,1,494.0
+495,exc,Exelon Corp,NASDAQ NMS - GLOBAL MARKET,USD,Utilities,https://www.exeloncorp.com/,https://static.finnhub.io/logo/d63a05d0-80eb-11ea-817d-00000000092a.png,1109357,1,495.0
+496,expd,Expeditors International of Washington Inc,NASDAQ NMS - GLOBAL MARKET,USD,Logistics and Transportation,https://www.expeditors.com/,https://static.finnhub.io/logo/d6e89bca-80df-11ea-bc5e-00000000092a.png,746515,1,496.0
+497,expe,Expedia Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.expediagroup.com/home/default.aspx,https://static.finnhub.io/logo/d539d658-80df-11ea-b0d2-00000000092a.png,1324424,1,497.0
+498,fast,Fastenal Co,NASDAQ NMS - GLOBAL MARKET,USD,Trading Companies and Distributors,https://www.fastenal.com/,https://static.finnhub.io/logo/d8a85892-80df-11ea-aa2a-00000000092a.png,815556,1,498.0
+499,ffiv,F5 Inc,NASDAQ NMS - GLOBAL MARKET,USD,Communications,https://www.f5.com/,https://static.finnhub.io/logo/013605e8-80e0-11ea-81f3-00000000092a.png,1048695,1,499.0
+500,fisv,Fiserv Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.fiserv.com/,https://static.finnhub.io/logo/00c11766-80e0-11ea-af10-00000000092a.png,798354,1,500.0
+501,eqix,Equinix Inc,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,https://www.equinix.com/,https://static.finnhub.io/logo/2905ab26-80e0-11ea-9683-00000000092a.png,1101239,0,
+502,ftnt,Fortinet Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.fortinet.com/,https://static.finnhub.io/logo/4a69c7b4-80ff-11ea-8df0-00000000092a.png,1262039,0,
+503,etsy,ETSY Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.etsy.com/,https://static.finnhub.io/logo/94ad4538-80d1-11ea-9286-00000000092a.png,1370637,0,
+504,ben,Franklin Resources Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.franklinresources.com/,https://static.finnhub.io/logo/8333d8a2-80eb-11ea-befe-00000000092a.png,38777,0,
+505,dlr,Digital Realty Trust Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.digitalrealty.com,https://static.finnhub.io/logo/c066b1b0-80eb-11ea-a98e-00000000092a.png,1297996,0,
+506,dhr,Danaher Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Life Sciences Tools and Services,https://www.danaher.com/,https://static.finnhub.io/logo/f8702c9d5aa6591ddc26b5a9df478463a2f5d9bf3a81971882c4118325ae5792.png,313616,0,
+507,efx,Equifax Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Professional Services,https://www.equifax.com/,https://static.finnhub.io/logo/ca2b7d6c-80eb-11ea-8e3d-00000000092a.png,33185,0,
+508,el,Estee Lauder Companies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.elcompanies.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/EL_4295903171.png,1001250,0,
+509,emn,Eastman Chemical Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.eastman.com/,https://static.finnhub.io/logo/cca36ffe-80eb-11ea-969e-00000000092a.png,915389,0,
+510,emr,Emerson Electric Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://www.emerson.com/en-us,https://static.finnhub.io/logo/3da53d6ce1faa9df36b6bf625f6167c9423423748fa11799b010bc2a1dae4c7b.png,32604,0,
+511,eog,EOG Resources Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.eogresources.com/,https://static.finnhub.io/logo/ce6d8518-80eb-11ea-a7f0-00000000092a.png,821189,0,
+512,eqr,Equity Residential,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.equityapartments.com/,https://static.finnhub.io/logo/cf2f5fcc-80eb-11ea-b4c6-00000000092a.png,906107,0,
+513,es,Eversource Energy,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.eversource.com/,https://static.finnhub.io/logo/41cde1b6-80ec-11ea-af1f-00000000092a.png,72741,0,
+514,ess,Essex Property Trust Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.essexapartmenthomes.com/,https://static.finnhub.io/logo/7d5e1cd06ed4171ad22780035054460da22bb8f81e75da91849ee24188876730.png,920522,0,
+515,fitb,Fifth Third Bancorp,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.53.com/,https://static.finnhub.io/logo/e692c8b6-80df-11ea-8ea1-00000000092a.png,35527,0,
+516,etr,Entergy Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.entergy.com/,https://static.finnhub.io/logo/d3a911b0-80eb-11ea-b66b-00000000092a.png,65984,0,
+517,exr,Extra Space Storage Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.extraspace.com/,https://static.finnhub.io/logo/1c8d6d4d94bfda82d7f366c837fa91927dc004010c6994936e6a93d0aa3f63f7.png,1289490,0,
+518,ew,Edwards Lifesciences Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.edwards.com,https://static.finnhub.io/logo/d54ba950-80eb-11ea-b652-00000000092a.png,1099800,0,
+519,foxa,Fox Corp,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://www.foxcorporation.com/,https://static.finnhub.io/logo/7cf20648-80da-11ea-983c-00000000092a.png,1754301,0,
+520,fcx,Freeport-McMoRan Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Metals and Mining,https://www.fcx.com/,https://static.finnhub.io/logo/da60fbba-80eb-11ea-ad3e-00000000092a.png,831259,0,
+521,fe,FirstEnergy Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.firstenergycorp.com/,https://static.finnhub.io/logo/db937e3a-80eb-11ea-a947-00000000092a.png,1031296,0,
+522,flt,Fleetcor Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.fleetcor.com/,https://static.finnhub.io/logo/e8878f02-81a2-11ea-9883-00000000092a.png,1175454,0,
+523,fis,Fidelity National Information Services Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.fisglobal.com/,https://static.finnhub.io/logo/3858d65e-8279-11ea-a7a4-00000000092a.png,1136893,0,
+524,frc,First Republic Bank,"NEW YORK STOCK EXCHANGE, INC.",USD,Banking,https://www.firstrepublic.com/,https://static.finnhub.io/logo/251ca7c8-80ca-11ea-81b8-00000000092a.png,1132979,0,
+525,fmc,FMC Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.fmc.com/en,https://static.finnhub.io/logo/e072fb1c-80eb-11ea-8825-00000000092a.png,37785,0,
+526,frt,Federal Realty Investment Trust,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,http://www.federalrealty.com/,https://static.finnhub.io/logo/c7740aaa7f4c67e7100b4c655ddd47f7c7993a579a808c7290169dcc9f9217e2.png,34903,0,
+527,ftv,Fortive Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.fortive.com/,https://static.finnhub.io/logo/2a546f12-80d4-11ea-84b6-00000000092a.png,1659166,0,
+528,gps,Gap Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Retail,https://www.gapinc.com/,https://static.finnhub.io/logo/369ce8f03ef2001ecf93ade3d70bf2c3019709a17446a106811fb59087e3a3c6.png,39911,0,
+529,grmn,Garmin Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.garmin.com/,https://static.finnhub.io/logo/99414768-80e0-11ea-9385-00000000092a.png,1121788,0,
+530,it,Gartner Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.gartner.com/en,https://static.finnhub.io/logo/5262a1a6-8279-11ea-8550-00000000092a.png,749251,0,
+531,lly,Eli Lilly and Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Pharmaceuticals,https://www.lilly.com/,https://static.finnhub.io/logo/184cd942-80ec-11ea-91ce-00000000092a.png,59478,0,
+532,re,Everest Re Group Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.everestre.com/,https://static.finnhub.io/logo/5e8651fa-80ec-11ea-9759-00000000092a.png,1095073,0,
+533,evrg,Evergy Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://investors.evergy.com/,https://static.finnhub.io/logo/a5c31cb4-80ec-11ea-9d72-00000000092a.png,1711269,0,
+534,fbhs,Fortune Brands Home & Security Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://www.fbhs.com/,https://static.finnhub.io/logo/af502fc10da13efe152a8bab38ab27cb783098c050c8e612696741585879a659.png,1519751,0,
+535,gild,Gilead Sciences Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.gilead.com/,https://static.finnhub.io/logo/14041828-80e0-11ea-b2c0-00000000092a.png,882095,0,
+536,holx,Hologic Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.hologic.com/,https://static.finnhub.io/logo/dea14800-80e0-11ea-8f94-00000000092a.png,859737,0,
+537,hsic,Henry Schein Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.henryschein.com/,https://static.finnhub.io/logo/e9c35f3a-80e0-11ea-be1a-00000000092a.png,1000228,0,
+538,hon,Honeywell International Inc,NASDAQ NMS - GLOBAL MARKET,USD,Industrial Conglomerates,https://www.honeywell.com/,https://static.finnhub.io/logo/a9d0ab3dbb5cf97602536917732a79a73f10fca63631d75fb2db78695cd5b0bc.png,773840,0,
+539,hst,Host Hotels & Resorts Inc,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,https://www.hosthotels.com/,https://static.finnhub.io/logo/ccad0eb06bed075abb06446bc4f61bea5d97856681e3ab98dccda30c6f7ecefc.png,1070750,0,
+540,gd,General Dynamics Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.gd.com,https://static.finnhub.io/logo/22537545fad508a082f7c587450fabc47e56b2aeb4a94319c5279539d60097a6.png,40533,0,
+541,has,Hasbro Inc,NASDAQ NMS - GLOBAL MARKET,USD,Leisure Products,https://shop.hasbro.com/en-in,https://static.finnhub.io/logo/31ee88a5dc3f7a0f21bdfc2be90eb7ac405af6cab1f4c2641cb4d368bd7828f6.png,46080,0,
+542,hban,Huntington Bancshares Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.huntington.com/,https://static.finnhub.io/logo/9a3ea734-80e0-11ea-be3c-00000000092a.png,49196,0,
+543,gl,Globe Life Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.torchmarkcorp.com/,https://static.finnhub.io/logo/87ab9652-80ec-11ea-833e-00000000092a.png,320335,0,
+544,gpc,Genuine Parts Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Distributors,https://www.genpt.com/,https://static.finnhub.io/logo/ed6a18e2-80eb-11ea-b245-00000000092a.png,40987,0,
+545,gnrc,Generac Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,http://investors.generac.com/,https://static.finnhub.io/logo/3007769e-8100-11ea-8961-00000000092a.png,1474735,0,
+546,gpn,Global Payments Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.globalpayments.com/,https://static.finnhub.io/logo/ee7044c8-80eb-11ea-8f9a-00000000092a.png,1123360,0,
+547,hca,HCA Healthcare Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://hcahealthcare.com/,https://static.finnhub.io/logo/5528ed98-80ca-11ea-902b-00000000092a.png,860730,0,
+548,hbi,HanesBrands Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Textiles Apparel and Luxury Goods,https://www.hanes.com/corporate,https://static.finnhub.io/logo/36b2329a94acf5319eb2b32c6f727e89e5345a5e9afcc46eefeabb19c84e23ab.png,1359841,0,
+549,hii,Huntington Ingalls Industries Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.huntingtoningalls.com/,https://static.finnhub.io/logo/cd372f19d46a38088bc5547b3dc2a91dd4bedbc5609b6221b4f95fc42cfcaab9.png,1501585,0,
+550,hpe,Hewlett Packard Enterprise Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://investors.hpe.com/,https://static.finnhub.io/logo/fb96e13e-80d2-11ea-8716-00000000092a.png,1645590,0,
+551,hes,Hess Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy,https://www.hess.com/,https://static.finnhub.io/logo/532319c946c543025c26e36b019db12175bad56db7accce3e96ee76032c7cc2e.png,4447,0,
+552,hlt,Hilton Worldwide Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,https://www.hilton.com,https://static.finnhub.io/logo/1ca8321a-80cf-11ea-bccb-00000000092a.png,1585689,0,
+553,hrl,Hormel Foods Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.hormelfoods.com/,https://static.finnhub.io/logo/fc88924a-80eb-11ea-8c60-00000000092a.png,48465,0,
+554,hpq,HP Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://investor.hp.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/4295904170.png,47217,0,
+555,hum,Humana Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.humana.com/,https://static.finnhub.io/logo/feb04fd2-80eb-11ea-b264-00000000092a.png,49071,0,
+556,hwm,Howmet Aerospace Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.howmet.com/,https://static.finnhub.io/logo/a2081e1a9a1a03ebd504b5dd1bbd1630d116c5d274535b006710232b14114847.png,4281,0,
+557,peak,Healthpeak Properties Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.healthpeak.com/,https://static.finnhub.io/logo/9ff758898d5fdf747e70dc0d68e588f7ca07566f438ffea2c7b847202270d33d.png,765880,0,
+558,gis,General Mills Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Food Products,https://www.generalmills.com/,https://static.finnhub.io/logo/eb28ff70-80eb-11ea-81fb-00000000092a.png,40704,0,
+559,ge,General Electric Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Industrial Conglomerates,https://www.ge.com,https://static.finnhub.io/logo/e8784888-80eb-11ea-95e2-00000000092a.png,40545,0,
+560,spot,Spotify Technology SA,"NEW YORK STOCK EXCHANGE, INC.",EUR,Media,https://www.spotify.com,https://static.finnhub.io/logo/cffd855af5f80fb905fa2a364945ef2e7130d3d60952eb91d9ba1ebb54c10a81.png,1639920,0,
+561,trtn,Triton International Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Trading Companies and Distributors,https://www.tritoninternational.com/,https://static.finnhub.io/logo/d8f8c765099e25410d77d6e97db44ba0c15fb106e0b4fcd0f4add7d583ca6e2d.png,1660734,0,
+562,trtx,TPG RE Finance Trust Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.tpgrefinance.com/,https://static.finnhub.io/logo/b65451e4-80db-11ea-8f3c-00000000092a.png,1630472,0,
+563,tru,TransUnion,"NEW YORK STOCK EXCHANGE, INC.",USD,Professional Services,,https://static.finnhub.io/logo/3b251312-80d2-11ea-bca1-00000000092a.png,1552033,0,
+564,yeti,Yeti Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Leisure Products,https://www.yeti.com,https://static.finnhub.io/logo/0aebcc9d893922905d4dfe5df11876799ebe829ec6f95211b7ad13b40ef8e950.png,1670592,0,
+565,yelp,Yelp Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Media,https://www.yelp.com/,https://static.finnhub.io/logo/51ef2134-80cc-11ea-9e31-00000000092a.png,1345016,0,
+566,yext,Yext Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.yext.com/,https://static.finnhub.io/logo/c2fec934-80db-11ea-bf15-00000000092a.png,1614178,0,
+567,spr,Spirit AeroSystems Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace and Defense,https://www.spiritaero.com/,https://static.finnhub.io/logo/74abb718-80ec-11ea-9f1c-00000000092a.png,1364885,0,
+568,ysg,Yatsen Holding Ltd,"NEW YORK STOCK EXCHANGE, INC.",CNY,Consumer products,http://ir.yatsenglobal.com/,,1819580,0,
+569,yrd,Yiren Digital Ltd,"NEW YORK STOCK EXCHANGE, INC.",CNY,Financial Services,https://www.yirendai.com/,https://static.finnhub.io/logo/58187a7e-80d3-11ea-ad3d-00000000092a.png,1631761,0,
+570,yumc,Yum China Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Hotels Restaurants and Leisure,http://www.yumchina.com,https://static.finnhub.io/logo/5273b318-81c3-11ea-a69e-00000000092a.png,1673358,0,
+571,trox,Tronox Holdings PLC,"NEW YORK STOCK EXCHANGE, INC.",USD,Chemicals,https://www.tronox.com/,https://static.finnhub.io/logo/cae7770c-80cc-11ea-b95f-00000000092a.png,1530804,0,
+572,zepp,Zepp Health Corp,"NEW YORK STOCK EXCHANGE, INC.",CNY,Electrical Equipment,http://www.huami.com,https://static.finnhub.io/logo/76bf855dbc6faa67fab51387ffafd3120d58e1bb6a8c9a59e6d6a992d3e7b8be.png,1720446,0,
+573,zev,Lightning eMotors Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://lightningemotors.com/,https://static.finnhub.io/logo/35ad49c91c00e7e5492b59000199a0ef966c447d105e5ad26ba84e1f5f00fe23.png,1802749,0,
+574,zuo,Zuora Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.zuora.com/,https://static.finnhub.io/logo/181c3c26-80db-11ea-901d-00000000092a.png,1423774,0,
+575,zim,ZIM Integrated Shipping Services Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Marine,https://www.zim.com,https://static.finnhub.io/logo/d067c52d242ed7ab58d82a81df7769e0e538d507b68b153fb1c9a18eb67ecd2b.png,1654126,0,
+576,zyme,Zymeworks Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Biotechnology,https://www.zymeworks.com/,https://static.finnhub.io/logo/d5054e357d522c9adb02dc0fb5076d2c88ce7defd56e0d136dafed54f38fd964.png,1403752,0,
+577,zws,Zurn Elkay Water Solutions Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://zurnwatersolutions.com/,https://static.finnhub.io/logo/166822dc-80c9-11ea-b523-00000000092a.png,1439288,0,
+578,you,Clear Secure Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.clearme.com,https://static.finnhub.io/logo/54e1fcbc5be1e30e25364dc60f26bb7ff35678bc4bd277c164593937d62718b2.png,1856314,0,
+579,zen,Zendesk Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,http://www.zendesk.com/,https://static.finnhub.io/logo/bf9c78c0-80cf-11ea-aefc-00000000092a.png,1463172,0,
+580,plxs,Plexus Corp,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.plexus.com/en-us/,https://static.finnhub.io/logo/4786a932a20c2a53d2721dc74a687b047183c4a86ca554dbf0aa010120abeaa4.png,785786,0,
+581,ship,Seanergy Maritime Holdings Corp,NASDAQ NMS - GLOBAL MARKET,USD,Marine,http://www.seanergymaritime.com/,https://static.finnhub.io/logo/799d248c-80df-11ea-baa5-00000000092a.png,1448397,0,
+582,shls,Shoals Technologies Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.shoals.com/,https://static.finnhub.io/logo/3261c706cc0abbd34b8264351bbbf49ecc401561c39af9c3e0c1f0bf92b4833b.png,1831651,0,
+583,shoo,Steven Madden Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Textiles Apparel and Luxury Goods,https://www.stevemadden.com/,https://static.finnhub.io/logo/96d214d4-80e0-11ea-a2f8-00000000092a.png,913241,0,
+584,shyf,Shyft Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Machinery,https://theshyftgroup.com/,https://static.finnhub.io/logo/11778ef179dac4928d23461b3133c371a91f9d677da3fd90f72f07f7f34a8dc5.png,743238,0,
+585,sibn,SI-BONE Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://si-bone.com/,https://static.finnhub.io/logo/06d1023edd1a769478b8f9546405855f3ef7a8b662f130c336cd801d4e17618a.png,1459839,0,
+586,sieb,Siebert Financial Corp,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.siebert.com/,https://static.finnhub.io/logo/95a8686e-80e0-11ea-aad2-00000000092a.png,65596,0,
+587,plya,Playa Hotels & Resorts NV,NASDAQ NMS - GLOBAL MARKET,USD,Hotels Restaurants and Leisure,https://www.playaresorts.com/,https://static.finnhub.io/logo/c97cc0f6-80db-11ea-811d-00000000092a.png,1692412,0,
+588,wwe,World Wrestling Entertainment Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Media,https://corporate.wwe.com/,https://static.finnhub.io/logo/c85897976e6d121d3414864347aca8c1fa620453a2727bb30f6b89b8fdfc1098.png,1091907,0,
+589,pmcb,PharmaCyte Biotech Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://pharmacyte.com/,https://static.finnhub.io/logo/6be6c540-80f3-11ea-8213-00000000092a.png,1157075,0,
+590,www,Wolverine World Wide Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Textiles Apparel and Luxury Goods,https://www.wolverineworldwide.com/,https://static.finnhub.io/logo/2a65cdf0f3735b8dbbeeeec6f7c7d02cfe8ac7237d3f9c2eda2e6d035b8835e5.png,110471,0,
+591,xhr,Xenia Hotels & Resorts Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://xeniareit.com/,https://static.finnhub.io/logo/8de05614cc27f3a2ac51dce15cd2ddff7af1f25fdbf8568e132ec4baa5049b8e.png,1616000,0,
+592,x,United States Steel Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Metals and Mining,https://www.ussteel.com/,https://static.finnhub.io/logo/ac65e7a8-80ec-11ea-ae7c-00000000092a.png,1163302,0,
+593,xpev,Xpeng Inc,"NEW YORK STOCK EXCHANGE, INC.",CNY,Automobiles,https://www.xpeng.no,https://static.finnhub.io/logo/a051163b4bc9dd4531cecd3b4563cb4fbae4dfcca2a14cc34ad546c2b38c5389.png,1810997,0,
+594,xpo,XPO Logistics Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Road and Rail,https://www.xpo.com/,https://static.finnhub.io/logo/67e2a608-826a-11ea-949d-00000000092a.png,1166003,0,
+595,xin,Xinyuan Real Estate Co Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,http://ir.xyre.com/,https://static.finnhub.io/logo/adc7e60a-80ec-11ea-a045-00000000092a.png,1398453,0,
+596,xl,XL Fleet Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Auto Components,https://xlfleet.com/,https://static.finnhub.io/logo/c558526758aff6a234567f3ff1de8e2a1b357086485584308144a5592644ce0e.png,1772720,0,
+597,xyf,X Financial,"NEW YORK STOCK EXCHANGE, INC.",CNY,Financial Services,https://www.xiaoyinggroup.com/,https://static.finnhub.io/logo/d39b1610-81ce-11ea-a434-00000000092a.png,1725033,0,
+598,y,Alleghany Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.alleghany.com/,https://static.finnhub.io/logo/87524d2a27c268d431041ce0a4d5e2f774512dddcaf1aa1629a2b711ec0cdea7.png,775368,0,
+599,yala,Yalla Group Ltd,"NEW YORK STOCK EXCHANGE, INC.",USD,Media,https://www.yallagroup.com/#/home,https://static.finnhub.io/logo/94c350149330c8859cdb82394848c771d0569361dc8e2688e1bad4c22c7629d6.png,1794350,0,
+600,wts,Watts Water Technologies Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.watts.com/,https://static.finnhub.io/logo/aa2f1922-80ec-11ea-b91b-00000000092a.png,795403,0,
+601,sien,Sientra Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,http://sientra.com/,https://static.finnhub.io/logo/9ee55218-80d0-11ea-9a00-00000000092a.png,1551693,0,
+602,hain,Hain Celestial Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Food Products,https://www.hain.com/,https://static.finnhub.io/logo/1b3dedc6-80e0-11ea-ae2a-00000000092a.png,910406,0,
+603,mtc,MMTEC Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://www.51mm.com/,https://static.finnhub.io/logo/12f9059e-81d4-11ea-9b70-00000000092a.png,1742518,0,
+604,mtcr,Metacrine Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.metacrine.com,https://static.finnhub.io/logo/b99ae0480d35baa3abd44cf7f3a58ee33cec963d4a16d93450e4df52683c5a32.png,1634379,0,
+605,mtem,Molecular Templates Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://mtem.com/,https://static.finnhub.io/logo/b628a328-80e0-11ea-ae1f-00000000092a.png,1183765,0,
+606,mtls,Materialise NV,NASDAQ NMS - GLOBAL MARKET,EUR,Technology,http://www.materialise.com,https://static.finnhub.io/logo/d0dfa200-80cf-11ea-90b4-00000000092a.png,1091223,0,
+607,mtex,Mannatech Inc,NASDAQ NMS - GLOBAL MARKET,USD,Consumer products,https://us.mannatech.com/,https://static.finnhub.io/logo/8ac4ebd9873103f5885f174ae8773f5fe25e1cd18d4baf369f1928961c202d62.png,1056358,0,
+608,mtrx,Matrix Service Co,NASDAQ NMS - GLOBAL MARKET,USD,Construction,https://www.matrixservicecompany.com/,https://static.finnhub.io/logo/13c284070f5d7107a345b370190b26682734effb47965ee5534d78a58f48bcce.png,866273,0,
+609,halo,Halozyme Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.halozyme.com/,https://static.finnhub.io/logo/ecd60c64-80df-11ea-9c85-00000000092a.png,1159036,0,
+610,hall,Hallmark Financial Services Inc,NASDAQ NMS - GLOBAL MARKET,USD,Insurance,http://www.hallmarkgrp.com/,https://static.finnhub.io/logo/fd68ca2c-80df-11ea-b8c2-00000000092a.png,819913,0,
+611,mvbf,MVB Financial Corp,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://ir.mvbbanking.com/CorporateProfile/,https://static.finnhub.io/logo/45ba96829f0302c20d3455c565aba295243a3c565cb9a67c24d80d4b8dde4ae1.png,1277902,0,
+612,mvst,Microvast Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Machinery,https://microvast.com/,https://static.finnhub.io/logo/56accc4323ac6010d7cab3618df10f204a7b8350b68e8e17bbcf2a9f80600386.png,1760689,0,
+613,mvis,MicroVision Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.microvision.com/,https://static.finnhub.io/logo/4ef2e4ae-80e1-11ea-a26e-00000000092a.png,65770,0,
+614,mxct,MaxCyte Inc,NASDAQ NMS - GLOBAL MARKET,USD,Life Sciences Tools and Services,https://www.maxcyte.com/,https://static.finnhub.io/logo/c6e6e9be-80d3-11ea-8ffb-00000000092a.png,1287098,0,
+615,mygn,Myriad Genetics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://myriad.com/,https://static.finnhub.io/logo/4e7a8ca2-80e1-11ea-a073-00000000092a.png,899923,0,
+616,myfw,First Western Financial Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://myfw.gcs-web.com/,https://static.finnhub.io/logo/d63d720da2c1ce27b4068a766f28f8af83b975b495e048f59d59b3f6e363a5e4.png,1327607,0,
+617,mxl,Maxlinear Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.maxlinear.com/,https://static.finnhub.io/logo/698085653aaaf77ffaf721bb1fc5a549ca4e9fc91bbb6b823d6e4a689c939334.png,1288469,0,
+618,mymd,MyMD Pharmaceuticals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,https://ir.mymd.com/,https://static.finnhub.io/logo/5db2dee6-80cf-11ea-a23b-00000000092a.png,1321834,0,
+619,myps,Playstudios Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://aciesacq.com/,https://static.finnhub.io/logo/5295b962ca5b082296591d3bf503c720c413df08af470dca3bde1a037ec9f783.png,1823878,0,
+620,mttr,Matterport Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://matterport.com/,https://static4.finnhub.io/file/publicdatany2/stock_logo/MTTR_5077893451.png,1819394,0,
+621,mtsi,MACOM Technology Solutions Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.macom.com/,https://static.finnhub.io/logo/d6dcdae6-80cb-11ea-b59b-00000000092a.png,1493594,0,
+622,clro,Clearone Inc,NASDAQ NMS - GLOBAL MARKET,USD,Communications,http://www.clearone.com/,https://static.finnhub.io/logo/2eb1181c-80e0-11ea-866e-00000000092a.png,840715,0,
+623,clsn,Celsion Corp,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://celsion.com/,https://static.finnhub.io/logo/62e5ff86-80fc-11ea-974e-00000000092a.png,749647,0,
+624,gure,Gulf Resources Inc,NASDAQ NMS - GLOBAL MARKET,USD,Chemicals,http://www.gulfresourcesinc.com/,https://static.finnhub.io/logo/f43b6b8a-828d-11ea-be9e-00000000092a.png,885462,0,
+625,gvp,GSE Systems Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,http://www.gses.com/,https://static.finnhub.io/logo/57b65608-80df-11ea-bafd-00000000092a.png,944480,0,
+626,gyro,Gyrodyne LLC,NASDAQ NMS - GLOBAL MARKET,USD,Real Estate,http://www.gyrodyne.com/,,1589061,0,
+627,gwrs,Global Water Resources Inc,NASDAQ NMS - GLOBAL MARKET,USD,Utilities,https://www.gwresources.com,https://static.finnhub.io/logo/073b07d78f30190099a57fb66df825b0afbbccb6bb3d3b3389564acaabce4942.png,1434728,0,
+628,ha,Hawaiian Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Airlines,https://www.hawaiianairlines.com/,https://static.finnhub.io/logo/e1f8d338-80e0-11ea-9ce9-00000000092a.png,1172222,0,
+629,clsk,CleanSpark Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://cleanspark.com/,https://static.finnhub.io/logo/e76a9728-80d9-11ea-9ab3-00000000092a.png,827876,0,
+630,clsd,Clearside Biomedical Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,http://clearsidebio.com/,https://static.finnhub.io/logo/11294928-80d4-11ea-bfe2-00000000092a.png,1539029,0,
+631,haac,Health Assurance Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,https://www.healthassuranceacqcorp.com/,https://static.finnhub.io/logo/10782d05345d090968318541e01749311cc3c39a659e56b85eb2b4b525417568.png,1824013,0,
+632,hafc,Hanmi Financial Corp,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://investors.hanmi.com/,https://static.finnhub.io/logo/a38560a59c08d9820f0441540b932c2852bdac825c5ec9809f6272a278da20d4.png,1109242,0,
+633,clst,Catalyst Bancorp Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,,,1849867,0,
+634,clwt,Euro Tech Holdings Company Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Trading Companies and Distributors,,,1026662,0,
+635,clxt,Calyxt Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,http://www.calyxt.com/,https://static.finnhub.io/logo/97c944fe-80db-11ea-b039-00000000092a.png,1705843,0,
+636,cmbm,Cambium Networks Corp,NASDAQ NMS - GLOBAL MARKET,USD,Communications,,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CMBM.svg,1738177,0,
+637,cmco,Columbus McKinnon Corp,NASDAQ NMS - GLOBAL MARKET,USD,Machinery,https://www.columbusmckinnon.com/,https://static.finnhub.io/logo/18ae4a40-80e0-11ea-a0be-00000000092a.png,1005229,0,
+638,evk,Ever-Glory International Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Textiles Apparel and Luxury Goods,http://www.everglorygroup.com,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/EVK.svg,943184,0,
+639,clvs,Clovis Oncology Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://clovisoncology.com/,https://static.finnhub.io/logo/4a95bb1a-80cb-11ea-a08d-00000000092a.png,1466301,0,
+640,clvr,Clever Leaves Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Pharmaceuticals,,,1819615,0,
+641,happ,Happiness Development Group Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Consumer products,http://www.happ.org.cn/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/HAPP.svg,1751876,0,
+642,hbcp,Home Bancorp Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.home24bank.com/,https://static.finnhub.io/logo/3a00ecdbf3696314778776f1cf99feac118b8f15cae98dc6bd3c65e519783a19.png,1436425,0,
+643,hbio,Harvard Bioscience Inc,NASDAQ NMS - GLOBAL MARKET,USD,Life Sciences Tools and Services,https://www.harvardbioscience.com/,https://static.finnhub.io/logo/2afc8d68-80e0-11ea-a78b-00000000092a.png,1123494,0,
+644,hbnc,Horizon Bancorp Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.horizonbank.com/,https://static.finnhub.io/logo/b81a60c122a2a1d66ce8a8259aa0c3035ddeeab3ba5202e8ece90978b4b25260.png,706129,0,
+645,hbt,HBT Financial Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://ir.hbtfinancial.com/investor-relations,https://static.finnhub.io/logo/ce6355c1d526b568214a46222e9a9152cbca3d0ff2a56c6abd8e43a7e9099103.png,775215,0,
+646,hcat,Health Catalyst Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.healthcatalyst.com/,https://static.finnhub.io/logo/3674581a-80da-11ea-8625-00000000092a.png,1636422,0,
+647,hcar,Healthcare Services Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,https://www.healthcarespac.com/,https://static.finnhub.io/logo/5de446295c78d793f321802ddf19b35eb0b0dcad6fd702aea8f76cdb18ba2bea.png,1824846,0,
+648,harp,Harpoon Therapeutics Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.harpoontx.com/,https://static.finnhub.io/logo/d8161c70-81d3-11ea-bb1a-00000000092a.png,1708493,0,
+649,hayn,Haynes International Inc,NASDAQ NMS - GLOBAL MARKET,USD,Metals and Mining,https://www.haynesintl.com/,https://static.finnhub.io/logo/99f0a598-80e0-11ea-b586-00000000092a.png,858655,0,
+650,pnbk,Patriot National Bancorp Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://bankpatriot.com/,https://static.finnhub.io/logo/2d926042-80e1-11ea-bae6-00000000092a.png,1098146,0,
+651,hcdi,Harbor Custom Development Inc,NASDAQ NMS - GLOBAL MARKET,USD,Consumer products,https://harborcustomhomes.com/,https://static.finnhub.io/logo/5411ca1c162326159abc51913794bd21176437876133e6cc2c36fcccd2df0e57.png,1784567,0,
+652,hcci,Heritage-Crystal Clean Inc,NASDAQ NMS - GLOBAL MARKET,USD,Commercial Services and Supplies,https://www.crystal-clean.com/,https://static.finnhub.io/logo/55073054-80e0-11ea-adcc-00000000092a.png,1403431,0,
+653,pnfp,Pinnacle Financial Partners Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.pnfp.com/,https://static.finnhub.io/logo/2afb0138-80e1-11ea-821c-00000000092a.png,1115055,0,
+654,pnt,POINT Biopharma Global Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.pointbiopharma.com/,,1811764,0,
+655,poai,Predictive Oncology Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://predictive-oncology.com/,https://static.finnhub.io/logo/ac0ee7f0-80d2-11ea-bd34-00000000092a.png,1446159,0,
+656,pola,Polar Power Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://polarpower.com/,https://static.finnhub.io/logo/09caf854-81d9-11ea-8a6b-00000000092a.png,1622345,0,
+657,podd,Insulet Corp,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.omnipod.com,https://static.finnhub.io/logo/bd79a7d8-826a-11ea-ba18-00000000092a.png,1145197,0,
+658,powi,Power Integrations Inc,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.power.com/,https://static.finnhub.io/logo/3a69d1d8-80e0-11ea-bdda-00000000092a.png,833640,0,
+659,poww,Ammo Inc,NASDAQ NMS - GLOBAL MARKET,USD,Leisure Products,https://ammoinc.com/,https://static.finnhub.io/logo/8decc6ca0564a89b50b985b73c3a3e17a402a1bec36567fa2649259eb21478db.png,1015383,0,
+660,pnrg,Primeenergy Resources Corp,NASDAQ NMS - GLOBAL MARKET,USD,Energy,http://www.primeenergy.com/,,56868,0,
+661,pntg,Pennant Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.pennantgroup.com/,https://static.finnhub.io/logo/a5056f5c-81d2-11ea-80af-00000000092a.png,1766400,0,
+662,ppbi,Pacific Premier Bancorp Inc,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://investors.ppbi.com/,https://static.finnhub.io/logo/39fe4f30-80e0-11ea-942b-00000000092a.png,1028918,0,
+663,ppih,Perma-Pipe International Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Machinery,https://www.permapipe.com/,https://static.finnhub.io/logo/e963d356e0f2d994c438d84f1178d410188d07abe007ec02a410fc231e59af43.png,914122,0,
+664,ppc,Pilgrims Pride Corp,NASDAQ NMS - GLOBAL MARKET,USD,Food Products,https://www.pilgrims.com/,https://static.finnhub.io/logo/eff7902c-80ff-11ea-83c9-00000000092a.png,802481,0,
+665,praa,PRA Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Financial Services,https://www.pragroup.com/,https://static.finnhub.io/logo/3adb3168-80e0-11ea-8a1f-00000000092a.png,1185348,0,
+666,ppsi,Pioneer Power Solutions Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.pioneerpowersolutions.com/,https://static.finnhub.io/logo/96fb7918-80ce-11ea-bf9d-00000000092a.png,1449792,0,
+667,prax,Praxis Precision Medicines Inc,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://praxismedicines.com/,https://static.finnhub.io/logo/a4601b625da8200ca8351310241f144dd64941f2597d80dd864a111467156e56.png,1689548,0,
+668,prct,Procept Biorobotics Corp,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://www.procept-biorobotics.com/,https://static.finnhub.io/logo/b5c9e927973c66ebc5614e0c603b51b26632de3cff0d96898826fa18547d0791.png,1588978,0,
+669,prch,Porch Group Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://porchgroup.com/,https://static.finnhub.io/logo/df7a9ba3225a11dffbd7593d22a4135a4f10e3c0b361032e1893411b0c310abc.png,1784535,0,
+670,pre,Artisan Acquisition Corp,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1876431,0,
+671,prdo,Perdoceo Education Corp,NASDAQ NMS - GLOBAL MARKET,USD,Diversified Consumer Services,https://www.perdoceoed.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/PRDO.svg,1046568,0,
+672,sisi,Shineco Inc,NASDAQ NMS - GLOBAL MARKET,USD,Consumer products,http://www.tenetjove.com/,,1300734,0,
+673,sitm,SiTime Corp,NASDAQ NMS - GLOBAL MARKET,USD,Semiconductors,https://www.sitime.com/,https://static.finnhub.io/logo/fd3ab08a-80d9-11ea-baf4-00000000092a.png,1451809,0,
+674,siri,Sirius XM Holdings Inc,NASDAQ NMS - GLOBAL MARKET,USD,Media,https://www.siriusxm.com/corporate,https://static.finnhub.io/logo/8cbaf00cdf99a60a70367447a9b4aa8ffa3730892ebfeefc69f0df956c461770.png,908937,0,
+675,sj,Scienjoy Holding Corp,NASDAQ NMS - GLOBAL MARKET,CNY,Media,,,1753673,0,
+676,pow,Powered Brands,NASDAQ NMS - GLOBAL MARKET,USD,Unknown,,,1829427,0,
+677,powl,Powell Industries Inc,NASDAQ NMS - GLOBAL MARKET,USD,Electrical Equipment,https://www.powellind.com/,https://static.finnhub.io/logo/b847e6cec1cca2ab7a7efa1c72c329bd241481b5ba6c9cfec167a8ad98550779.png,80420,0,
+678,upwk,Upwork Inc,NASDAQ NMS - GLOBAL MARKET,USD,Professional Services,https://www.upwork.com/,https://static.finnhub.io/logo/04e63e39dfa2f0949f018d4f77b107a9bc8f105998ca37e338d26e0ba04e229a.png,1627475,0,
+679,usak,USA Truck Inc,NASDAQ NMS - GLOBAL MARKET,USD,Road and Rail,https://www.usa-truck.com/,https://static.finnhub.io/logo/d2ce5822-80e0-11ea-b2c6-00000000092a.png,883945,0,
+680,usau,US Gold Corp,NASDAQ NMS - GLOBAL MARKET,USD,Metals and Mining,https://www.usgoldcorp.gold/,https://static.finnhub.io/logo/1557f6d0-80e0-11ea-8635-00000000092a.png,27093,0,
+681,usap,Universal Stainless & Alloy Products Inc,NASDAQ NMS - GLOBAL MARKET,USD,Metals and Mining,http://www.univstainless.com/,https://static.finnhub.io/logo/6b133fbff9c5149d0ce77bd6e80075686db2446fed3d60ca37cecf755c9d042e.png,931584,0,
+682,useg,US Energy Corp,NASDAQ NMS - GLOBAL MARKET,USD,Energy,http://www.usnrg.com/,https://static.finnhub.io/logo/8a2928da3ce3c736d5ef6e38edcc15d961dd3bd9bf61d6cf6a7675e9619e5ce3.png,101594,0,
+683,usio,Usio Inc,NASDAQ NMS - GLOBAL MARKET,USD,Technology,https://usio.com/,https://static.finnhub.io/logo/90f27168-80d2-11ea-a811-00000000092a.png,1088034,0,
+684,uthr,United Therapeutics Corp,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.unither.com/,https://static.finnhub.io/logo/06244134-826b-11ea-9be7-00000000092a.png,1082554,0,
+685,urgn,Urogen Pharma Ltd,NASDAQ NMS - GLOBAL MARKET,USD,Biotechnology,https://www.urogen.com/,https://static.finnhub.io/logo/34ed2f05d06c4b4e38d817c2be35da0eb637d3ddf7a9cea83cec8a3c75a6b04c.png,1668243,0,
+686,urbn,Urban Outfitters Inc,NASDAQ NMS - GLOBAL MARKET,USD,Retail,https://www.urbn.com/,https://static.finnhub.io/logo/1fafa21c-80e1-11ea-bd8f-00000000092a.png,912615,0,
+687,utme,Utime Ltd,NASDAQ NMS - GLOBAL MARKET,CNY,Electrical Equipment,http://www.utimemobile.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950736446156.svg,1789299,0,
+688,utrs,Minerva Surgical Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,https://minervasurgical.com/,https://static.finnhub.io/logo/9ae26777350f9737497378ac417156f925648c223798be24150f41242013d415.png,1452965,0,
+689,utsi,UTStarcom Holdings Corp,NASDAQ NMS - GLOBAL MARKET,USD,Communications,http://www.utstar.com,https://static.finnhub.io/logo/04f8be36-826b-11ea-a446-00000000092a.png,1030471,0,
+690,uxin,Uxin Ltd,NASDAQ NMS - GLOBAL MARKET,CNY,Retail,https://www.xin.com/,https://static.finnhub.io/logo/9b01f9fe-81d5-11ea-b8c8-00000000092a.png,1729173,0,
+691,uvsp,Univest Financial Corp,NASDAQ NMS - GLOBAL MARKET,USD,Banking,https://www.univest.net,https://static.finnhub.io/logo/20020ad0-80e1-11ea-bc7f-00000000092a.png,102212,0,
+692,cmcm,Cheetah Mobile Inc,"NEW YORK STOCK EXCHANGE, INC.",CNY,Technology,https://www.cmcm.com,https://static.finnhub.io/logo/d08f9310-80cf-11ea-a202-00000000092a.png,1597835,0,
+693,cmc,Commercial Metals Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Metals and Mining,https://www.cmc.com,https://static.finnhub.io/logo/a22fd99e-80eb-11ea-aca7-00000000092a.png,22444,0,
+694,uslm,United States Lime & Minerals Inc,NASDAQ NMS - GLOBAL MARKET,USD,Construction,http://www.uslm.com/,https://static.finnhub.io/logo/fb391438-826a-11ea-93e6-00000000092a.png,82020,0,
+695,utmd,Utah Medical Products Inc,NASDAQ NMS - GLOBAL MARKET,USD,Health Care,http://www.utahmed.com,https://static.finnhub.io/logo/ebfeafbe-80e0-11ea-a1fd-00000000092a.png,706698,0,
+696,cmp,Compass Minerals International Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Metals and Mining,https://www.compassminerals.com/,https://static.finnhub.io/logo/a5b1f724-80eb-11ea-8678-00000000092a.png,1227654,0,
+697,cnd,Concord Acquisition Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Unknown,,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CND.svg,1824301,0,
+698,cnf,CNFinance Holdings Ltd,"NEW YORK STOCK EXCHANGE, INC.",CNY,Financial Services,http://ir.cashchina.cn/,,1733868,0,
+699,cnmd,Conmed Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.conmed.com/,https://static.finnhub.io/logo/a4313e98075e7806fcfe430a4486dac21d6c4387ef886ad34ec082477aa32de0.png,816956,0,
+700,cnk,Cinemark Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Media,https://www.cinemark.com/,https://static.finnhub.io/logo/a875eee6-80eb-11ea-896d-00000000092a.png,1385280,0,
+701,cnne,Cannae Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Financial Services,https://www.cannaeholdings.com/,https://static.finnhub.io/logo/228af830-81d7-11ea-85e8-00000000092a.png,1704720,0,
+702,cno,CNO Financial Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.cnoinc.com/,https://static.finnhub.io/logo/a8e41f10-80eb-11ea-b750-00000000092a.png,1224608,0,
+703,cna,CNA Financial Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://www.cna.com/,https://static.finnhub.io/logo/a7e1209a-80eb-11ea-a594-00000000092a.png,21175,0,
+704,cmre,Costamare Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Marine,https://www.costamare.com/,https://static.finnhub.io/logo/811544ec-81a2-11ea-b11f-00000000092a.png,1503584,0,
+705,gva,Granite Construction Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Construction,https://www.graniteconstruction.com/,https://static.finnhub.io/logo/f0d5c3ba-80eb-11ea-b752-00000000092a.png,861459,0,
+706,fn,Fabrinet,"NEW YORK STOCK EXCHANGE, INC.",USD,Electrical Equipment,https://fabrinet.com/,https://static.finnhub.io/logo/e34b0be1a98befac76ad28cec81a1da747b9af72f2670c97b30b991474d7f9ab.png,1408710,0,
+707,h,Hyatt Hotels Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,"Hotels, Restaurants & Leisure",https://www.hyatt.com/,https://static.finnhub.io/logo/304ce992-80ff-11ea-b93c-00000000092a.png,1468174,0,
+708,hasi,Hannon Armstrong Sustainable Infrastructure Capital Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.hannonarmstrong.com/,https://static.finnhub.io/logo/e8712528-80cd-11ea-aef2-00000000092a.png,1561894,0,
+709,hayw,Hayward Holdings Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Building,https://www.hayward-pool.com/shop/en/pools,https://static.finnhub.io/logo/f4c4442bcb167b30d5d20aa9f9deac9a9ee9f88681bcfb402c394287a0805e6c.png,1834622,0,
+710,hbb,Hamilton Beach Brands Holding Co,"NEW YORK STOCK EXCHANGE, INC.",USD,Consumer products,https://www.hamiltonbeachbrands.com/,https://static.finnhub.io/logo/8bd0236fbb75a62079aa6816e350637fb15ef687ca75d498ebb1069edf371df3.png,1709164,0,
+711,hcc,Warrior Met Coal Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Metals & Mining,https://warriormetcoal.com/,https://static.finnhub.io/logo/bfcf747a-80db-11ea-bca2-00000000092a.png,1691303,0,
+712,hci,Hci Group Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Insurance,https://hcigroup.com/,https://static.finnhub.io/logo/f148e28e3880660f21e4bfa5e63c7e5de49b14abbf29520cecd447fd6cc23204.png,1400810,0,
+713,he,Hawaiian Electric Industries Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Utilities,https://www.hei.com/,https://static.finnhub.io/logo/f41ed734-80eb-11ea-b165-00000000092a.png,354707,0,
+714,gwre,Guidewire Software Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.guidewire.com/,https://static.finnhub.io/logo/f210ffa6-80cb-11ea-abd4-00000000092a.png,1528396,0,
+715,hae,Haemonetics Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Health Care,https://www.haemonetics.com,https://static.finnhub.io/logo/f25c246e-80eb-11ea-984f-00000000092a.png,313143,0,
+716,hep,Holly Energy Partners LP,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy ,http://www.hollyenergy.com/,https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/HEP_4295900027.png,1283140,0,
+717,hgv,Hilton Grand Vacations Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,"Hotels, Restaurants & Leisure",https://www.hiltongrandvacations.com/,https://static.finnhub.io/logo/e51af146-80db-11ea-8e19-00000000092a.png,1674168,0,
+718,hi,Hillenbrand Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Machinery,https://www.hillenbrand.com/,https://static.finnhub.io/logo/f56bfd2c-80eb-11ea-ab9f-00000000092a.png,1417398,0,
+719,hhc,Howard Hughes Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Real Estate,https://www.howardhughes.com/,https://static.finnhub.io/logo/6445e7f28561553b3938ebf0561b5c1b03bb8379d8ace28e7cae8dd7d5a2c878.png,1498828,0,
+720,hubs,HubSpot Inc,"NEW YORK STOCK EXCHANGE, INC.",USD,Technology,https://www.hubspot.com/,https://static.finnhub.io/logo/62f8c2fa-80d0-11ea-aeb3-00000000092a.png,1404655,0,
+721,hesm,Hess Midstream LP,"NEW YORK STOCK EXCHANGE, INC.",USD,Energy ,https://www.hessmidstream.com/,https://static.finnhub.io/logo/3a3f1306ad581fe2e596eaf3a480a1e683d9c562deaa753633f2d3f680150569.png,1789832,0,
+722,hei,HEICO Corp,"NEW YORK STOCK EXCHANGE, INC.",USD,Aerospace & Defense,https://www.heico.com/,https://static.finnhub.io/logo/f461d852-80eb-11ea-89b1-00000000092a.png,46619,0,

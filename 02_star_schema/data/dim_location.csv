@@ -1,0 +1,18 @@
+location_key,city,state,latitude,longitude,country
+1,Atlanta,GA,33.749,-84.388,United States
+2,Birmingham,AL,33.521,-86.802,United States
+3,Chicago,IL,41.878,-87.63,United States
+4,Dallas,TX,32.777,-96.797,United States
+5,Detroit,MI,42.331,-83.046,United States
+6,Houston,TX,29.76,-95.37,United States
+7,Los Angeles,CA,34.052,-118.244,United States
+8,Miami,FL,25.762,-80.192,United States
+9,Milwaukee,WI,43.039,-87.907,United States
+10,Minneapolis,MN,44.978,-93.265,United States
+11,Nashville,TN,36.163,-86.781,United States
+12,New York,NY,40.713,-74.006,United States
+13,Sacramento,CA,38.582,-121.494,United States
+14,San Diego,CA,32.716,-117.161,United States
+15,San Francisco,CA,37.775,-122.419,United States
+16,Seattle,WA,47.606,-122.332,United States
+17,Tampa Bay,FL,27.951,-82.458,United States

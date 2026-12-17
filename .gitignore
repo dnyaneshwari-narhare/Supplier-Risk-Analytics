@@ -1,0 +1,21 @@
+# --- Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# --- Node / frontend
+node_modules/
+dist/
+.vite/
+
+# --- generated caches
+.schema_cache/
+.DS_Store
+Thumbs.db
+
+# --- Power BI local cache (do not commit)
+*.pbix.tmp
+.pbi/

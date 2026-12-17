@@ -1,0 +1,182 @@
+country_key,country_name,iso3,continent
+1,Afghanistan,AFG,Asia
+2,Albania,ALB,Europe
+3,Algeria,DZA,Africa
+4,Angola,AGO,Africa
+5,Antigua and Barbuda,ATG,Americas
+6,Argentina,ARG,Americas
+7,Armenia,ARM,Asia
+8,Australia,AUS,Oceania
+9,Austria,AUT,Europe
+10,Azerbaijan,AZE,Asia
+11,Bahamas,BHS,Americas
+12,Bahrain,BHR,Asia
+13,Bangladesh,BGD,Asia
+14,Barbados,BRB,Americas
+15,Belarus,BLR,Europe
+16,Belgium,BEL,Europe
+17,Belize,BLZ,Americas
+18,Benin,BEN,Africa
+19,Bhutan,BTN,Asia
+20,Bolivia,BOL,Americas
+21,Bosnia and Herzegovina,BIH,Europe
+22,Botswana,BWA,Africa
+23,Brazil,BRA,Americas
+24,Brunei,BRN,Asia
+25,Bulgaria,BGR,Europe
+26,Burkina Faso,BFA,Africa
+27,Burundi,BDI,Africa
+28,Cambodia,KHM,Asia
+29,Cameroon,CMR,Africa
+30,Canada,CAN,Americas
+31,Cape Verde,CPV,Africa
+32,Central African Republic,CAF,Africa
+33,Chad,TCD,Africa
+34,Chile,CHL,Americas
+35,China,CHN,Asia
+36,Colombia,COL,Americas
+37,Comoros,COM,Africa
+38,Congo,COG,Africa
+39,Costa Rica,CRI,Americas
+40,Cote d'Ivoire,CIV,Africa
+41,Croatia,HRV,Europe
+42,Cuba,CUB,Americas
+43,Cyprus,CYP,Asia
+44,Czech Republic,CZE,Europe
+45,Democratic Republic of the Congo,COD,Africa
+46,Denmark,DNK,Europe
+47,Djibouti,DJI,Africa
+48,Dominica,DMA,Americas
+49,Dominican Republic,DOM,Americas
+50,Ecuador,ECU,Americas
+51,Egypt,EGY,Africa
+52,El Salvador,SLV,Americas
+53,Equatorial Guinea,GNQ,Africa
+54,Eritrea,ERI,Africa
+55,Estonia,EST,Europe
+56,Eswatini,SWZ,Africa
+57,Ethiopia,ETH,Africa
+58,Fiji,FJI,Oceania
+59,Finland,FIN,Europe
+60,France,FRA,Europe
+61,Gabon,GAB,Africa
+62,Gambia,GMB,Africa
+63,Georgia,GEO,Asia
+64,Germany,DEU,Europe
+65,Ghana,GHA,Africa
+66,Greece,GRC,Europe
+67,Grenada,GRD,Americas
+68,Guatemala,GTM,Americas
+69,Guinea,GIN,Africa
+70,Guinea-Bissau,GNB,Africa
+71,Guyana,GUY,Americas
+72,Haiti,HTI,Americas
+73,Honduras,HND,Americas
+74,Hungary,HUN,Europe
+75,Iceland,ISL,Europe
+76,India,IND,Asia
+77,Indonesia,IDN,Asia
+78,Iran,IRN,Asia
+79,Iraq,IRQ,Asia
+80,Ireland,IRL,Europe
+81,Israel,ISR,Asia
+82,Italy,ITA,Europe
+83,Jamaica,JAM,Americas
+84,Japan,JPN,Asia
+85,Jordan,JOR,Asia
+86,Kazakhstan,KAZ,Asia
+87,Kenya,KEN,Africa
+88,Kiribati,KIR,Oceania
+89,Kuwait,KWT,Asia
+90,Kyrgyzstan,KGZ,Asia
+91,Laos,LAO,Asia
+92,Latvia,LVA,Europe
+93,Lebanon,LBN,Asia
+94,Lesotho,LSO,Africa
+95,Liberia,LBR,Africa
+96,Libya,LBY,Africa
+97,Lithuania,LTU,Europe
+98,Luxembourg,LUX,Europe
+99,Madagascar,MDG,Africa
+100,Malawi,MWI,Africa
+101,Malaysia,MYS,Asia
+102,Maldives,MDV,Asia
+103,Mali,MLI,Africa
+104,Malta,MLT,Europe
+105,Mauritania,MRT,Africa
+106,Mauritius,MUS,Africa
+107,Mexico,MEX,Americas
+108,Micronesia,FSM,Oceania
+109,Moldova,MDA,Europe
+110,Mongolia,MNG,Asia
+111,Montenegro,MNE,Europe
+112,Morocco,MAR,Africa
+113,Mozambique,MOZ,Africa
+114,Myanmar,MMR,Asia
+115,Namibia,NAM,Africa
+116,Nepal,NPL,Asia
+117,Netherlands,NLD,Europe
+118,New Zealand,NZL,Oceania
+119,Nicaragua,NIC,Americas
+120,Niger,NER,Africa
+121,Nigeria,NGA,Africa
+122,North Macedonia,MKD,Europe
+123,Norway,NOR,Europe
+124,Oman,OMN,Asia
+125,Pakistan,PAK,Asia
+126,Panama,PAN,Americas
+127,Papua New Guinea,PNG,Oceania
+128,Paraguay,PRY,Americas
+129,Peru,PER,Americas
+130,Philippines,PHL,Asia
+131,Poland,POL,Europe
+132,Portugal,PRT,Europe
+133,Qatar,QAT,Asia
+134,Romania,ROU,Europe
+135,Russia,RUS,Europe
+136,Rwanda,RWA,Africa
+137,Saint Lucia,LCA,Americas
+138,Saint Vincent and the Grenadines,VCT,Americas
+139,Samoa,WSM,Oceania
+140,Sao Tome and Principe,STP,Africa
+141,Saudi Arabia,SAU,Asia
+142,Senegal,SEN,Africa
+143,Serbia,SRB,Europe
+144,Seychelles,SYC,Africa
+145,Sierra Leone,SLE,Africa
+146,Singapore,SGP,Asia
+147,Slovakia,SVK,Europe
+148,Slovenia,SVN,Europe
+149,Solomon Islands,SLB,Oceania
+150,South Africa,ZAF,Africa
+151,South Korea,KOR,Asia
+152,Spain,ESP,Europe
+153,Sri Lanka,LKA,Asia
+154,Sudan,SDN,Africa
+155,Suriname,SUR,Americas
+156,Sweden,SWE,Europe
+157,Switzerland,CHE,Europe
+158,Syria,SYR,Asia
+159,Tajikistan,TJK,Asia
+160,Tanzania,TZA,Africa
+161,Thailand,THA,Asia
+162,Timor-Leste,TLS,Asia
+163,Togo,TGO,Africa
+164,Tonga,TON,Oceania
+165,Trinidad and Tobago,TTO,Americas
+166,Tunisia,TUN,Africa
+167,Turkey,TUR,Asia
+168,Turkmenistan,TKM,Asia
+169,Uganda,UGA,Africa
+170,Ukraine,UKR,Europe
+171,United Arab Emirates,ARE,Asia
+172,United Kingdom,GBR,Europe
+173,United States,USA,Americas
+174,Uruguay,URY,Americas
+175,Uzbekistan,UZB,Asia
+176,Vanuatu,VUT,Oceania
+177,Venezuela,VEN,Americas
+178,Vietnam,VNM,Asia
+179,Yemen,YEM,Asia
+180,Zambia,ZMB,Africa
+181,Zimbabwe,ZWE,Africa

@@ -1,0 +1,4 @@
+risk_level_key,risk_level,sort_order,observed_min_score,observed_max_score
+1,Low,1,0.184199,0.399648
+2,Medium,2,0.400643,0.688496
+3,High,3,0.706978,0.846504

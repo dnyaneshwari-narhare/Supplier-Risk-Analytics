@@ -1,0 +1,1608 @@
+{
+  "project": "Supplier Risk Analytics",
+  "generated_by": "build_star_schema.py",
+  "tables": [
+    {
+      "name": "dim_date",
+      "type": "dimension",
+      "grain": "one row per calendar day 2011-2025",
+      "source_file": "generated",
+      "primary_key": "date_key",
+      "description": "Conformed calendar. Annual-grain facts use date_key = YYYY0101.",
+      "row_count": 5479,
+      "file": "data/dim_date.csv",
+      "columns": [
+        {
+          "name": "date_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 5479,
+          "role": "primary_key"
+        },
+        {
+          "name": "full_date",
+          "dtype": "object",
+          "nullable": false,
+          "distinct": 5479,
+          "role": "attribute"
+        },
+        {
+          "name": "year",
+          "dtype": "int32",
+          "nullable": false,
+          "distinct": 15,
+          "role": "attribute"
+        },
+        {
+          "name": "quarter",
+          "dtype": "int32",
+          "nullable": false,
+          "distinct": 4,
+          "role": "attribute"
+        },
+        {
+          "name": "quarter_label",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 4,
+          "role": "attribute"
+        },
+        {
+          "name": "month",
+          "dtype": "int32",
+          "nullable": false,
+          "distinct": 12,
+          "role": "attribute"
+        },
+        {
+          "name": "month_name",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 12,
+          "role": "attribute"
+        },
+        {
+          "name": "year_month",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 180,
+          "role": "attribute"
+        },
+        {
+          "name": "week_of_year",
+          "dtype": "UInt32",
+          "nullable": false,
+          "distinct": 53,
+          "role": "attribute"
+        },
+        {
+          "name": "day_of_month",
+          "dtype": "int32",
+          "nullable": false,
+          "distinct": 31,
+          "role": "attribute"
+        },
+        {
+          "name": "day_of_week",
+          "dtype": "int32",
+          "nullable": false,
+          "distinct": 7,
+          "role": "attribute"
+        },
+        {
+          "name": "day_name",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 7,
+          "role": "attribute"
+        },
+        {
+          "name": "is_weekend",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_country",
+      "type": "dimension",
+      "grain": "one row per real country (ISO3)",
+      "source_file": "derived from 3 files",
+      "primary_key": "country_key",
+      "description": "Canonical English country name, ISO3 and continent.",
+      "row_count": 181,
+      "file": "data/dim_country.csv",
+      "columns": [
+        {
+          "name": "country_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 181,
+          "role": "primary_key"
+        },
+        {
+          "name": "country_name",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 181,
+          "role": "attribute"
+        },
+        {
+          "name": "iso3",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 181,
+          "role": "attribute"
+        },
+        {
+          "name": "continent",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_country_alias",
+      "type": "dimension",
+      "grain": "one row per raw country label",
+      "source_file": "derived from 3 files",
+      "primary_key": "alias_key",
+      "description": "Bridge from raw (English/German) labels to the canonical country.",
+      "row_count": 306,
+      "file": "data/dim_country_alias.csv",
+      "columns": [
+        {
+          "name": "alias_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 306,
+          "role": "primary_key"
+        },
+        {
+          "name": "raw_name",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 306,
+          "role": "attribute"
+        },
+        {
+          "name": "country_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 181,
+          "role": "foreign_key"
+        },
+        {
+          "name": "alias_is_non_english",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "in_supplier_file",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "in_country_risk_file",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "in_geopolitical_file",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_company",
+      "type": "dimension",
+      "grain": "one row per listed company (ticker)",
+      "source_file": "financial_stability_index_ESG.csv",
+      "primary_key": "company_key",
+      "description": "722 companies from the ESG universe; 500 are suppliers (is_supplier=1).",
+      "row_count": 722,
+      "file": "data/dim_company.csv",
+      "columns": [
+        {
+          "name": "company_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 722,
+          "role": "primary_key"
+        },
+        {
+          "name": "ticker",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 722,
+          "role": "attribute"
+        },
+        {
+          "name": "company_name",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 722,
+          "role": "attribute"
+        },
+        {
+          "name": "exchange",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "currency",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        },
+        {
+          "name": "industry",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 48,
+          "role": "attribute"
+        },
+        {
+          "name": "web_url",
+          "dtype": "str",
+          "nullable": true,
+          "distinct": 706,
+          "role": "attribute"
+        },
+        {
+          "name": "logo_url",
+          "dtype": "str",
+          "nullable": true,
+          "distinct": 702,
+          "role": "attribute"
+        },
+        {
+          "name": "cik",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 722,
+          "role": "attribute"
+        },
+        {
+          "name": "is_supplier",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "supplier_id",
+          "dtype": "float64",
+          "nullable": true,
+          "distinct": 500,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_risk_level",
+      "type": "dimension",
+      "grain": "one row per Risk_Level",
+      "source_file": "final_supplier_risk_data.csv",
+      "primary_key": "risk_level_key",
+      "description": "Low <0.40, Medium 0.40-0.70, High >=0.70 (observed bounds shown). NB Is_High_Risk uses a 0.60 cut.",
+      "row_count": 3,
+      "file": "data/dim_risk_level.csv",
+      "columns": [
+        {
+          "name": "risk_level_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "primary_key"
+        },
+        {
+          "name": "risk_level",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "sort_order",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "observed_min_score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "observed_max_score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_customer",
+      "type": "dimension",
+      "grain": "one row per customer",
+      "source_file": "lead_time_variability.csv",
+      "primary_key": "customer_key",
+      "description": "12 retail/food customers with a derived segment.",
+      "row_count": 12,
+      "file": "data/dim_customer.csv",
+      "columns": [
+        {
+          "name": "customer_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 12,
+          "role": "primary_key"
+        },
+        {
+          "name": "customer_name",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 12,
+          "role": "attribute"
+        },
+        {
+          "name": "customer_segment",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_location",
+      "type": "dimension",
+      "grain": "one row per US city",
+      "source_file": "lead_time_variability.csv",
+      "primary_key": "location_key",
+      "description": "17 US cities; state and approximate lat/lon added for maps.",
+      "row_count": 17,
+      "file": "data/dim_location.csv",
+      "columns": [
+        {
+          "name": "location_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 17,
+          "role": "primary_key"
+        },
+        {
+          "name": "city",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 17,
+          "role": "attribute"
+        },
+        {
+          "name": "state",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 12,
+          "role": "attribute"
+        },
+        {
+          "name": "latitude",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 17,
+          "role": "attribute"
+        },
+        {
+          "name": "longitude",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 17,
+          "role": "attribute"
+        },
+        {
+          "name": "country",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_business_type",
+      "type": "dimension",
+      "grain": "one row per mile stage",
+      "source_file": "lead_time_variability.csv",
+      "primary_key": "business_type_key",
+      "description": "First / Middle / Final mile.",
+      "row_count": 3,
+      "file": "data/dim_business_type.csv",
+      "columns": [
+        {
+          "name": "business_type_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "primary_key"
+        },
+        {
+          "name": "business_type",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "sort_order",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_warehouse",
+      "type": "dimension",
+      "grain": "one row per warehouse block",
+      "source_file": "On_time_delivery.csv",
+      "primary_key": "warehouse_key",
+      "description": "Warehouse blocks A-F.",
+      "row_count": 5,
+      "file": "data/dim_warehouse.csv",
+      "columns": [
+        {
+          "name": "warehouse_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 5,
+          "role": "primary_key"
+        },
+        {
+          "name": "warehouse_block",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_ship_mode",
+      "type": "dimension",
+      "grain": "one row per shipment mode",
+      "source_file": "On_time_delivery.csv",
+      "primary_key": "ship_mode_key",
+      "description": "Flight / Road / Ship.",
+      "row_count": 3,
+      "file": "data/dim_ship_mode.csv",
+      "columns": [
+        {
+          "name": "ship_mode_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "primary_key"
+        },
+        {
+          "name": "ship_mode",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "dim_product_importance",
+      "type": "dimension",
+      "grain": "one row per importance tier",
+      "source_file": "On_time_delivery.csv",
+      "primary_key": "importance_key",
+      "description": "Low / Medium / High.",
+      "row_count": 3,
+      "file": "data/dim_product_importance.csv",
+      "columns": [
+        {
+          "name": "importance_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "primary_key"
+        },
+        {
+          "name": "product_importance",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "sort_order",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "fact_supplier_risk",
+      "type": "fact",
+      "grain": "one row per supplier",
+      "source_file": "final_supplier_risk_data.csv",
+      "primary_key": "supplier_id",
+      "description": "Supplier-level KPIs and composite risk score.",
+      "row_count": 500,
+      "file": "data/fact_supplier_risk.csv",
+      "columns": [
+        {
+          "name": "supplier_id",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "primary_key"
+        },
+        {
+          "name": "company_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "foreign_key"
+        },
+        {
+          "name": "country_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 162,
+          "role": "foreign_key"
+        },
+        {
+          "name": "risk_level_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "foreign_key"
+        },
+        {
+          "name": "raw_country_label",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 240,
+          "role": "attribute"
+        },
+        {
+          "name": "financial_stability_score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 336,
+          "role": "measure"
+        },
+        {
+          "name": "on_time_rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 13,
+          "role": "measure"
+        },
+        {
+          "name": "defect_rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "measure"
+        },
+        {
+          "name": "lead_time_variability",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "measure"
+        },
+        {
+          "name": "geopolitical_risk_index",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 133,
+          "role": "measure"
+        },
+        {
+          "name": "risk_score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "measure"
+        },
+        {
+          "name": "is_high_risk",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "measure"
+        },
+        {
+          "name": "geo_index_is_default",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "measure"
+        }
+      ]
+    },
+    {
+      "name": "fact_esg_score",
+      "type": "fact",
+      "grain": "one row per company (latest ESG snapshot)",
+      "source_file": "financial_stability_index_ESG.csv",
+      "primary_key": "company_key",
+      "description": "ESG pillar scores/grades; total_score == supplier Financial_Stability_Score.",
+      "row_count": 722,
+      "file": "data/fact_esg_score.csv",
+      "columns": [
+        {
+          "name": "company_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 722,
+          "role": "primary_key"
+        },
+        {
+          "name": "processed_date_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 30,
+          "role": "foreign_key"
+        },
+        {
+          "name": "environment_score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 197,
+          "role": "measure"
+        },
+        {
+          "name": "social_score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 186,
+          "role": "measure"
+        },
+        {
+          "name": "governance_score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 80,
+          "role": "measure"
+        },
+        {
+          "name": "total_score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 441,
+          "role": "measure"
+        },
+        {
+          "name": "environment_grade",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        },
+        {
+          "name": "environment_level",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "social_grade",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 6,
+          "role": "attribute"
+        },
+        {
+          "name": "social_level",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 4,
+          "role": "attribute"
+        },
+        {
+          "name": "governance_grade",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 4,
+          "role": "attribute"
+        },
+        {
+          "name": "governance_level",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "total_grade",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 4,
+          "role": "attribute"
+        },
+        {
+          "name": "total_level",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "fact_geopolitical_risk",
+      "type": "fact",
+      "grain": "one row per country per year",
+      "source_file": "Geopolitical_risk.csv",
+      "primary_key": "geo_risk_key",
+      "description": "World Risk Index components, harmonised to canonical countries. Annual grain: date_key = YYYY0101.",
+      "row_count": 1917,
+      "file": "data/fact_geopolitical_risk.csv",
+      "columns": [
+        {
+          "name": "geo_risk_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 1917,
+          "role": "primary_key"
+        },
+        {
+          "name": "country_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 181,
+          "role": "foreign_key"
+        },
+        {
+          "name": "date_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 11,
+          "role": "foreign_key"
+        },
+        {
+          "name": "world_risk_index",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1026,
+          "role": "measure"
+        },
+        {
+          "name": "exposure",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 807,
+          "role": "measure"
+        },
+        {
+          "name": "vulnerability",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1575,
+          "role": "measure"
+        },
+        {
+          "name": "susceptibility",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1500,
+          "role": "measure"
+        },
+        {
+          "name": "lack_of_coping_capabilities",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1570,
+          "role": "measure"
+        },
+        {
+          "name": "lack_of_adaptive_capacities",
+          "dtype": "float64",
+          "nullable": true,
+          "distinct": 1599,
+          "role": "measure"
+        },
+        {
+          "name": "wri_category",
+          "dtype": "str",
+          "nullable": true,
+          "distinct": 5,
+          "role": "attribute"
+        },
+        {
+          "name": "exposure_category",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        },
+        {
+          "name": "vulnerability_category",
+          "dtype": "str",
+          "nullable": true,
+          "distinct": 5,
+          "role": "attribute"
+        },
+        {
+          "name": "susceptibility_category",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        },
+        {
+          "name": "raw_region_label",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 306,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "fact_logistics_orders",
+      "type": "fact",
+      "grain": "one row per date x customer x city x business type",
+      "source_file": "lead_time_variability.csv",
+      "primary_key": "order_line_key",
+      "description": "Daily order volume, pieces and revenue.",
+      "row_count": 126255,
+      "file": "data/fact_logistics_orders.csv",
+      "columns": [
+        {
+          "name": "order_line_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 126255,
+          "role": "primary_key"
+        },
+        {
+          "name": "date_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 1987,
+          "role": "foreign_key"
+        },
+        {
+          "name": "customer_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 12,
+          "role": "foreign_key"
+        },
+        {
+          "name": "location_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 17,
+          "role": "foreign_key"
+        },
+        {
+          "name": "business_type_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "foreign_key"
+        },
+        {
+          "name": "order_count",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 138,
+          "role": "measure"
+        },
+        {
+          "name": "number_of_pieces",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 469,
+          "role": "measure"
+        },
+        {
+          "name": "total_revenue",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 12377,
+          "role": "measure"
+        }
+      ]
+    },
+    {
+      "name": "fact_shipment",
+      "type": "fact",
+      "grain": "one row per shipment",
+      "source_file": "On_time_delivery.csv",
+      "primary_key": "shipment_id",
+      "description": "Shipment attributes + raw reached_on_time_flag (meaning of 1 to be confirmed, see EDA).",
+      "row_count": 10999,
+      "file": "data/fact_shipment.csv",
+      "columns": [
+        {
+          "name": "shipment_id",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 10999,
+          "role": "primary_key"
+        },
+        {
+          "name": "warehouse_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 5,
+          "role": "foreign_key"
+        },
+        {
+          "name": "ship_mode_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "foreign_key"
+        },
+        {
+          "name": "importance_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3,
+          "role": "foreign_key"
+        },
+        {
+          "name": "customer_gender",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "customer_care_calls",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 6,
+          "role": "measure"
+        },
+        {
+          "name": "customer_rating",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 5,
+          "role": "measure"
+        },
+        {
+          "name": "cost_of_product",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 215,
+          "role": "measure"
+        },
+        {
+          "name": "prior_purchases",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 8,
+          "role": "measure"
+        },
+        {
+          "name": "discount_offered",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 65,
+          "role": "measure"
+        },
+        {
+          "name": "weight_gms",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 4034,
+          "role": "measure"
+        },
+        {
+          "name": "reached_on_time_flag",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "measure"
+        }
+      ]
+    },
+    {
+      "name": "fact_production_quality",
+      "type": "fact",
+      "grain": "one row per production batch",
+      "source_file": "defect_rate_or_quality_score.csv",
+      "primary_key": "batch_key",
+      "description": "Production KPIs. No identifiers or dates in source, so this star has no dimensions.",
+      "row_count": 3240,
+      "file": "data/fact_production_quality.csv",
+      "columns": [
+        {
+          "name": "batch_key",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "primary_key"
+        },
+        {
+          "name": "production_volume",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 862,
+          "role": "measure"
+        },
+        {
+          "name": "production_cost",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "supplier_quality",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "delivery_delay",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 6,
+          "role": "measure"
+        },
+        {
+          "name": "defect_rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "quality_score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "maintenance_hours",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 24,
+          "role": "measure"
+        },
+        {
+          "name": "downtime_percentage",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "inventory_turnover",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "stockout_rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "worker_productivity",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "safety_incidents",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 10,
+          "role": "measure"
+        },
+        {
+          "name": "energy_consumption",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "energy_efficiency",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "additive_process_time",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "additive_material_cost",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 3240,
+          "role": "measure"
+        },
+        {
+          "name": "defect_status",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "measure"
+        },
+        {
+          "name": "quality_band",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "ref_global_benchmark",
+      "type": "reference",
+      "grain": "one row per metric",
+      "source_file": "global_benchmarks.csv",
+      "primary_key": "metric",
+      "description": "Disconnected reference table for benchmark lines / variance measures.",
+      "row_count": 6,
+      "file": "data/ref_global_benchmark.csv",
+      "columns": [
+        {
+          "name": "metric",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 6,
+          "role": "primary_key"
+        },
+        {
+          "name": "benchmark_value",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 6,
+          "role": "attribute"
+        },
+        {
+          "name": "better_direction",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        }
+      ]
+    },
+    {
+      "name": "master_dataset",
+      "type": "master",
+      "grain": "one row per supplier",
+      "source_file": "final_supplier_risk_data.csv + country_risk_analysis.csv + global_benchmarks.csv",
+      "primary_key": "Supplier_ID",
+      "description": "Denormalised analytical table (supplier + country risk + benchmarks).",
+      "row_count": 500,
+      "file": "master_dataset.csv",
+      "columns": [
+        {
+          "name": "Supplier_ID",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Supplier_Name",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Ticker",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Country",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 240,
+          "role": "attribute"
+        },
+        {
+          "name": "Country_Canonical",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 162,
+          "role": "attribute"
+        },
+        {
+          "name": "ISO3",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 162,
+          "role": "attribute"
+        },
+        {
+          "name": "Continent",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 5,
+          "role": "attribute"
+        },
+        {
+          "name": "Financial_Stability_Score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 336,
+          "role": "attribute"
+        },
+        {
+          "name": "OnTime_Rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 13,
+          "role": "attribute"
+        },
+        {
+          "name": "Defect_Rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "LeadTime_Variability",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Geopolitical_Risk_Index",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 133,
+          "role": "attribute"
+        },
+        {
+          "name": "Risk_Score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Risk_Level",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 3,
+          "role": "attribute"
+        },
+        {
+          "name": "Is_High_Risk",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Country_Rank",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 240,
+          "role": "attribute"
+        },
+        {
+          "name": "Country_Avg_Risk",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 240,
+          "role": "attribute"
+        },
+        {
+          "name": "Country_Risk_Status",
+          "dtype": "str",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Benchmark_OnTime_Rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        },
+        {
+          "name": "Var_OnTime_Rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 13,
+          "role": "attribute"
+        },
+        {
+          "name": "Beats_Benchmark_OnTime_Rate",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Benchmark_Defect_Rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        },
+        {
+          "name": "Var_Defect_Rate",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Beats_Benchmark_Defect_Rate",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Benchmark_Financial_Stability_Score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        },
+        {
+          "name": "Var_Financial_Stability_Score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 336,
+          "role": "attribute"
+        },
+        {
+          "name": "Beats_Benchmark_Financial_Stability_Score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Benchmark_Geopolitical_Risk_Index",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        },
+        {
+          "name": "Var_Geopolitical_Risk_Index",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 133,
+          "role": "attribute"
+        },
+        {
+          "name": "Beats_Benchmark_Geopolitical_Risk_Index",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Benchmark_LeadTime_Variability",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        },
+        {
+          "name": "Var_LeadTime_Variability",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Beats_Benchmark_LeadTime_Variability",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Benchmark_Risk_Score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 1,
+          "role": "attribute"
+        },
+        {
+          "name": "Var_Risk_Score",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 500,
+          "role": "attribute"
+        },
+        {
+          "name": "Beats_Benchmark_Risk_Score",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        },
+        {
+          "name": "Benchmarks_Beaten_Count",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 7,
+          "role": "attribute"
+        },
+        {
+          "name": "Geo_WRI_2021_Harmonised",
+          "dtype": "float64",
+          "nullable": false,
+          "distinct": 155,
+          "role": "attribute"
+        },
+        {
+          "name": "Geo_Index_Is_Default",
+          "dtype": "int64",
+          "nullable": false,
+          "distinct": 2,
+          "role": "attribute"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from_table": "fact_supplier_risk",
+      "from_column": "company_key",
+      "to_table": "dim_company",
+      "to_column": "company_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_supplier_risk",
+      "from_column": "country_key",
+      "to_table": "dim_country",
+      "to_column": "country_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_supplier_risk",
+      "from_column": "risk_level_key",
+      "to_table": "dim_risk_level",
+      "to_column": "risk_level_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_esg_score",
+      "from_column": "company_key",
+      "to_table": "dim_company",
+      "to_column": "company_key",
+      "cardinality": "one-to-one"
+    },
+    {
+      "from_table": "fact_esg_score",
+      "from_column": "processed_date_key",
+      "to_table": "dim_date",
+      "to_column": "date_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_geopolitical_risk",
+      "from_column": "country_key",
+      "to_table": "dim_country",
+      "to_column": "country_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_geopolitical_risk",
+      "from_column": "date_key",
+      "to_table": "dim_date",
+      "to_column": "date_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "dim_country_alias",
+      "from_column": "country_key",
+      "to_table": "dim_country",
+      "to_column": "country_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_logistics_orders",
+      "from_column": "date_key",
+      "to_table": "dim_date",
+      "to_column": "date_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_logistics_orders",
+      "from_column": "customer_key",
+      "to_table": "dim_customer",
+      "to_column": "customer_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_logistics_orders",
+      "from_column": "location_key",
+      "to_table": "dim_location",
+      "to_column": "location_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_logistics_orders",
+      "from_column": "business_type_key",
+      "to_table": "dim_business_type",
+      "to_column": "business_type_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_shipment",
+      "from_column": "warehouse_key",
+      "to_table": "dim_warehouse",
+      "to_column": "warehouse_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_shipment",
+      "from_column": "ship_mode_key",
+      "to_table": "dim_ship_mode",
+      "to_column": "ship_mode_key",
+      "cardinality": "many-to-one"
+    },
+    {
+      "from_table": "fact_shipment",
+      "from_column": "importance_key",
+      "to_table": "dim_product_importance",
+      "to_column": "importance_key",
+      "cardinality": "many-to-one"
+    }
+  ]
+}

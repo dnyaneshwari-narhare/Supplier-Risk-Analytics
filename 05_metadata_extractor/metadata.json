@@ -1,0 +1,2094 @@
+{
+  "workbook": {
+    "file": "Supplier Risk HCL.twb",
+    "format_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2026.3.2 (20263.26.1120.1648)",
+    "platform": "win",
+    "packaged_files": [],
+    "counts": {
+      "data_sources": 8,
+      "tables": 22,
+      "columns": 208,
+      "relationships": 14,
+      "calculated_fields": 0,
+      "parameters": 0,
+      "worksheets": 5,
+      "dashboards": 1
+    }
+  },
+  "data_sources": [
+    {
+      "name": "federated.1fbsl1a0mzpikk12263011lpvhqr",
+      "caption": "Supplier Risk Model",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "filename": "fact_supplier_risk.csv",
+          "name": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "caption": "Supplier Risk Model"
+        }
+      ],
+      "tables": [
+        {
+          "name": "fact_supplier_risk.csv",
+          "physical_table": "fact_supplier_risk#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 13,
+          "columns": [
+            {
+              "name": "supplier_id",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "company_key",
+              "datatype": "integer",
+              "ordinal": 1
+            },
+            {
+              "name": "country_key",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "risk_level_key",
+              "datatype": "integer",
+              "ordinal": 3
+            },
+            {
+              "name": "raw_country_label",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "financial_stability_score",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "on_time_rate",
+              "datatype": "real",
+              "ordinal": 6
+            },
+            {
+              "name": "defect_rate",
+              "datatype": "real",
+              "ordinal": 7
+            },
+            {
+              "name": "lead_time_variability",
+              "datatype": "real",
+              "ordinal": 8
+            },
+            {
+              "name": "geopolitical_risk_index",
+              "datatype": "real",
+              "ordinal": 9
+            },
+            {
+              "name": "risk_score",
+              "datatype": "real",
+              "ordinal": 10
+            },
+            {
+              "name": "is_high_risk",
+              "datatype": "integer",
+              "ordinal": 11
+            },
+            {
+              "name": "geo_index_is_default",
+              "datatype": "integer",
+              "ordinal": 12
+            }
+          ]
+        },
+        {
+          "name": "dim_company.csv",
+          "physical_table": "dim_company#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 11,
+          "columns": [
+            {
+              "name": "company_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "ticker",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "company_name",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "exchange",
+              "datatype": "string",
+              "ordinal": 3
+            },
+            {
+              "name": "currency",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "industry",
+              "datatype": "string",
+              "ordinal": 5
+            },
+            {
+              "name": "web_url",
+              "datatype": "string",
+              "ordinal": 6
+            },
+            {
+              "name": "logo_url",
+              "datatype": "string",
+              "ordinal": 7
+            },
+            {
+              "name": "cik",
+              "datatype": "integer",
+              "ordinal": 8
+            },
+            {
+              "name": "is_supplier",
+              "datatype": "integer",
+              "ordinal": 9
+            },
+            {
+              "name": "supplier_id",
+              "datatype": "real",
+              "ordinal": 10
+            }
+          ]
+        },
+        {
+          "name": "fact_esg_score.csv",
+          "physical_table": "fact_esg_score#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 14,
+          "columns": [
+            {
+              "name": "company_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "processed_date_key",
+              "datatype": "date",
+              "ordinal": 1
+            },
+            {
+              "name": "environment_score",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "social_score",
+              "datatype": "integer",
+              "ordinal": 3
+            },
+            {
+              "name": "governance_score",
+              "datatype": "integer",
+              "ordinal": 4
+            },
+            {
+              "name": "total_score",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "environment_grade",
+              "datatype": "string",
+              "ordinal": 6
+            },
+            {
+              "name": "environment_level",
+              "datatype": "string",
+              "ordinal": 7
+            },
+            {
+              "name": "social_grade",
+              "datatype": "string",
+              "ordinal": 8
+            },
+            {
+              "name": "social_level",
+              "datatype": "string",
+              "ordinal": 9
+            },
+            {
+              "name": "governance_grade",
+              "datatype": "string",
+              "ordinal": 10
+            },
+            {
+              "name": "governance_level",
+              "datatype": "string",
+              "ordinal": 11
+            },
+            {
+              "name": "total_grade",
+              "datatype": "string",
+              "ordinal": 12
+            },
+            {
+              "name": "total_level",
+              "datatype": "string",
+              "ordinal": 13
+            }
+          ]
+        },
+        {
+          "name": "dim_country.csv",
+          "physical_table": "dim_country#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 4,
+          "columns": [
+            {
+              "name": "country_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "country_name",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "iso3",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "continent",
+              "datatype": "string",
+              "ordinal": 3
+            }
+          ]
+        },
+        {
+          "name": "dim_country_alias.csv",
+          "physical_table": "dim_country_alias#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 7,
+          "columns": [
+            {
+              "name": "alias_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "raw_name",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "country_key",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "alias_is_non_english",
+              "datatype": "integer",
+              "ordinal": 3
+            },
+            {
+              "name": "in_supplier_file",
+              "datatype": "integer",
+              "ordinal": 4
+            },
+            {
+              "name": "in_country_risk_file",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "in_geopolitical_file",
+              "datatype": "integer",
+              "ordinal": 6
+            }
+          ]
+        },
+        {
+          "name": "fact_geopolitical_risk.csv",
+          "physical_table": "fact_geopolitical_risk#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 14,
+          "columns": [
+            {
+              "name": "geo_risk_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "country_key",
+              "datatype": "integer",
+              "ordinal": 1
+            },
+            {
+              "name": "date_key",
+              "datatype": "date",
+              "ordinal": 2
+            },
+            {
+              "name": "world_risk_index",
+              "datatype": "real",
+              "ordinal": 3
+            },
+            {
+              "name": "exposure",
+              "datatype": "real",
+              "ordinal": 4
+            },
+            {
+              "name": "vulnerability",
+              "datatype": "real",
+              "ordinal": 5
+            },
+            {
+              "name": "susceptibility",
+              "datatype": "real",
+              "ordinal": 6
+            },
+            {
+              "name": "lack_of_coping_capabilities",
+              "datatype": "real",
+              "ordinal": 7
+            },
+            {
+              "name": "lack_of_adaptive_capacities",
+              "datatype": "real",
+              "ordinal": 8
+            },
+            {
+              "name": "wri_category",
+              "datatype": "string",
+              "ordinal": 9
+            },
+            {
+              "name": "exposure_category",
+              "datatype": "string",
+              "ordinal": 10
+            },
+            {
+              "name": "vulnerability_category",
+              "datatype": "string",
+              "ordinal": 11
+            },
+            {
+              "name": "susceptibility_category",
+              "datatype": "string",
+              "ordinal": 12
+            },
+            {
+              "name": "raw_region_label",
+              "datatype": "string",
+              "ordinal": 13
+            }
+          ]
+        },
+        {
+          "name": "dim_date.csv",
+          "physical_table": "dim_date#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 13,
+          "columns": [
+            {
+              "name": "date_key",
+              "datatype": "date",
+              "ordinal": 0
+            },
+            {
+              "name": "full_date",
+              "datatype": "date",
+              "ordinal": 1
+            },
+            {
+              "name": "year",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "quarter",
+              "datatype": "integer",
+              "ordinal": 3
+            },
+            {
+              "name": "quarter_label",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "month",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "month_name",
+              "datatype": "string",
+              "ordinal": 6
+            },
+            {
+              "name": "year_month",
+              "datatype": "string",
+              "ordinal": 7
+            },
+            {
+              "name": "week_of_year",
+              "datatype": "integer",
+              "ordinal": 8
+            },
+            {
+              "name": "day_of_month",
+              "datatype": "integer",
+              "ordinal": 9
+            },
+            {
+              "name": "day_of_week",
+              "datatype": "integer",
+              "ordinal": 10
+            },
+            {
+              "name": "day_name",
+              "datatype": "string",
+              "ordinal": 11
+            },
+            {
+              "name": "is_weekend",
+              "datatype": "integer",
+              "ordinal": 12
+            }
+          ]
+        },
+        {
+          "name": "dim_risk_level.csv",
+          "physical_table": "dim_risk_level#csv",
+          "type": "table",
+          "connection": "textscan.0g1xpqg0q2abkq1388b6d1bnrdqv",
+          "source_file": "fact_supplier_risk.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 5,
+          "columns": [
+            {
+              "name": "risk_level_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "risk_level",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "sort_order",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "observed_min_score",
+              "datatype": "real",
+              "ordinal": 3
+            },
+            {
+              "name": "observed_max_score",
+              "datatype": "real",
+              "ordinal": 4
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [
+        {
+          "left_table": "fact_supplier_risk.csv",
+          "left_column": null,
+          "right_table": "dim_company.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_supplier_risk.csv",
+          "left_column": null,
+          "right_table": "dim_country.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "dim_country.csv",
+          "left_column": null,
+          "right_table": "dim_country_alias.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_geopolitical_risk.csv",
+          "left_column": null,
+          "right_table": "dim_date.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_supplier_risk.csv",
+          "left_column": null,
+          "right_table": "dim_risk_level.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "dim_company.csv",
+          "left_column": null,
+          "right_table": "fact_esg_score.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "dim_country.csv",
+          "left_column": null,
+          "right_table": "fact_geopolitical_risk.csv",
+          "right_column": null,
+          "operator": "="
+        }
+      ],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 89,
+      "connection_class": "federated",
+      "table_count": 8,
+      "column_count": 81
+    },
+    {
+      "name": "federated.1a0aacf1wn8r8j1h9r4000cdrj69",
+      "caption": "Logistics Orders Model",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "filename": "fact_logistics_orders.csv",
+          "name": "textscan.1ly9f9w1a2x1zk134epdg0k7glr1",
+          "caption": "Logistics Orders Model"
+        }
+      ],
+      "tables": [
+        {
+          "name": "fact_logistics_orders.csv",
+          "physical_table": "fact_logistics_orders#csv",
+          "type": "table",
+          "connection": "textscan.1ly9f9w1a2x1zk134epdg0k7glr1",
+          "source_file": "fact_logistics_orders.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 8,
+          "columns": [
+            {
+              "name": "order_line_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "date_key",
+              "datatype": "date",
+              "ordinal": 1
+            },
+            {
+              "name": "customer_key",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "location_key",
+              "datatype": "integer",
+              "ordinal": 3
+            },
+            {
+              "name": "business_type_key",
+              "datatype": "integer",
+              "ordinal": 4
+            },
+            {
+              "name": "order_count",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "number_of_pieces",
+              "datatype": "integer",
+              "ordinal": 6
+            },
+            {
+              "name": "total_revenue",
+              "datatype": "real",
+              "ordinal": 7
+            }
+          ]
+        },
+        {
+          "name": "dim_business_type.csv",
+          "physical_table": "dim_business_type#csv",
+          "type": "table",
+          "connection": "textscan.1ly9f9w1a2x1zk134epdg0k7glr1",
+          "source_file": "fact_logistics_orders.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 3,
+          "columns": [
+            {
+              "name": "business_type_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "business_type",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "sort_order",
+              "datatype": "integer",
+              "ordinal": 2
+            }
+          ]
+        },
+        {
+          "name": "dim_customer.csv",
+          "physical_table": "dim_customer#csv",
+          "type": "table",
+          "connection": "textscan.1ly9f9w1a2x1zk134epdg0k7glr1",
+          "source_file": "fact_logistics_orders.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 3,
+          "columns": [
+            {
+              "name": "customer_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "customer_name",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "customer_segment",
+              "datatype": "string",
+              "ordinal": 2
+            }
+          ]
+        },
+        {
+          "name": "dim_date.csv",
+          "physical_table": "dim_date#csv",
+          "type": "table",
+          "connection": "textscan.1ly9f9w1a2x1zk134epdg0k7glr1",
+          "source_file": "fact_logistics_orders.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 13,
+          "columns": [
+            {
+              "name": "date_key",
+              "datatype": "date",
+              "ordinal": 0
+            },
+            {
+              "name": "full_date",
+              "datatype": "date",
+              "ordinal": 1
+            },
+            {
+              "name": "year",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "quarter",
+              "datatype": "integer",
+              "ordinal": 3
+            },
+            {
+              "name": "quarter_label",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "month",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "month_name",
+              "datatype": "string",
+              "ordinal": 6
+            },
+            {
+              "name": "year_month",
+              "datatype": "string",
+              "ordinal": 7
+            },
+            {
+              "name": "week_of_year",
+              "datatype": "integer",
+              "ordinal": 8
+            },
+            {
+              "name": "day_of_month",
+              "datatype": "integer",
+              "ordinal": 9
+            },
+            {
+              "name": "day_of_week",
+              "datatype": "integer",
+              "ordinal": 10
+            },
+            {
+              "name": "day_name",
+              "datatype": "string",
+              "ordinal": 11
+            },
+            {
+              "name": "is_weekend",
+              "datatype": "integer",
+              "ordinal": 12
+            }
+          ]
+        },
+        {
+          "name": "dim_location.csv",
+          "physical_table": "dim_location#csv",
+          "type": "table",
+          "connection": "textscan.1ly9f9w1a2x1zk134epdg0k7glr1",
+          "source_file": "fact_logistics_orders.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 6,
+          "columns": [
+            {
+              "name": "location_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "city",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "state",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "latitude",
+              "datatype": "real",
+              "ordinal": 3
+            },
+            {
+              "name": "longitude",
+              "datatype": "real",
+              "ordinal": 4
+            },
+            {
+              "name": "country",
+              "datatype": "string",
+              "ordinal": 5
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [
+        {
+          "left_table": "fact_logistics_orders.csv",
+          "left_column": null,
+          "right_table": "dim_business_type.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_logistics_orders.csv",
+          "left_column": null,
+          "right_table": "dim_customer.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_logistics_orders.csv",
+          "left_column": null,
+          "right_table": "dim_date.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_logistics_orders.csv",
+          "left_column": null,
+          "right_table": "dim_location.csv",
+          "right_column": null,
+          "operator": "="
+        }
+      ],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 38,
+      "connection_class": "federated",
+      "table_count": 5,
+      "column_count": 33
+    },
+    {
+      "name": "federated.1rptz7s0t44gmp1fbfmxe1p9f5t1",
+      "caption": "Shipments Model",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "filename": "fact_shipment.csv",
+          "name": "textscan.08lskyb1v9ovr214xv3he0uctju0",
+          "caption": "Shipments Model"
+        }
+      ],
+      "tables": [
+        {
+          "name": "fact_shipment.csv",
+          "physical_table": "fact_shipment#csv",
+          "type": "table",
+          "connection": "textscan.08lskyb1v9ovr214xv3he0uctju0",
+          "source_file": "fact_shipment.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 12,
+          "columns": [
+            {
+              "name": "shipment_id",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "warehouse_key",
+              "datatype": "integer",
+              "ordinal": 1
+            },
+            {
+              "name": "ship_mode_key",
+              "datatype": "integer",
+              "ordinal": 2
+            },
+            {
+              "name": "importance_key",
+              "datatype": "integer",
+              "ordinal": 3
+            },
+            {
+              "name": "customer_gender",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "customer_care_calls",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "customer_rating",
+              "datatype": "integer",
+              "ordinal": 6
+            },
+            {
+              "name": "cost_of_product",
+              "datatype": "integer",
+              "ordinal": 7
+            },
+            {
+              "name": "prior_purchases",
+              "datatype": "integer",
+              "ordinal": 8
+            },
+            {
+              "name": "discount_offered",
+              "datatype": "integer",
+              "ordinal": 9
+            },
+            {
+              "name": "weight_gms",
+              "datatype": "integer",
+              "ordinal": 10
+            },
+            {
+              "name": "reached_on_time_flag",
+              "datatype": "integer",
+              "ordinal": 11
+            }
+          ]
+        },
+        {
+          "name": "dim_product_importance.csv",
+          "physical_table": "dim_product_importance#csv",
+          "type": "table",
+          "connection": "textscan.08lskyb1v9ovr214xv3he0uctju0",
+          "source_file": "fact_shipment.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 3,
+          "columns": [
+            {
+              "name": "importance_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "product_importance",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "sort_order",
+              "datatype": "integer",
+              "ordinal": 2
+            }
+          ]
+        },
+        {
+          "name": "dim_ship_mode.csv",
+          "physical_table": "dim_ship_mode#csv",
+          "type": "table",
+          "connection": "textscan.08lskyb1v9ovr214xv3he0uctju0",
+          "source_file": "fact_shipment.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "ship_mode_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "ship_mode",
+              "datatype": "string",
+              "ordinal": 1
+            }
+          ]
+        },
+        {
+          "name": "dim_warehouse.csv",
+          "physical_table": "dim_warehouse#csv",
+          "type": "table",
+          "connection": "textscan.08lskyb1v9ovr214xv3he0uctju0",
+          "source_file": "fact_shipment.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 2,
+          "columns": [
+            {
+              "name": "warehouse_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "warehouse_block",
+              "datatype": "string",
+              "ordinal": 1
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [
+        {
+          "left_table": "fact_shipment.csv",
+          "left_column": null,
+          "right_table": "dim_product_importance.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_shipment.csv",
+          "left_column": null,
+          "right_table": "dim_ship_mode.csv",
+          "right_column": null,
+          "operator": "="
+        },
+        {
+          "left_table": "fact_shipment.csv",
+          "left_column": null,
+          "right_table": "dim_warehouse.csv",
+          "right_column": null,
+          "operator": "="
+        }
+      ],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 23,
+      "connection_class": "federated",
+      "table_count": 4,
+      "column_count": 19
+    },
+    {
+      "name": "federated.0pbg6d51rykg1j1gg0wzp09rxamt",
+      "caption": "Production Quality",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "filename": "fact_production_quality.csv",
+          "name": "textscan.1i63jfo0jpirs913ld3fz0oa590w",
+          "caption": "Production Quality"
+        }
+      ],
+      "tables": [
+        {
+          "name": "fact_production_quality.csv",
+          "physical_table": "fact_production_quality#csv",
+          "type": "table",
+          "connection": "textscan.1i63jfo0jpirs913ld3fz0oa590w",
+          "source_file": "fact_production_quality.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 19,
+          "columns": [
+            {
+              "name": "batch_key",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "production_volume",
+              "datatype": "integer",
+              "ordinal": 1
+            },
+            {
+              "name": "production_cost",
+              "datatype": "real",
+              "ordinal": 2
+            },
+            {
+              "name": "supplier_quality",
+              "datatype": "real",
+              "ordinal": 3
+            },
+            {
+              "name": "delivery_delay",
+              "datatype": "integer",
+              "ordinal": 4
+            },
+            {
+              "name": "defect_rate",
+              "datatype": "real",
+              "ordinal": 5
+            },
+            {
+              "name": "quality_score",
+              "datatype": "real",
+              "ordinal": 6
+            },
+            {
+              "name": "maintenance_hours",
+              "datatype": "integer",
+              "ordinal": 7
+            },
+            {
+              "name": "downtime_percentage",
+              "datatype": "real",
+              "ordinal": 8
+            },
+            {
+              "name": "inventory_turnover",
+              "datatype": "real",
+              "ordinal": 9
+            },
+            {
+              "name": "stockout_rate",
+              "datatype": "real",
+              "ordinal": 10
+            },
+            {
+              "name": "worker_productivity",
+              "datatype": "real",
+              "ordinal": 11
+            },
+            {
+              "name": "safety_incidents",
+              "datatype": "integer",
+              "ordinal": 12
+            },
+            {
+              "name": "energy_consumption",
+              "datatype": "real",
+              "ordinal": 13
+            },
+            {
+              "name": "energy_efficiency",
+              "datatype": "real",
+              "ordinal": 14
+            },
+            {
+              "name": "additive_process_time",
+              "datatype": "real",
+              "ordinal": 15
+            },
+            {
+              "name": "additive_material_cost",
+              "datatype": "real",
+              "ordinal": 16
+            },
+            {
+              "name": "defect_status",
+              "datatype": "integer",
+              "ordinal": 17
+            },
+            {
+              "name": "quality_band",
+              "datatype": "string",
+              "ordinal": 18
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 20,
+      "connection_class": "federated",
+      "table_count": 1,
+      "column_count": 19
+    },
+    {
+      "name": "federated.1s1pg3e0210k3316e6esn0vb957m",
+      "caption": "Master Dataset",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema",
+          "filename": "master_dataset.csv",
+          "name": "textscan.1m3stvv106pwfo16q3dq90ck9kjo",
+          "caption": "Master Dataset"
+        }
+      ],
+      "tables": [
+        {
+          "name": "master_dataset.csv",
+          "physical_table": "master_dataset#csv",
+          "type": "table",
+          "connection": "textscan.1m3stvv106pwfo16q3dq90ck9kjo",
+          "source_file": "master_dataset.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 39,
+          "columns": [
+            {
+              "name": "Supplier_ID",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "Supplier_Name",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "Ticker",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "Country",
+              "datatype": "string",
+              "ordinal": 3
+            },
+            {
+              "name": "Country_Canonical",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "ISO3",
+              "datatype": "string",
+              "ordinal": 5
+            },
+            {
+              "name": "Continent",
+              "datatype": "string",
+              "ordinal": 6
+            },
+            {
+              "name": "Financial_Stability_Score",
+              "datatype": "integer",
+              "ordinal": 7
+            },
+            {
+              "name": "OnTime_Rate",
+              "datatype": "real",
+              "ordinal": 8
+            },
+            {
+              "name": "Defect_Rate",
+              "datatype": "real",
+              "ordinal": 9
+            },
+            {
+              "name": "LeadTime_Variability",
+              "datatype": "real",
+              "ordinal": 10
+            },
+            {
+              "name": "Geopolitical_Risk_Index",
+              "datatype": "real",
+              "ordinal": 11
+            },
+            {
+              "name": "Risk_Score",
+              "datatype": "real",
+              "ordinal": 12
+            },
+            {
+              "name": "Risk_Level",
+              "datatype": "string",
+              "ordinal": 13
+            },
+            {
+              "name": "Is_High_Risk",
+              "datatype": "integer",
+              "ordinal": 14
+            },
+            {
+              "name": "Country_Rank",
+              "datatype": "integer",
+              "ordinal": 15
+            },
+            {
+              "name": "Country_Avg_Risk",
+              "datatype": "real",
+              "ordinal": 16
+            },
+            {
+              "name": "Country_Risk_Status",
+              "datatype": "string",
+              "ordinal": 17
+            },
+            {
+              "name": "Benchmark_OnTime_Rate",
+              "datatype": "real",
+              "ordinal": 18
+            },
+            {
+              "name": "Var_OnTime_Rate",
+              "datatype": "real",
+              "ordinal": 19
+            },
+            {
+              "name": "Beats_Benchmark_OnTime_Rate",
+              "datatype": "integer",
+              "ordinal": 20
+            },
+            {
+              "name": "Benchmark_Defect_Rate",
+              "datatype": "real",
+              "ordinal": 21
+            },
+            {
+              "name": "Var_Defect_Rate",
+              "datatype": "real",
+              "ordinal": 22
+            },
+            {
+              "name": "Beats_Benchmark_Defect_Rate",
+              "datatype": "integer",
+              "ordinal": 23
+            },
+            {
+              "name": "Benchmark_Financial_Stability_Score",
+              "datatype": "real",
+              "ordinal": 24
+            },
+            {
+              "name": "Var_Financial_Stability_Score",
+              "datatype": "real",
+              "ordinal": 25
+            },
+            {
+              "name": "Beats_Benchmark_Financial_Stability_Score",
+              "datatype": "integer",
+              "ordinal": 26
+            },
+            {
+              "name": "Benchmark_Geopolitical_Risk_Index",
+              "datatype": "real",
+              "ordinal": 27
+            },
+            {
+              "name": "Var_Geopolitical_Risk_Index",
+              "datatype": "real",
+              "ordinal": 28
+            },
+            {
+              "name": "Beats_Benchmark_Geopolitical_Risk_Index",
+              "datatype": "integer",
+              "ordinal": 29
+            },
+            {
+              "name": "Benchmark_LeadTime_Variability",
+              "datatype": "real",
+              "ordinal": 30
+            },
+            {
+              "name": "Var_LeadTime_Variability",
+              "datatype": "real",
+              "ordinal": 31
+            },
+            {
+              "name": "Beats_Benchmark_LeadTime_Variability",
+              "datatype": "integer",
+              "ordinal": 32
+            },
+            {
+              "name": "Benchmark_Risk_Score",
+              "datatype": "real",
+              "ordinal": 33
+            },
+            {
+              "name": "Var_Risk_Score",
+              "datatype": "real",
+              "ordinal": 34
+            },
+            {
+              "name": "Beats_Benchmark_Risk_Score",
+              "datatype": "integer",
+              "ordinal": 35
+            },
+            {
+              "name": "Benchmarks_Beaten_Count",
+              "datatype": "integer",
+              "ordinal": 36
+            },
+            {
+              "name": "Geo_WRI_2021_Harmonised",
+              "datatype": "real",
+              "ordinal": 37
+            },
+            {
+              "name": "Geo_Index_Is_Default",
+              "datatype": "integer",
+              "ordinal": 38
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 38,
+      "connection_class": "federated",
+      "table_count": 1,
+      "column_count": 39
+    },
+    {
+      "name": "federated.1kbfmg61lcze9719e1ag81kegbu0",
+      "caption": "Global Benchmarks",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "filename": "ref_global_benchmark.csv",
+          "name": "textscan.1uofai11bnyqv812hxhtg1t6flmb",
+          "caption": "Global Benchmarks"
+        }
+      ],
+      "tables": [
+        {
+          "name": "ref_global_benchmark.csv",
+          "physical_table": "ref_global_benchmark#csv",
+          "type": "table",
+          "connection": "textscan.1uofai11bnyqv812hxhtg1t6flmb",
+          "source_file": "ref_global_benchmark.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/02_star_schema/data",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 3,
+          "columns": [
+            {
+              "name": "metric",
+              "datatype": "string",
+              "ordinal": 0
+            },
+            {
+              "name": "benchmark_value",
+              "datatype": "real",
+              "ordinal": 1
+            },
+            {
+              "name": "better_direction",
+              "datatype": "string",
+              "ordinal": 2
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 4,
+      "connection_class": "federated",
+      "table_count": 1,
+      "column_count": 3
+    },
+    {
+      "name": "federated.1yo7sx21g6xysm14b0vok1xb0q7n",
+      "caption": "Data Source Map",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/files",
+          "filename": "data_source_map.csv",
+          "name": "textscan.01a0rtz1s5qx0u159t5c20u40klz",
+          "caption": "Data Source Map"
+        }
+      ],
+      "tables": [
+        {
+          "name": "data_source_map.csv",
+          "physical_table": "data_source_map#csv",
+          "type": "table",
+          "connection": "textscan.01a0rtz1s5qx0u159t5c20u40klz",
+          "source_file": "data_source_map.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/files",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 8,
+          "columns": [
+            {
+              "name": "tableau_data_source",
+              "datatype": "string",
+              "ordinal": 0
+            },
+            {
+              "name": "table_name",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "table_type",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "source_file",
+              "datatype": "string",
+              "ordinal": 3
+            },
+            {
+              "name": "csv_file",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "row_count",
+              "datatype": "integer",
+              "ordinal": 5
+            },
+            {
+              "name": "column_count",
+              "datatype": "integer",
+              "ordinal": 6
+            },
+            {
+              "name": "grain",
+              "datatype": "string",
+              "ordinal": 7
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 9,
+      "connection_class": "federated",
+      "table_count": 1,
+      "column_count": 8
+    },
+    {
+      "name": "federated.0mo00u60va4esr1bh9htw1azwfsw",
+      "caption": "Relationship Map",
+      "version": "18.1",
+      "has_connection": true,
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/files",
+          "filename": "relationship_map.csv",
+          "name": "textscan.012ivwa1ftslxw1gth8mb00kzdzl",
+          "caption": "Relationship Map"
+        }
+      ],
+      "tables": [
+        {
+          "name": "relationship_map.csv",
+          "physical_table": "relationship_map#csv",
+          "type": "table",
+          "connection": "textscan.012ivwa1ftslxw1gth8mb00kzdzl",
+          "source_file": "relationship_map.csv",
+          "directory": "C:/Users/dnyan/Downloads/risk-bi-project/files",
+          "connection_class": "textscan",
+          "custom_sql": null,
+          "column_count": 6,
+          "columns": [
+            {
+              "name": "tableau_data_source",
+              "datatype": "string",
+              "ordinal": 0
+            },
+            {
+              "name": "from_table",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "from_column",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "to_table",
+              "datatype": "string",
+              "ordinal": 3
+            },
+            {
+              "name": "to_column",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "relationship",
+              "datatype": "string",
+              "ordinal": 5
+            }
+          ]
+        }
+      ],
+      "joins": [],
+      "relationships": [],
+      "calculated_fields": [],
+      "parameters": [],
+      "column_overrides": 7,
+      "connection_class": "federated",
+      "table_count": 1,
+      "column_count": 6
+    }
+  ],
+  "parameters": [],
+  "calculated_fields": [],
+  "worksheets": [
+    {
+      "name": "Avg Risk by Continent",
+      "data_sources": [
+        "Master Dataset"
+      ],
+      "fields": [
+        {
+          "datasource": "Master Dataset",
+          "field": "Continent",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Master Dataset",
+          "field": "Risk Score",
+          "datatype": "real",
+          "role": "measure",
+          "aggregation": "Avg",
+          "calculated": false,
+          "formula": null
+        }
+      ],
+      "rows": "[federated.1s1pg3e0210k3316e6esn0vb957m].[avg:Risk_Score:qk]",
+      "columns": "[federated.1s1pg3e0210k3316e6esn0vb957m].[none:Continent:nk]",
+      "mark_type": "Automatic",
+      "filters": []
+    },
+    {
+      "name": "Data Source Inventory",
+      "data_sources": [
+        "Data Source Map"
+      ],
+      "fields": [
+        {
+          "datasource": "Data Source Map",
+          "field": "Row Count",
+          "datatype": "integer",
+          "role": "measure",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Data Source Map",
+          "field": "Source File",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Data Source Map",
+          "field": "Table Name",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Data Source Map",
+          "field": "Table Type",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Data Source Map",
+          "field": "Tableau Data Source",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        }
+      ],
+      "rows": "([federated.1yo7sx21g6xysm14b0vok1xb0q7n].[none:tableau_data_source:nk] / ([federated.1yo7sx21g6xysm14b0vok1xb0q7n].[none:table_name:nk] / [federated.1yo7sx21g6xysm14b0vok1xb0q7n].[none:source_file:nk]))",
+      "columns": null,
+      "mark_type": "Automatic",
+      "filters": []
+    },
+    {
+      "name": "Relationship Map",
+      "data_sources": [
+        "Relationship Map"
+      ],
+      "fields": [
+        {
+          "datasource": "Relationship Map",
+          "field": "Relationship",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Relationship Map",
+          "field": "Tableau Data Source",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        }
+      ],
+      "rows": "([federated.0mo00u60va4esr1bh9htw1azwfsw].[none:tableau_data_source:nk] / [federated.0mo00u60va4esr1bh9htw1azwfsw].[none:relationship:nk])",
+      "columns": null,
+      "mark_type": "Automatic",
+      "filters": []
+    },
+    {
+      "name": "Rows by Table",
+      "data_sources": [
+        "Data Source Map"
+      ],
+      "fields": [
+        {
+          "datasource": "Data Source Map",
+          "field": "Row Count",
+          "datatype": "integer",
+          "role": "measure",
+          "aggregation": "Sum",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Data Source Map",
+          "field": "Table Name",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Data Source Map",
+          "field": "Table Type",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        }
+      ],
+      "rows": "[federated.1yo7sx21g6xysm14b0vok1xb0q7n].[none:table_name:nk]",
+      "columns": "[federated.1yo7sx21g6xysm14b0vok1xb0q7n].[sum:row_count:qk]",
+      "mark_type": "Automatic",
+      "filters": []
+    },
+    {
+      "name": "Suppliers by Risk Level",
+      "data_sources": [
+        "Master Dataset"
+      ],
+      "fields": [
+        {
+          "datasource": "Master Dataset",
+          "field": "Risk Level",
+          "datatype": "string",
+          "role": "dimension",
+          "aggregation": "None",
+          "calculated": false,
+          "formula": null
+        },
+        {
+          "datasource": "Master Dataset",
+          "field": "Supplier ID",
+          "datatype": "integer",
+          "role": "dimension",
+          "aggregation": "CountD",
+          "calculated": false,
+          "formula": null
+        }
+      ],
+      "rows": "[federated.1s1pg3e0210k3316e6esn0vb957m].[ctd:Supplier_ID:qk]",
+      "columns": "[federated.1s1pg3e0210k3316e6esn0vb957m].[none:Risk_Level:nk]",
+      "mark_type": "Automatic",
+      "filters": []
+    }
+  ],
+  "dashboards": [
+    {
+      "name": "Data Source Map",
+      "size": {
+        "maxheight": "900",
+        "maxwidth": "1500",
+        "minheight": "900",
+        "minwidth": "1500",
+        "sizing-mode": "fixed"
+      },
+      "worksheets": [
+        "Avg Risk by Continent",
+        "Data Source Inventory",
+        "Relationship Map",
+        "Rows by Table",
+        "Suppliers by Risk Level"
+      ],
+      "zone_count": 18,
+      "zones": [
+        {
+          "id": "5",
+          "type": "bitmap",
+          "name": null,
+          "x": "0",
+          "y": "8889",
+          "w": "90867",
+          "h": "36667"
+        },
+        {
+          "id": "11",
+          "type": "worksheet",
+          "name": "Data Source Inventory",
+          "x": "0",
+          "y": "45556",
+          "w": "45434",
+          "h": "29444"
+        },
+        {
+          "id": "15",
+          "type": "worksheet",
+          "name": "Rows by Table",
+          "x": "45434",
+          "y": "45556",
+          "w": "22716",
+          "h": "54444"
+        },
+        {
+          "id": "16",
+          "type": "worksheet",
+          "name": "Relationship Map",
+          "x": "0",
+          "y": "75000",
+          "w": "45434",
+          "h": "25000"
+        },
+        {
+          "id": "17",
+          "type": "worksheet",
+          "name": "Avg Risk by Continent",
+          "x": "68150",
+          "y": "45556",
+          "w": "22717",
+          "h": "29444"
+        },
+        {
+          "id": "18",
+          "type": "worksheet",
+          "name": "Suppliers by Risk Level",
+          "x": "68150",
+          "y": "75000",
+          "w": "22717",
+          "h": "25000"
+        },
+        {
+          "id": "19",
+          "type": "text",
+          "name": null,
+          "x": "0",
+          "y": "0",
+          "w": "90867",
+          "h": "5111",
+          "text": "Supplier Risk Analytics - Data Sources & Connections"
+        },
+        {
+          "id": "20",
+          "type": "text",
+          "name": null,
+          "x": "0",
+          "y": "5111",
+          "w": "90867",
+          "h": "3778",
+          "text": "Six Tableau data sources, one per star schema. Relationships link tables on surrogate keys."
+        },
+        {
+          "id": "14",
+          "type": "worksheet",
+          "name": "Data Source Inventory",
+          "x": "90867",
+          "y": "0",
+          "w": "9133",
+          "h": "12667"
+        },
+        {
+          "id": "19",
+          "type": "text",
+          "name": null,
+          "x": "0",
+          "y": "0",
+          "w": "90867",
+          "h": "5111",
+          "text": "Supplier Risk Analytics - Data Sources & Connections"
+        },
+        {
+          "id": "20",
+          "type": "text",
+          "name": null,
+          "x": "0",
+          "y": "5111",
+          "w": "90867",
+          "h": "3778",
+          "text": "Six Tableau data sources, one per star schema. Relationships link tables on surrogate keys."
+        },
+        {
+          "id": "5",
+          "type": "bitmap",
+          "name": null,
+          "x": "0",
+          "y": "8889",
+          "w": "90867",
+          "h": "36667"
+        },
+        {
+          "id": "11",
+          "type": "worksheet",
+          "name": "Data Source Inventory",
+          "x": "0",
+          "y": "45556",
+          "w": "45434",
+          "h": "29444"
+        },
+        {
+          "id": "14",
+          "type": "worksheet",
+          "name": "Data Source Inventory",
+          "x": "90867",
+          "y": "0",
+          "w": "9133",
+          "h": "12667"
+        },
+        {
+          "id": "15",
+          "type": "worksheet",
+          "name": "Rows by Table",
+          "x": "45434",
+          "y": "45556",
+          "w": "22716",
+          "h": "54444"
+        },
+        {
+          "id": "17",
+          "type": "worksheet",
+          "name": "Avg Risk by Continent",
+          "x": "68150",
+          "y": "45556",
+          "w": "22717",
+          "h": "29444"
+        },
+        {
+          "id": "16",
+          "type": "worksheet",
+          "name": "Relationship Map",
+          "x": "0",
+          "y": "75000",
+          "w": "45434",
+          "h": "25000"
+        },
+        {
+          "id": "18",
+          "type": "worksheet",
+          "name": "Suppliers by Risk Level",
+          "x": "68150",
+          "y": "75000",
+          "w": "22717",
+          "h": "25000"
+        }
+      ]
+    }
+  ],
+  "lineage": [
+    {
+      "worksheet": "Avg Risk by Continent",
+      "data_source": "Master Dataset",
+      "tables": [
+        "master_dataset.csv"
+      ],
+      "source_files": [
+        "master_dataset.csv"
+      ],
+      "dashboards": [
+        "Data Source Map"
+      ]
+    },
+    {
+      "worksheet": "Data Source Inventory",
+      "data_source": "Data Source Map",
+      "tables": [
+        "data_source_map.csv"
+      ],
+      "source_files": [
+        "data_source_map.csv"
+      ],
+      "dashboards": [
+        "Data Source Map"
+      ]
+    },
+    {
+      "worksheet": "Relationship Map",
+      "data_source": "Relationship Map",
+      "tables": [
+        "relationship_map.csv"
+      ],
+      "source_files": [
+        "relationship_map.csv"
+      ],
+      "dashboards": [
+        "Data Source Map"
+      ]
+    },
+    {
+      "worksheet": "Rows by Table",
+      "data_source": "Data Source Map",
+      "tables": [
+        "data_source_map.csv"
+      ],
+      "source_files": [
+        "data_source_map.csv"
+      ],
+      "dashboards": [
+        "Data Source Map"
+      ]
+    },
+    {
+      "worksheet": "Suppliers by Risk Level",
+      "data_source": "Master Dataset",
+      "tables": [
+        "master_dataset.csv"
+      ],
+      "source_files": [
+        "master_dataset.csv"
+      ],
+      "dashboards": [
+        "Data Source Map"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+metric,benchmark_value,better_direction
+OnTime_Rate,0.5966969696969697,higher
+Defect_Rate,2.74935111549856,lower
+Financial_Stability_Score,999.992,higher
+Geopolitical_Risk_Index,6.776300000000001,lower
+LeadTime_Variability,23.37118135383104,lower
+Risk_Score,0.4547110959251609,lower

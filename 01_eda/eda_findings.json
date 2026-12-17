@@ -1,0 +1,68 @@
+[
+  {
+    "severity": "High",
+    "finding": "Country names are bilingual: 306 raw labels collapse to 181 real countries (139 labels are German variants or typos, e.g. 'Albanien'/'Albania', 'Dänemark'/'Denmark').",
+    "impact": "Joins on country name fragment one country across several rows; time series are split.",
+    "action": "Build dim_country with canonical English name + ISO3; keep raw labels in dim_country_alias."
+  },
+  {
+    "severity": "Medium",
+    "finding": "Corrupted region label(s) in Geopolitical_risk: ['Korea Republic of 4.59'].",
+    "impact": "Row would not match any country.",
+    "action": "Mapped to 'South Korea' via alias table."
+  },
+  {
+    "severity": "High",
+    "finding": "Geopolitical_risk has 1917 rows over 306 labels, but only 181 countries and 11 years. After harmonisation there are 0 duplicate (country, year) rows and the average country gains 5.4 extra years of history that were hiding under the German label.",
+    "impact": "Trend analysis by English name alone silently drops most of the history.",
+    "action": "fact_geopolitical_risk is keyed (country_key, date_key)."
+  },
+  {
+    "severity": "High",
+    "finding": "Geopolitical_Risk_Index equals the 2021 World Risk Index for all 285 suppliers whose raw country label has a 2021 row (285 exact matches). The other 215 suppliers (43.0%) have no 2021 row under their label and ALL received the constant 5.86 (215 of 215). 215 of them have a real 2021 WRI under the harmonised country name.",
+    "impact": "The geopolitical component of Risk_Score is flattened for ~43% of suppliers purely because of German/English label mismatch.",
+    "action": "Master dataset adds `Geo_Index_Is_Default` and `Geo_WRI_2021_Harmonised`; originals untouched."
+  },
+  {
+    "severity": "Medium",
+    "finding": "Two different 'high risk' definitions: Risk_Level='High' starts at Risk_Score 0.707 (2 suppliers) while Is_High_Risk=1 starts at 0.600 (24 suppliers).",
+    "impact": "Dashboards using one vs the other disagree by 22 suppliers.",
+    "action": "Both kept; dim_risk_level documents thresholds; surfaced as a KPI note."
+  },
+  {
+    "severity": "Info",
+    "finding": "Supplier OnTime_Rate mean (0.5967) equals share of Reached.on.Time_Y.N=1 in On_time_delivery (0.5967); Defect_Rate mean (2.7494) matches defect file DefectRate mean (2.7491). The supplier file is a derived roll-up of the sources (and OnTime_Rate takes only 13 distinct values, multiples of 1/22).",
+    "impact": "No supplier-level key exists in the delivery, defect or lead-time files; they cannot be joined to a supplier.",
+    "action": "Modelled as separate fact tables (galaxy schema) rather than forcing fake joins."
+  },
+  {
+    "severity": "Medium",
+    "finding": "Reached.on.Time_Y.N is ambiguous. The column name reads 'reached on time = Yes/No' but the flag=1 group receives much larger discounts (mean 18.7 vs 5.5), which usually signals *late* shipments. The supplier file treats 1 as on-time (59.7%).",
+    "impact": "If 1 actually means 'not on time', OnTime_Rate is inverted.",
+    "action": "Raw flag kept as-is in fact_shipment; **confirm meaning with the data owner**."
+  },
+  {
+    "severity": "Info",
+    "finding": "All 500 suppliers join to ESG on ticker (100%); Financial_Stability_Score == ESG total_score for 100% of them. 222 of 722 ESG companies are not suppliers. Missing industry/logo/weburl: 13/20/16.",
+    "impact": "Clean 1:1 join; ESG table is a superset.",
+    "action": "dim_company holds all 722 companies with is_supplier flag."
+  },
+  {
+    "severity": "Info",
+    "finding": "country_risk_analysis.Country_Avg_Risk equals the mean supplier Risk_Score per raw country label (max abs diff 4.9e-10); Risk_Status splits at the supplier-level benchmark 0.4547. global_benchmarks values are simple means of supplier columns.",
+    "impact": "These three files are derived; safe to denormalise into one master table.",
+    "action": "master_dataset.csv"
+  },
+  {
+    "severity": "Info",
+    "finding": "lead_time_variability is not a lead-time measure: it is daily order volume/revenue (2020-01-02 to 2025-06-30) by customer x US city x business type; grain is unique (0 duplicates), 1259 rows above the p99 revenue.",
+    "impact": "Usable for volume/revenue trend analysis; lead-time variability itself must be derived elsewhere.",
+    "action": "fact_logistics_orders with dim_date/customer/location/business_type."
+  },
+  {
+    "severity": "Info",
+    "finding": "defect_rate_or_quality_score is a 3,240-row production-run table with no identifiers or dates; all columns are uniformly distributed (synthetic-looking) with 0 IQR outliers; DefectStatus=1 for 84% of rows and correlates only 0.25 with DefectRate.",
+    "impact": "Cannot be sliced by supplier, plant or time.",
+    "action": "fact_production_quality with surrogate batch key and derived defect band."
+  }
+]
